@@ -2,7 +2,7 @@
 
 **Independent mathematical working paper · Version 1.0 · Not peer reviewed**
 
-[Read the paper (PDF)](recovery.pdf) · [Evidence map (PDF)](context.pdf) · [3D receptor viewer](context.html) · [View the proof source](recovery.tex) · [Explore the model](explorer.html) · [Download the simulated trajectories](trajectories.csv)
+[Read the paper (PDF)](recovery.pdf) · [Evidence map (PDF)](context.pdf) · [3D receptor viewer](context.html) · [Lean 4 proofs](lean/README.md) · [LaTeX source](recovery.tex) · [Explore the model](explorer.html) · [Download the simulated trajectories](trajectories.csv)
 
 If two systems receive the same total signal, can one cross a damage threshold while the other stays below it? When repair continues during exposure, the answer can depend on timing. This study derives the exact range of exposures for which that happens in a simple model of cochlear injury and repair.
 
@@ -21,6 +21,12 @@ $$
 - **Crossing a cutoff.** Theorem 4 gives the greatest total exposure possible without exceeding a specified limit. The numerical example on page 7 compares four histories with the same exposure.
 
 All rates, limits and simulations are illustrative. The model has no validated conversion to hearing loss in decibels and provides no clinical guidance.
+
+## Machine-checked mathematics
+
+[Lean 4 proof guide](lean/README.md) · [Theorems](lean/Hearing.lean) · [Axiom audit](lean/Audit.lean)
+
+The Lean project checks selected results from the paper without Python. One exact example shows that two schedules with identical exposure can fall on opposite sides of a cutoff. The exposure bounds are checked for continuous trajectories with finitely many differentiable pieces. The paper treats a broader class of measurable inputs. The mathematical proofs leave the biological assumptions open to experimental testing.
 
 ## Experimental motivation
 

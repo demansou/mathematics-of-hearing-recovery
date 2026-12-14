@@ -1,0 +1,45 @@
+# Lean 4 proofs of the hearing recovery model
+
+Can the total signal alone tell us whether the modeled deficit ever exceeds a cutoff? [The counterexample](Hearing.lean#L297) proves that **no rule using only the total can always answer this question**, even when the experiment lasts just two time units.
+
+Take equal repair and damage rates of 1, zero initial deficit and a cutoff of 1/3. The signal is constant on each of two unit intervals.
+
+| Schedule | First interval | Second interval | Total exposure | Does the deficit exceed 1/3? |
+| --- | ---: | ---: | ---: | --- |
+| Front-loaded | 1 | 0 | 1 | Yes, already at time 1 |
+| Uniform | 1/2 | 1/2 | 1 | No, at every time in [0, 2] it stays below 1/3 |
+
+The first trajectory reaches $(1-e^{-2})/2$ at time 1, which exceeds $1/3$ because $e^2>3$. Under constant half drive the equilibrium is $1/3$, approached from below. The proof uses exact real numbers. It requires no samples or numerical solver. Crossing this mathematical cutoff does not establish permanent damage.
+
+## Check locally
+
+Install [Elan](https://lean-lang.org/install/) and Git. From the repository root run the following commands. The first run downloads Lean 4.36.0 and pinned Mathlib dependencies.
+
+```sh
+cd lean
+lake exe cache get Mathlib.Analysis.SpecialFunctions.ExpDeriv Mathlib.Analysis.SpecialFunctions.Log.Deriv Mathlib.Analysis.Calculus.Deriv.MeanValue Mathlib.Tactic.LinearCombination Mathlib.Tactic.Linarith Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.Positivity Mathlib.Tactic.NormNum
+lake build
+lake env lean Audit.lean
+```
+
+The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 13 results. Each reported only the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
+
+## Guide to the working paper
+
+In [Hearing.lean](Hearing.lean), the repair and damage rates are `a` and `b`, the signal is `u`, cumulative exposure is `E`, and the deficit is `D`. The equation is $D'=bu-(a+bu)D$. The index $D$ is a theoretical proxy. No claim about the validity of a biological mechanism follows from checking these implications.
+
+| [Paper](../recovery.pdf) | Checked statement |
+| --- | --- |
+| p. 3, constant input | [Solution and bounds](Hearing.lean#L40). The formula solves the ODE, stays in the unit interval for nonnegative time from valid initial data, and differences decay by the homogeneous factor. |
+| p. 3, zero input | [Recovery](Hearing.lean#L77). Deficit tends to zero. An initially positive deficit stays positive at any finite time. |
+| p. 4, Theorem 2 | [Midpoint inequality](Hearing.lean#L99) and [5 dB example](Hearing.lean#L117). For the illustrative triplet 40, 55, 90, each concave fit has at least one error of 5 dB or more. The triplet is an input to the proof. |
+| p. 5, Theorem 3 | [Exposure bounds](Hearing.lean#L201) and [two block identities](Hearing.lean#L244). The integrating factor controls the final deficit from both sides. |
+| p. 6, Theorem 4 | [Budget bound](Hearing.lean#L351) and [attaining stages](Hearing.lean#L393). Write the cap as the full-drive deficit at time h. Full drive until h and the stated holding drive thereafter reach and maintain the cap. |
+| p. 7, timing | [Exact counterexample](Hearing.lean#L297). The simpler parameters above give a separate example of the same timing effect. |
+| p. 8, Proposition 5 | [Rate identification](Hearing.lean#L419). A strictly decreasing triple satisfying the exponential recurrence determines the decay rate and limiting value. |
+
+## Scope of the formalization
+
+The paper allows arbitrary measurable signals. The Lean exposure and budget proofs cover trajectories continuous on the closed interval and differentiable on the interiors of finitely many pieces. Rates may vary inside a piece. Switches require continuity of the states only. The local hypotheses explicitly include the exposure bounds $0 ≤ E(t) ≤ t$, a drive in $[0,1]$, and the two differential equations. For the budget proof the partition is split at the full-drive hitting time.
+
+The general existence and uniqueness result for measurable signals, arbitrary weighted mixtures, the optional permanent component, and the statistical and biological interpretations remain outside these proofs.
