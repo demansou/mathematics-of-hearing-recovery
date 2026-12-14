@@ -22,7 +22,13 @@ lake build
 lake env lean Audit.lean
 ```
 
-The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 13 results. Each reported only the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
+The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 29 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
+
+## Molecular interactions and nearest neighbors
+
+[Graph.lean](Hearing/Graph.lean) uses integer coordinates and finite graph certificates from [Snapshot.lean](Hearing/Snapshot.lean). It checks the nearest pair for adenosine, a common 4 Å neighborhood across four structures, cutoff sensitivity at Ser279, a shortest citation route and the leading reference-overlap score. See [methods and limits](../research/README.md) for the boundary between extracted data and proofs.
+
+[Molecular.lean](Hearing/Molecular.lean) derives agonist occupancy from a conserved receptor pool and competitive equilibrium. The theorem `coupled_flow` applies the original ODE solution to an explicit occupancy-based input. The theorems `lower_iff`, `fixed_support` and `reversal` distinguish fixed support from a simultaneous change in two pathways. These are conditional statements about the model.
 
 ## Guide to the working paper
 

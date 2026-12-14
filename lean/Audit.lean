@@ -1,4 +1,6 @@
 import Hearing
+import Hearing.Molecular
+import Hearing.Graph
 
 -- A dependency audit for the main results. Inspect with lake env lean Audit.lean.
 #print axioms Hearing.flow_deriv
@@ -14,3 +16,20 @@ import Hearing
 #print axioms Hearing.capped_budget
 #print axioms Hearing.attaining_stages
 #print axioms Hearing.identify
+
+#print axioms Hearing.Graph.atomic_contact
+#print axioms Hearing.Graph.nearest
+#print axioms Hearing.Graph.contact_monotone
+#print axioms Hearing.Graph.common_contacts
+#print axioms Hearing.Graph.serine_switch
+#print axioms Hearing.Graph.shortest_witness
+#print axioms Hearing.Graph.strongest_overlap
+#print axioms Hearing.Molecular.binding_iff
+#print axioms Hearing.Molecular.saturation
+#print axioms Hearing.Molecular.more_agonist
+#print axioms Hearing.Molecular.more_competitor
+#print axioms Hearing.Molecular.coupled_flow
+#print axioms Hearing.Molecular.steady
+#print axioms Hearing.Molecular.lower_iff
+#print axioms Hearing.Molecular.fixed_support
+#print axioms Hearing.Molecular.reversal

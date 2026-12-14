@@ -22,6 +22,12 @@ $$
 
 All rates, limits and simulations are illustrative. The model has no validated conversion to hearing loss in decibels and provides no clinical guidance.
 
+## From a binding pocket to the recovery model
+
+[Research graph and methods](research/README.md) · [Illustrated note](research/molecular.pdf) · [Interactive molecular viewer](research/molecular.html)
+
+The citation graph connects Manalo’s hearing study to an A₂B structure through work on myelination and ligand binding. The molecular graph compares four structures. In the adenosine-bound model, Lean checks that the shortest receptor–ligand heavy-atom distance is between Asn254 OD1 and adenosine N6. A separate [binding proof](lean/Hearing/Molecular.lean) derives receptor occupancy and shows how reduced injury signaling and reduced support can have opposing effects. Distances alone do not establish these functional effects.
+
 ## Machine-checked mathematics
 
 [Lean 4 proof guide](lean/README.md) · [Theorems](lean/Hearing.lean) · [Axiom audit](lean/Audit.lean)

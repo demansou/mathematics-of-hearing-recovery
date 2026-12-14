@@ -24,7 +24,7 @@ open scoped Topology
 namespace Hearing
 
 /-- The deficit equation's right-hand side. -/
-def rate (a b u d : ℝ) := b*u - (a + b*u)*d
+@[expose] def rate (a b u d : ℝ) := b*u - (a + b*u)*d
 
 /-- Constant-drive solution, with initial deficit d at time zero. -/
 def flow (a b u d t : ℝ) : ℝ :=

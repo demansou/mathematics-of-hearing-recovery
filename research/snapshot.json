@@ -1,0 +1,8979 @@
+{
+ "roots": [
+  "W3094766103",
+  "W4312212530",
+  "W4312179380",
+  "W3171797675"
+ ],
+ "records": {
+  "W10948360": {
+   "title": "Molecular interaction between type 2 diabetes and Alzheimer’s disease through cross-seeding of protein misfolding",
+   "year": 2017,
+   "doi": "10.1038/mp.2016.230",
+   "n": 51,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1122507964": {
+   "title": "Hypoxia metabolism in ageing",
+   "year": 2015,
+   "doi": "10.18632/aging.100782",
+   "n": 7,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1129063180": {
+   "title": "Relationship between chronic disturbance of 2,3-diphosphoglycerate metabolism in erythrocytes and Alzheimer disease",
+   "year": 2016,
+   "doi": "10.2174/1871527314666150821103444",
+   "n": 0,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1199870172": {
+   "title": "Universal allosteric mechanism for Gα activation by GPCRs",
+   "year": 2015,
+   "doi": "10.1038/nature14663",
+   "n": 75,
+   "refs": [
+    "W2132629607"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2132629607"
+    ],
+    []
+   ]
+  },
+  "W156675924": {
+   "title": "Myelin Formation, Structure and Biochemistry",
+   "year": 1999,
+   "doi": null,
+   "n": 11,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1784703590": {
+   "title": "Caffeine Consumption Prevents Memory Impairment, Neuronal Damage, and Adenosine A2A Receptors Upregulation in the Hippocampus of a Rat Model of Sporadic Dementia",
+   "year": 2013,
+   "doi": "10.3233/jad-111982",
+   "n": 65,
+   "refs": [
+    "W2016036161",
+    "W2136717001"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2016036161",
+     "W2136717001"
+    ]
+   ]
+  },
+  "W180620693": {
+   "title": "Adenosine Receptors and Inflammation",
+   "year": 2009,
+   "doi": "10.1007/978-3-540-89615-9_8",
+   "n": 329,
+   "refs": [
+    "W2106861254"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W1833104430": {
+   "title": "[19] Integrated methods for the construction of three-dimensional models and computational probing of structure-function relations in G protein-coupled receptors",
+   "year": 1995,
+   "doi": "10.1016/s1043-9471(05)80049-7",
+   "n": 115,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W195534244": {
+   "title": "A Metabolic Basis for Alzheimer Disease",
+   "year": 2003,
+   "doi": "10.1023/a:1025678510480",
+   "n": 21,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1961123905": {
+   "title": "AMPK Activation Ameliorates Alzheimer's Disease-Like Pathology and Spatial Memory Impairment in a Streptozotocin-Induced Alzheimer's Disease Model in Rats",
+   "year": 2014,
+   "doi": "10.3233/jad-140564",
+   "n": 45,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1964606745": {
+   "title": "Adenosine and the Auditory System",
+   "year": 2009,
+   "doi": "10.2174/157015909789152155",
+   "n": 122,
+   "refs": [
+    "W1986969808",
+    "W2016036161",
+    "W2023509715",
+    "W2040520742",
+    "W2055007382",
+    "W2057648184",
+    "W2106861254",
+    "W2129004651",
+    "W2131478576",
+    "W2145211974",
+    "W2145758516"
+   ],
+   "common": [
+    [
+     "W2023509715",
+     "W2040520742",
+     "W2055007382",
+     "W2057648184",
+     "W2129004651",
+     "W2131478576",
+     "W2145211974"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    [
+     "W1986969808",
+     "W2016036161",
+     "W2145758516"
+    ]
+   ]
+  },
+  "W1965554200": {
+   "title": "Comparison of the potency of adenosine as an agonist at human adenosine receptors expressed in Chinese hamster ovary cells11Abbreviations: cAMP, cyclic adenosine 3′,5′-monophosphate; CHO, Chinese hamster ovary; NBMPR, nitrobenzylthioinosine; and NECA, 5′-N-ethyl carboxamido adenosine.",
+   "year": 2001,
+   "doi": "10.1016/s0006-2952(00)00570-0",
+   "n": 27,
+   "refs": [
+    "W2136717001"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2136717001"
+    ]
+   ]
+  },
+  "W1970462390": {
+   "title": "Development and degeneration of hearing in the c57/b16 mouse: Relation of electrophysiologic responses from the round window and cochlear nucleus to cochlear anatomy and behavioral responses",
+   "year": 1979,
+   "doi": "10.1288/00005537-197901000-00001",
+   "n": 13,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1971247019": {
+   "title": "Aging and the auditory brainstem response in mice with severe or minimal presbycusis",
+   "year": 1987,
+   "doi": "10.1016/0378-5955(87)90137-7",
+   "n": 29,
+   "refs": [
+    "W1970462390"
+   ],
+   "common": [
+    [
+     "W1970462390"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1975740938": {
+   "title": "The 2.6 Angstrom Crystal Structure of a Human A 2A Adenosine Receptor Bound to an Antagonist",
+   "year": 2008,
+   "doi": "10.1126/science.1164772",
+   "n": 53,
+   "refs": [
+    "W2059594639",
+    "W2106861254",
+    "W2145758516"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2059594639",
+     "W2106861254"
+    ],
+    [
+     "W2145758516"
+    ]
+   ]
+  },
+  "W1977213877": {
+   "title": "M2 microglia and macrophages drive oligodendrocyte differentiation during CNS remyelination",
+   "year": 2013,
+   "doi": "10.1038/nn.3469",
+   "n": 48,
+   "refs": [
+    "W2111256919"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2111256919"
+    ]
+   ]
+  },
+  "W1979265577": {
+   "title": "Molecular architecture of myelinated peripheral nerves is supported by calorie restriction with aging",
+   "year": 2009,
+   "doi": "10.1111/j.1474-9726.2009.00460.x",
+   "n": 81,
+   "refs": [
+    "W2013082085",
+    "W2029784001",
+    "W2051321058"
+   ],
+   "common": [
+    [
+     "W2013082085",
+     "W2029784001",
+     "W2051321058"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1980962873": {
+   "title": "Structure of an Agonist-Bound Human A 2A Adenosine Receptor",
+   "year": 2011,
+   "doi": "10.1126/science.1202793",
+   "n": 37,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W2059594639"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W2059594639"
+    ],
+    []
+   ]
+  },
+  "W1984979635": {
+   "title": "Elevated adenosine signaling via adenosine A2B receptor induces normal and sickle erythrocyte sphingosine kinase 1 activity",
+   "year": 2015,
+   "doi": "10.1182/blood-2014-08-595751",
+   "n": 54,
+   "refs": [
+    "W2046400750",
+    "W2106861254",
+    "W2116723965",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W2046400750",
+     "W2116723965",
+     "W2171564382"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W1985802000": {
+   "title": "Small molecule SIRT1 activators for the treatment of aging and age-related diseases",
+   "year": 2014,
+   "doi": "10.1016/j.tips.2013.12.004",
+   "n": 105,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1986969808": {
+   "title": "A functional role for adenosine A3 receptors: modulation of synaptic plasticity in the rat hippocampus",
+   "year": 2001,
+   "doi": "10.1016/s0304-3940(01)01633-0",
+   "n": 22,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1988873661": {
+   "title": "Bilateral sensorineural deafness in adenosine deaminase-deficient severe combined immunodeficiency",
+   "year": 2004,
+   "doi": "10.1016/j.jpeds.2003.10.055",
+   "n": 11,
+   "refs": [
+    "W2094842387"
+   ],
+   "common": [
+    [
+     "W2094842387"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W1993324234": {
+   "title": "Hypoxia and Inflammation",
+   "year": 2011,
+   "doi": "10.1056/nejmra0910283",
+   "n": 89,
+   "refs": [
+    "W2001189110"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110"
+    ],
+    [],
+    []
+   ]
+  },
+  "W1994827966": {
+   "title": "Antinociceptive Effects of Novel A2B Adenosine Receptor Antagonists",
+   "year": 2004,
+   "doi": "10.1124/jpet.103.056036",
+   "n": 36,
+   "refs": [
+    "W1999820883",
+    "W2049000129",
+    "W2106861254"
+   ],
+   "common": [
+    [
+     "W1999820883",
+     "W2049000129"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W1999820883": {
+   "title": "1,8-Disubstituted Xanthine Derivatives: Synthesis of Potent A2B-Selective Adenosine Receptor Antagonists",
+   "year": 2002,
+   "doi": "10.1021/jm011049y",
+   "n": 27,
+   "refs": [
+    "W1965554200",
+    "W2049000129"
+   ],
+   "common": [
+    [
+     "W2049000129"
+    ],
+    [
+     "W1965554200"
+    ],
+    [],
+    []
+   ]
+  },
+  "W2001189110": {
+   "title": "Cardioprotection by Ecto-5′-Nucleotidase (CD73) and A 2B Adenosine Receptors",
+   "year": 2007,
+   "doi": "10.1161/circulationaha.106.669697",
+   "n": 29,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2008813940": {
+   "title": "Ligand-Specific Binding and Activation of the Human Adenosine A2BReceptor",
+   "year": 2013,
+   "doi": "10.1021/bi3012065",
+   "n": 79,
+   "refs": [
+    "W1965554200",
+    "W1975740938",
+    "W1980962873",
+    "W1994827966",
+    "W2039399096",
+    "W2049864289",
+    "W2054427361",
+    "W2059594639",
+    "W2065207694",
+    "W2087620184",
+    "W2088162433",
+    "W2093777829",
+    "W2102513649",
+    "W2106861254",
+    "W2142322475",
+    "W2147237170",
+    "W2404404568",
+    "W4231144384"
+   ],
+   "common": [
+    [
+     "W1994827966",
+     "W2054427361",
+     "W2093777829"
+    ],
+    [
+     "W1965554200",
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2039399096",
+     "W2049864289",
+     "W2059594639",
+     "W2065207694",
+     "W2087620184",
+     "W2088162433",
+     "W2093777829",
+     "W2106861254",
+     "W2142322475",
+     "W2147237170",
+     "W2404404568",
+     "W4231144384"
+    ],
+    []
+   ]
+  },
+  "W2011306112": {
+   "title": "Age-related decreases in endocochlear potential are associated with vascular abnormalities in the stria vascularis",
+   "year": 1996,
+   "doi": "10.1016/s0378-5955(96)90017-9",
+   "n": 20,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2013082085": {
+   "title": "Age-induced decrease of glycoprotein Po and myelin basic protein gene expression in the rat sciatic nerve. Repair by steroid derivatives",
+   "year": 1998,
+   "doi": "10.1016/s0306-4522(97)00628-3",
+   "n": 40,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2013496968": {
+   "title": "A physiological place–frequency map of the cochlea in the CBA/J mouse",
+   "year": 2004,
+   "doi": "10.1016/j.heares.2004.08.011",
+   "n": 29,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2015731194": {
+   "title": "Elevated Placental Adenosine Signaling Contributes to the Pathogenesis of Preeclampsia",
+   "year": 2014,
+   "doi": "10.1161/circulationaha.114.013740",
+   "n": 36,
+   "refs": [
+    "W2046400750",
+    "W2054427361",
+    "W2137161025",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W2046400750",
+     "W2054427361",
+     "W2137161025",
+     "W2171564382"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2016036161": {
+   "title": "Neuroprotection by adenosine in the brain: From A1 receptor activation to A2A receptor blockade",
+   "year": 2005,
+   "doi": "10.1007/s11302-005-0649-1",
+   "n": 388,
+   "refs": [
+    "W1986969808",
+    "W2086069748",
+    "W2106861254",
+    "W2145758516"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2106861254"
+    ],
+    [
+     "W1986969808",
+     "W2086069748",
+     "W2145758516"
+    ]
+   ]
+  },
+  "W2017194107": {
+   "title": "Neural mobilization promotes nerve regeneration by nerve growth factor and myelin protein zero increased after sciatic nerve injury",
+   "year": 2014,
+   "doi": "10.3109/08977194.2014.953630",
+   "n": 54,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2023509715": {
+   "title": "Noise exposure induces up-regulation of ecto-nucleoside triphosphate diphosphohydrolases 1 and 2 in rat cochlea",
+   "year": 2004,
+   "doi": "10.1016/j.neuroscience.2004.04.023",
+   "n": 68,
+   "refs": [
+    "W2131478576"
+   ],
+   "common": [
+    [
+     "W2131478576"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2025766653": {
+   "title": "Role of Histidine Residues in the Adenosine A2a Receptor Ligand Binding Site",
+   "year": 1994,
+   "doi": "10.1046/j.1471-4159.1994.63041477.x",
+   "n": 0,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2027619264": {
+   "title": "P‐0 Glycoprotein Overexpression Causes Congenital Hypomyelination Of Peripheral Nerves",
+   "year": 2000,
+   "doi": "10.1046/j.1529-8027.2000.absjun-12.x",
+   "n": 0,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2029784001": {
+   "title": "Influence of aging on peripheral nerve function and regeneration",
+   "year": 2000,
+   "doi": "10.1111/j.1529-8027.2000.00026.x",
+   "n": 134,
+   "refs": [
+    "W2013082085",
+    "W2051321058"
+   ],
+   "common": [
+    [
+     "W2013082085",
+     "W2051321058"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2032169621": {
+   "title": "Transcriptional control of adenosine signaling by hypoxia-inducible transcription factors during ischemic or inflammatory disease",
+   "year": 2012,
+   "doi": "10.1007/s00109-012-0988-7",
+   "n": 114,
+   "refs": [
+    "W1993324234",
+    "W2001189110",
+    "W2100363461"
+   ],
+   "common": [
+    [
+     "W1993324234"
+    ],
+    [
+     "W2001189110",
+     "W2100363461"
+    ],
+    [],
+    []
+   ]
+  },
+  "W2039399096": {
+   "title": "Structural Basis for Allosteric Regulation of GPCRs by Sodium Ions",
+   "year": 2012,
+   "doi": "10.1126/science.1219218",
+   "n": 56,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2102513649",
+    "W2124026197",
+    "W2142322475",
+    "W2180229411"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2124026197",
+     "W2142322475",
+     "W2180229411"
+    ],
+    []
+   ]
+  },
+  "W2040520742": {
+   "title": "Expression and function of adenosine receptors in the chinchilla cochlea",
+   "year": 1997,
+   "doi": "10.1016/s0378-5955(96)00204-3",
+   "n": 55,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2042887543": {
+   "title": "Negative consequences of uncorrected hearing loss—a review",
+   "year": 2003,
+   "doi": "10.3109/14992020309074639",
+   "n": 21,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2046124737": {
+   "title": "Age-Related Defects in Erythrocyte 2,3-Diphosphoglycerate Metabolism in Dementia",
+   "year": 2013,
+   "doi": "10.14336/ad.2013.0400244",
+   "n": 43,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2046400750": {
+   "title": "Adenosine Deaminase-deficient Mice Generated Using a Two-stage Genetic Engineering Strategy Exhibit a Combined Immunodeficiency",
+   "year": 1998,
+   "doi": "10.1074/jbc.273.9.5093",
+   "n": 41,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2046467234": {
+   "title": "Adenosine receptors: G protein-mediated signalling and the role of accessory proteins",
+   "year": 2002,
+   "doi": "10.1016/s0898-6568(01)00235-2",
+   "n": 120,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2048893204": {
+   "title": "Sugar for the brain: the role of glucose in physiological and pathological brain function",
+   "year": 2013,
+   "doi": "10.1016/j.tins.2013.07.001",
+   "n": 108,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2048926737": {
+   "title": "Mechanisms of neuroimmune gene induction in alcoholism",
+   "year": 2015,
+   "doi": "10.1007/s00213-015-3906-1",
+   "n": 121,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2049000129": {
+   "title": "Penetration of adenosine antagonists into mouse brain as determined by ex vivo binding",
+   "year": 1992,
+   "doi": "10.1016/0006-2952(92)90257-j",
+   "n": 19,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2049864289": {
+   "title": "Orthogonal Activation of the Reengineered A3Adenosine Receptor (Neoceptor) Using Tailored Nucleoside Agonists",
+   "year": 2006,
+   "doi": "10.1021/jm050968b",
+   "n": 56,
+   "refs": [
+    "W2106861254"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2051300727": {
+   "title": "Repopulation of cochlear macrophages in murine hematopoietic progenitor cell chimeras: The role of CX3CR1",
+   "year": 2007,
+   "doi": "10.1002/cne.21583",
+   "n": 23,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2051321058": {
+   "title": "Aging in peripheral nerves: regulation of myelin protein genes by steroid hormones",
+   "year": 2000,
+   "doi": "10.1016/s0301-0082(99)00028-3",
+   "n": 166,
+   "refs": [
+    "W2013082085"
+   ],
+   "common": [
+    [
+     "W2013082085"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2052643013": {
+   "title": "BAY60-6583 Acts as a Partial Agonist at Adenosine A2B Receptors",
+   "year": 2014,
+   "doi": "10.1124/jpet.113.210849",
+   "n": 58,
+   "refs": [
+    "W1999820883",
+    "W2001189110",
+    "W2008813940",
+    "W2039399096",
+    "W2073654245",
+    "W2088162433",
+    "W2093777829",
+    "W2100363461",
+    "W2106861254",
+    "W2147237170"
+   ],
+   "common": [
+    [
+     "W1999820883",
+     "W2093777829"
+    ],
+    [
+     "W2001189110",
+     "W2008813940",
+     "W2100363461"
+    ],
+    [
+     "W2008813940",
+     "W2039399096",
+     "W2073654245",
+     "W2088162433",
+     "W2093777829",
+     "W2106861254",
+     "W2147237170"
+    ],
+    []
+   ]
+  },
+  "W2052886290": {
+   "title": "Neuroinflammation and Cognitive Aging",
+   "year": 2010,
+   "doi": "10.1007/s11920-009-0082-1",
+   "n": 62,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2053430145": {
+   "title": "Conditional Deletion of Atoh1 Reveals Distinct Critical Periods for Survival and Function of Hair Cells in the Organ of Corti",
+   "year": 2013,
+   "doi": "10.1523/jneurosci.5606-12.2013",
+   "n": 46,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2054427361": {
+   "title": "Excess adenosine in murine penile erectile tissues contributes to priapism via A2B adenosine receptor signaling",
+   "year": 2008,
+   "doi": "10.1172/jci33467",
+   "n": 53,
+   "refs": [
+    "W2046400750",
+    "W2100115694",
+    "W2106861254"
+   ],
+   "common": [
+    [
+     "W2046400750",
+     "W2100115694"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2055007382": {
+   "title": "Correlation of Cochlear Blood Supply with Mitochondrial DNA Common Deletion in Presbyacusis",
+   "year": 2004,
+   "doi": "10.1080/00016480410016586",
+   "n": 13,
+   "refs": [
+    "W2129004651",
+    "W2145211974"
+   ],
+   "common": [
+    [
+     "W2129004651",
+     "W2145211974"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2056897758": {
+   "title": "Oxygen sensing, HIF-1α stabilization and potential therapeutic strategies",
+   "year": 2002,
+   "doi": "10.1007/s00424-001-0759-8",
+   "n": 33,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2057648184": {
+   "title": "Differential distribution of adenosine receptors in rat cochlea",
+   "year": 2007,
+   "doi": "10.1007/s00441-006-0374-2",
+   "n": 52,
+   "refs": [
+    "W1986969808",
+    "W2016036161",
+    "W2040520742",
+    "W2106861254",
+    "W2145758516"
+   ],
+   "common": [
+    [
+     "W2040520742"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    [
+     "W1986969808",
+     "W2016036161",
+     "W2145758516"
+    ]
+   ]
+  },
+  "W2059594639": {
+   "title": "Site-directed Mutagenesis Identifies Residues Involved in Ligand Recognition in the Human A2a Adenosine Receptor",
+   "year": 1995,
+   "doi": "10.1074/jbc.270.23.13987",
+   "n": 40,
+   "refs": [
+    "W1833104430",
+    "W2025766653"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1833104430",
+     "W2025766653"
+    ],
+    []
+   ]
+  },
+  "W2063206709": {
+   "title": "Aberrant Schwann Cell Lipid Metabolism Linked to Mitochondrial Deficits Leads to Axon Degeneration and Neuropathy",
+   "year": 2013,
+   "doi": "10.1016/j.neuron.2013.01.012",
+   "n": 42,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2065207694": {
+   "title": "Probing the Binding Site of the A1Adenosine Receptor Reengineered for Orthogonal Recognition by Tailored Nucleosides",
+   "year": 2007,
+   "doi": "10.1021/bi7001828",
+   "n": 51,
+   "refs": [
+    "W2049864289",
+    "W2059594639",
+    "W2106861254"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2049864289",
+     "W2059594639",
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2067028731": {
+   "title": "Vascular and Neurogenic Rejuvenation of the Aging Mouse Brain by Young Systemic Factors",
+   "year": 2014,
+   "doi": "10.1126/science.1251141",
+   "n": 35,
+   "refs": [
+    "W1977213877",
+    "W2111256919"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W1977213877",
+     "W2111256919"
+    ]
+   ]
+  },
+  "W2067975928": {
+   "title": "Normal Cognitive Aging",
+   "year": 2013,
+   "doi": "10.1016/j.cger.2013.07.002",
+   "n": 93,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2068141324": {
+   "title": "Probing biased/partial agonism at the G protein-coupled A2B adenosine receptor",
+   "year": 2014,
+   "doi": "10.1016/j.bcp.2014.05.008",
+   "n": 57,
+   "refs": [
+    "W2052643013"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2052643013"
+    ],
+    []
+   ]
+  },
+  "W2069436393": {
+   "title": "Oxidative stress, inflamm-aging and immunosenescence",
+   "year": 2011,
+   "doi": "10.1016/j.jprot.2011.06.005",
+   "n": 107,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2073490328": {
+   "title": "ATP-gated ion channels mediate adaptation to elevated sound levels",
+   "year": 2013,
+   "doi": "10.1073/pnas.1222295110",
+   "n": 42,
+   "refs": [
+    "W2131478576"
+   ],
+   "common": [
+    [
+     "W2131478576"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2073654245": {
+   "title": "The second extracellular loop of GPCRs determines subtype-selectivity and controls efficacy as evidenced by loop exchange study at A2 adenosine receptors",
+   "year": 2013,
+   "doi": "10.1016/j.bcp.2013.03.005",
+   "n": 53,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2008813940",
+    "W2039399096",
+    "W2087620184",
+    "W2088162433",
+    "W2093777829",
+    "W2102513649",
+    "W2142322475",
+    "W2147237170"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2008813940",
+     "W2102513649"
+    ],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2008813940",
+     "W2039399096",
+     "W2087620184",
+     "W2088162433",
+     "W2093777829",
+     "W2142322475",
+     "W2147237170"
+    ],
+    []
+   ]
+  },
+  "W2076904179": {
+   "title": "A mouse model for visualization and conditional mutations in the erythroid lineage",
+   "year": 2004,
+   "doi": "10.1182/blood-2003-05-1442",
+   "n": 44,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2078837421": {
+   "title": "Effects of pH on responses to adenosine, CGS 21680, carbachol and nitroprusside in the isolated perfused superior mesenteric arterial bed of the rat",
+   "year": 1995,
+   "doi": "10.1111/j.1476-5381.1995.tb17220.x",
+   "n": 28,
+   "refs": [
+    "W2025766653"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2025766653"
+    ],
+    []
+   ]
+  },
+  "W2085043682": {
+   "title": "Identification of Adenosine Receptor Subtypes Expressed in the Human Endothelial-Like ECV304 Cells",
+   "year": 2005,
+   "doi": "10.1159/000084547",
+   "n": 27,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2086069748": {
+   "title": "Modification of adenosine modulation of synaptic transmission in the hippocampus of aged rats",
+   "year": 2000,
+   "doi": "10.1038/sj.bjp.0703736",
+   "n": 31,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2086400668": {
+   "title": "Microglia activation triggers astrocyte-mediated modulation of excitatory neurotransmission",
+   "year": 2011,
+   "doi": "10.1073/pnas.1111098109",
+   "n": 87,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2087620184": {
+   "title": "Three “hotspots” important for adenosine A2B receptor activation: a mutational analysis of transmembrane domains 4 and 5 and the second extracellular loop",
+   "year": 2011,
+   "doi": "10.1007/s11302-011-9251-x",
+   "n": 48,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2001189110",
+    "W2088162433",
+    "W2102513649",
+    "W2147237170"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110",
+     "W2102513649"
+    ],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2088162433",
+     "W2147237170"
+    ],
+    []
+   ]
+  },
+  "W2088162433": {
+   "title": "The four cysteine residues in the second extracellular loop of the human adenosine A2B receptor: Role in ligand binding and receptor function",
+   "year": 2011,
+   "doi": "10.1016/j.bcp.2011.05.008",
+   "n": 58,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W2093777829",
+    "W2147237170",
+    "W2404404568"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W2093777829",
+     "W2147237170",
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W2089043139": {
+   "title": "Using caffeine and other adenosine receptor antagonists and agonists as therapeutic tools against neurodegenerative diseases: A review",
+   "year": 2014,
+   "doi": "10.1016/j.lfs.2014.01.083",
+   "n": 106,
+   "refs": [
+    "W2093777829",
+    "W2106861254",
+    "W2142322475"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [],
+    [
+     "W2093777829",
+     "W2106861254",
+     "W2142322475"
+    ],
+    []
+   ]
+  },
+  "W2089532303": {
+   "title": "Succinate is an inflammatory signal that induces IL-1β through HIF-1α",
+   "year": 2013,
+   "doi": "10.1038/nature11986",
+   "n": 30,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2093777829": {
+   "title": "Recent developments in adenosine receptor ligands and their potential as novel drugs",
+   "year": 2010,
+   "doi": "10.1016/j.bbamem.2010.12.017",
+   "n": 187,
+   "refs": [
+    "W1975740938",
+    "W1994827966",
+    "W1999820883",
+    "W2001189110",
+    "W2106861254",
+    "W4231144384"
+   ],
+   "common": [
+    [
+     "W1994827966",
+     "W1999820883"
+    ],
+    [
+     "W2001189110"
+    ],
+    [
+     "W1975740938",
+     "W2106861254",
+     "W4231144384"
+    ],
+    []
+   ]
+  },
+  "W2094842387": {
+   "title": "Sensorineural deafness in siblings with adenosine deaminase deficiency",
+   "year": 1996,
+   "doi": "10.1016/0387-7604(96)00014-9",
+   "n": 11,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2096823883": {
+   "title": "Adenosine, Adenosine Receptors and Their Role in Glucose Homeostasis and Lipid Metabolism",
+   "year": 2013,
+   "doi": "10.1002/jcp.24352",
+   "n": 104,
+   "refs": [
+    "W1965554200"
+   ],
+   "common": [
+    [],
+    [
+     "W1965554200"
+    ],
+    [],
+    []
+   ]
+  },
+  "W2098930053": {
+   "title": "Interleukin-6 in Aging and Chronic Disease: A Magnificent Pathway",
+   "year": 2006,
+   "doi": "10.1093/gerona/61.6.575",
+   "n": 163,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2099005297": {
+   "title": "CX3CR1 Deficiency Leads to Impairment of Hippocampal Cognitive Function and Synaptic Plasticity",
+   "year": 2011,
+   "doi": "10.1523/jneurosci.3667-11.2011",
+   "n": 44,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2100115694": {
+   "title": "The Use of Enzyme Therapy to Regulate the Metabolic and Phenotypic Consequences of Adenosine Deaminase Deficiency in Mice. Differential impact on pulmonary and immunologic abnormalities",
+   "year": 2000,
+   "doi": "10.1074/jbc.m005153200",
+   "n": 38,
+   "refs": [
+    "W2046400750"
+   ],
+   "common": [
+    [
+     "W2046400750"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2100363461": {
+   "title": "The resurgence of A2B adenosine receptor signaling",
+   "year": 2010,
+   "doi": "10.1016/j.bbamem.2010.05.016",
+   "n": 166,
+   "refs": [
+    "W1965554200",
+    "W2001189110",
+    "W2100115694",
+    "W2404404568"
+   ],
+   "common": [
+    [
+     "W2100115694"
+    ],
+    [
+     "W1965554200",
+     "W2001189110"
+    ],
+    [
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W2102513649": {
+   "title": "Agonist-bound adenosine A2A receptor structures reveal common features of GPCR activation",
+   "year": 2011,
+   "doi": "10.1038/nature10136",
+   "n": 46,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2124026197"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2124026197"
+    ],
+    []
+   ]
+  },
+  "W2104083311": {
+   "title": "AMPK: Lessons from transgenic and knockout animals",
+   "year": 2009,
+   "doi": "10.2741/3229",
+   "n": 155,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2104234755": {
+   "title": "RELION: Implementation of a Bayesian approach to cryo-EM structure determination",
+   "year": 2012,
+   "doi": "10.1016/j.jsb.2012.09.006",
+   "n": 46,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2106861254": {
+   "title": "International Union of Pharmacology. XXV. Nomenclature and Classification of Adenosine Receptors",
+   "year": 2001,
+   "doi": "10.1016/s0031-6997(24)01511-4",
+   "n": 354,
+   "refs": [
+    "W1965554200",
+    "W2059594639",
+    "W2136717001",
+    "W2404404568"
+   ],
+   "common": [
+    [],
+    [
+     "W1965554200"
+    ],
+    [
+     "W2059594639",
+     "W2404404568"
+    ],
+    [
+     "W2136717001"
+    ]
+   ]
+  },
+  "W2109014958": {
+   "title": "The G-Protein-Coupled Receptors in the Human Genome Form Five Main Families. Phylogenetic Analysis, Paralogon Groups, and Fingerprints",
+   "year": 2003,
+   "doi": "10.1124/mol.63.6.1256",
+   "n": 40,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2111126213": {
+   "title": "Age-related expression of adenosine receptors in brain from the senescence-accelerated mouse",
+   "year": 2009,
+   "doi": "10.1016/j.exger.2009.04.006",
+   "n": 62,
+   "refs": [
+    "W2016036161",
+    "W2086069748",
+    "W2106861254",
+    "W2145758516"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2106861254"
+    ],
+    [
+     "W2016036161",
+     "W2086069748",
+     "W2145758516"
+    ]
+   ]
+  },
+  "W2111256919": {
+   "title": "Rejuvenation of Regeneration in the Aging Central Nervous System",
+   "year": 2012,
+   "doi": "10.1016/j.stem.2011.11.019",
+   "n": 30,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2114808612": {
+   "title": "Adenosine and synaptic plasticity",
+   "year": 2001,
+   "doi": "10.1002/ddr.1125",
+   "n": 66,
+   "refs": [
+    "W2136717001"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2136717001"
+    ]
+   ]
+  },
+  "W2116723965": {
+   "title": "Elevated sphingosine-1-phosphate promotes sickling and sickle cell disease progression",
+   "year": 2014,
+   "doi": "10.1172/jci74604",
+   "n": 36,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2118924632": {
+   "title": "AMPK agonist AICAR improves cognition and motor coordination in young and aged mice",
+   "year": 2014,
+   "doi": "10.1101/lm.033332.113",
+   "n": 67,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2121443918": {
+   "title": "Molecular Determinants of CGS21680 Binding to the Human Adenosine A2A Receptor",
+   "year": 2015,
+   "doi": "10.1124/mol.114.097360",
+   "n": 46,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2025766653",
+    "W2039399096",
+    "W2059594639",
+    "W2073654245",
+    "W2078837421",
+    "W2102513649",
+    "W2142322475"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2025766653",
+     "W2039399096",
+     "W2059594639",
+     "W2073654245",
+     "W2078837421",
+     "W2142322475"
+    ],
+    []
+   ]
+  },
+  "W2122522567": {
+   "title": "Hearing Loss and Cognitive Decline in Older Adults",
+   "year": 2013,
+   "doi": "10.1001/jamainternmed.2013.1868",
+   "n": 44,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2124026197": {
+   "title": "Features and development of Coot",
+   "year": 2010,
+   "doi": "10.1107/s0907444910007493",
+   "n": 42,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2129004651": {
+   "title": "Influence of Lecithin on Mitochondrial DNA and Age‐Related Hearing Loss",
+   "year": 2002,
+   "doi": "10.1067/mhn.2002.127627",
+   "n": 15,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2129155846": {
+   "title": "Chronic Inflammation (Inflammaging) and Its Potential Contribution to Age-Associated Diseases",
+   "year": 2014,
+   "doi": "10.1093/gerona/glu057",
+   "n": 233,
+   "refs": [
+    "W2098930053"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2098930053"
+    ]
+   ]
+  },
+  "W2131478576": {
+   "title": "Vesicular Storage of Adenosine Triphosphate in the Guinea-pig Cochlear Lateral Wall and Concentrations of ATP in the Endolymph during Sound Exposure and Hypoxia",
+   "year": 2001,
+   "doi": "10.1080/000164801300006209",
+   "n": 22,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2132629607": {
+   "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+   "year": 2004,
+   "doi": "10.1002/jcc.20084",
+   "n": 37,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2132864045": {
+   "title": "Bone marrow‐derived cells expressing Iba1 are constitutively present as resident tissue macrophages in the mouse cochlea",
+   "year": 2008,
+   "doi": "10.1002/jnr.21625",
+   "n": 30,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2136150072": {
+   "title": "Beneficial and detrimental role of adenosine signaling in diseases and therapy",
+   "year": 2015,
+   "doi": "10.1152/japplphysiol.00350.2015",
+   "n": 137,
+   "refs": [
+    "W1965554200",
+    "W2001189110",
+    "W2015731194",
+    "W2054427361",
+    "W2093777829",
+    "W2137161025",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W2015731194",
+     "W2054427361",
+     "W2093777829",
+     "W2137161025",
+     "W2171564382"
+    ],
+    [
+     "W1965554200",
+     "W2001189110"
+    ],
+    [
+     "W2093777829"
+    ],
+    []
+   ]
+  },
+  "W2136717001": {
+   "title": "Actions of Caffeine in the Brain with Special Reference to Factors That Contribute to Its Widespread Use",
+   "year": 1999,
+   "doi": "10.1016/s0031-6997(24)01396-6",
+   "n": 514,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2137161025": {
+   "title": "Elevated Ecto-5'-nucleotidase-Mediated Increased Renal Adenosine Signaling Via A2B Adenosine Receptor Contributes to Chronic Hypertension",
+   "year": 2013,
+   "doi": "10.1161/circresaha.111.300166",
+   "n": 60,
+   "refs": [
+    "W1993324234",
+    "W2054427361",
+    "W2106861254",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W1993324234",
+     "W2054427361",
+     "W2171564382"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2139731089": {
+   "title": "Age-Related Hearing Loss in C57BL/6J Mice has both Frequency-Specific and Non-Frequency-Specific Components that Produce a Hyperacusis-Like Exaggeration of the Acoustic Startle Reflex",
+   "year": 2007,
+   "doi": "10.1007/s10162-007-0098-3",
+   "n": 37,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2141114982": {
+   "title": "Synaptic Plasticity: Multiple Forms, Functions, and Mechanisms",
+   "year": 2007,
+   "doi": "10.1038/sj.npp.1301559",
+   "n": 332,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2142322475": {
+   "title": "Structure of the Adenosine A2A Receptor in Complex with ZM241385 and the Xanthines XAC and Caffeine",
+   "year": 2011,
+   "doi": "10.1016/j.str.2011.06.014",
+   "n": 49,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2102513649",
+    "W2124026197",
+    "W2180229411"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2124026197",
+     "W2180229411"
+    ],
+    []
+   ]
+  },
+  "W2145211974": {
+   "title": "Effects of Dietary Restriction and Antioxidants on Presbyacusis",
+   "year": 2000,
+   "doi": "10.1097/00005537-200005000-00003",
+   "n": 65,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2145758516": {
+   "title": "The Role and Regulation of Adenosine in the Central Nervous System",
+   "year": 2001,
+   "doi": "10.1146/annurev.neuro.24.1.31",
+   "n": 164,
+   "refs": [
+    "W2136717001"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2136717001"
+    ]
+   ]
+  },
+  "W2147237170": {
+   "title": "GPCR structure and activation: an essential role for the first extracellular loop in activating the adenosine A 2B receptor",
+   "year": 2010,
+   "doi": "10.1096/fj.10-164319",
+   "n": 47,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W2001189110"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110"
+    ],
+    [
+     "W1833104430",
+     "W1975740938"
+    ],
+    []
+   ]
+  },
+  "W2148732408": {
+   "title": "P0 Glycoprotein Overexpression Causes Congenital Hypomyelination of Peripheral Nerves",
+   "year": 2000,
+   "doi": "10.1083/jcb.148.5.1021",
+   "n": 60,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2159914115": {
+   "title": "Geroscience: Linking Aging to Chronic Disease",
+   "year": 2014,
+   "doi": "10.1016/j.cell.2014.10.039",
+   "n": 15,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2162772229": {
+   "title": "Adenosine",
+   "year": 2002,
+   "doi": "10.1016/s0896-6273(02)01067-x",
+   "n": 52,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2166841247": {
+   "title": "Cardiac and plasma lipid profiles in response to acute hypoxia in neonatal and young adult rats",
+   "year": 2010,
+   "doi": "10.1186/1476-511x-9-3",
+   "n": 28,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2170796558": {
+   "title": "Red cell 2,3‐diphosphoglycerate and oxygen affinity",
+   "year": 1977,
+   "doi": "10.1111/j.1365-2044.1977.tb10002.x",
+   "n": 65,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2171564382": {
+   "title": "Detrimental effects of adenosine signaling in sickle cell disease",
+   "year": 2010,
+   "doi": "10.1038/nm.2280",
+   "n": 43,
+   "refs": [
+    "W2054427361",
+    "W2100115694",
+    "W2106861254"
+   ],
+   "common": [
+    [
+     "W2054427361",
+     "W2100115694"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2180229411": {
+   "title": "PHENIX: a comprehensive Python-based system for macromolecular structure solution",
+   "year": 2010,
+   "doi": "10.1107/s0907444909052925",
+   "n": 73,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2206536916": {
+   "title": "Alterations in Glucose Metabolism on Cognition: A Possible Link Between Diabetes and Dementia",
+   "year": 2016,
+   "doi": "10.2174/1381612822666151209152013",
+   "n": 114,
+   "refs": [
+    "W2048893204"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2048893204"
+    ]
+   ]
+  },
+  "W2236009497": {
+   "title": "Pannexin1 channels dominate ATP release in the cochlea ensuring endocochlear potential and auditory receptor potential generation and hearing",
+   "year": 2015,
+   "doi": "10.1038/srep10762",
+   "n": 55,
+   "refs": [
+    "W2073490328"
+   ],
+   "common": [
+    [
+     "W2073490328"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2242613625": {
+   "title": "Acylcarnitines—old actors auditioning for new roles in metabolic physiology",
+   "year": 2015,
+   "doi": "10.1038/nrendo.2015.129",
+   "n": 89,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2256902667": {
+   "title": "A synopsis on the linkage between age-related dementias and vascular disorders",
+   "year": 2016,
+   "doi": "10.2174/1871527315666160202121809",
+   "n": 0,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2280969907": {
+   "title": "Molecular Basis of Ligand Dissociation from the Adenosine A2A Receptor",
+   "year": 2016,
+   "doi": "10.1124/mol.115.102657",
+   "n": 28,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W2039399096",
+    "W2059594639",
+    "W2142322475"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W2039399096",
+     "W2059594639",
+     "W2142322475"
+    ],
+    []
+   ]
+  },
+  "W2289120809": {
+   "title": "Metformin: A Hopeful Promise in Aging Research",
+   "year": 2016,
+   "doi": "10.1101/cshperspect.a025932",
+   "n": 110,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2290031963": {
+   "title": "Adenosine as a Multi-Signalling Guardian Angel in Human Diseases: When, Where and How Does it Exert its Protective Effects?",
+   "year": 2016,
+   "doi": "10.1016/j.tips.2016.02.006",
+   "n": 142,
+   "refs": [
+    "W2032169621",
+    "W2100363461",
+    "W3164176808"
+   ],
+   "common": [
+    [
+     "W2032169621"
+    ],
+    [
+     "W2100363461"
+    ],
+    [
+     "W3164176808"
+    ],
+    []
+   ]
+  },
+  "W2404404568": {
+   "title": "Why Are A2B Receptors Low-Affinity Adenosine Receptors? Mutation of Asn273 to Tyr Increases Affinity of Human A2B Receptor for 2-(1-Hexynyl)adenosine",
+   "year": 2000,
+   "doi": "10.1016/s0026-895x(24)12707-1",
+   "n": 35,
+   "refs": [
+    "W2059594639"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2059594639"
+    ],
+    []
+   ]
+  },
+  "W2436125142": {
+   "title": "Sustained Elevated Adenosine via ADORA2B Promotes Chronic Pain through Neuro-immune Interaction",
+   "year": 2016,
+   "doi": "10.1016/j.celrep.2016.05.080",
+   "n": 65,
+   "refs": [
+    "W1993324234",
+    "W1994827966",
+    "W2015731194",
+    "W2054427361",
+    "W2100115694",
+    "W2106861254",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W1993324234",
+     "W1994827966",
+     "W2015731194",
+     "W2054427361",
+     "W2100115694",
+     "W2171564382"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2466448487": {
+   "title": "Sphingosine-1-phosphate promotes erythrocyte glycolysis and oxygen release for adaptation to high-altitude hypoxia",
+   "year": 2016,
+   "doi": "10.1038/ncomms12086",
+   "n": 58,
+   "refs": [
+    "W1984979635",
+    "W2116723965",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W1984979635",
+     "W2116723965",
+     "W2171564382"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2489638061": {
+   "title": "Cochlear Hair Cell Densities and Inner-Ear Staining Techniques",
+   "year": 2001,
+   "doi": "10.1201/9781420038736-18",
+   "n": 0,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2499343687": {
+   "title": "Structure of the adenosine A2A receptor bound to an engineered G protein",
+   "year": 2016,
+   "doi": "10.1038/nature18966",
+   "n": 32,
+   "refs": [
+    "W1199870172",
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2039399096",
+    "W2102513649",
+    "W2121443918",
+    "W2124026197",
+    "W2142322475"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1199870172",
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2039399096",
+     "W2121443918",
+     "W2124026197",
+     "W2142322475"
+    ],
+    []
+   ]
+  },
+  "W2504097392": {
+   "title": "Hypoxia-mediated impaired erythrocyte Lands’ Cycle is pathogenic for sickle cell disease",
+   "year": 2016,
+   "doi": "10.1038/srep29637",
+   "n": 64,
+   "refs": [
+    "W1984979635",
+    "W2116723965",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W1984979635",
+     "W2116723965",
+     "W2171564382"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2510258949": {
+   "title": "Adenosine Deaminase Deficiency – More Than Just an Immunodeficiency",
+   "year": 2016,
+   "doi": "10.3389/fimmu.2016.00314",
+   "n": 66,
+   "refs": [
+    "W1988873661",
+    "W2046400750",
+    "W2094842387"
+   ],
+   "common": [
+    [
+     "W1988873661",
+     "W2046400750",
+     "W2094842387"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2515863781": {
+   "title": "Beneficial Role of Erythrocyte Adenosine A2B Receptor–Mediated AMP-Activated Protein Kinase Activation in High-Altitude Hypoxia",
+   "year": 2016,
+   "doi": "10.1161/circulationaha.116.021311",
+   "n": 50,
+   "refs": [
+    "W2076904179",
+    "W2106861254",
+    "W2116723965",
+    "W2136150072",
+    "W2137161025",
+    "W2171564382"
+   ],
+   "common": [
+    [
+     "W2116723965",
+     "W2136150072",
+     "W2137161025",
+     "W2171564382"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    [
+     "W2076904179"
+    ]
+   ]
+  },
+  "W2556511870": {
+   "title": "Adenosine and adenosine receptors in the pathogenesis and treatment of rheumatic diseases",
+   "year": 2016,
+   "doi": "10.1038/nrrheum.2016.178",
+   "n": 188,
+   "refs": [
+    "W2054427361",
+    "W2106861254"
+   ],
+   "common": [
+    [
+     "W2054427361"
+    ],
+    [],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W2581696375": {
+   "title": "Crystal Structure of an LSD-Bound Human Serotonin Receptor",
+   "year": 2017,
+   "doi": "10.1016/j.cell.2016.12.033",
+   "n": 93,
+   "refs": [
+    "W2124026197",
+    "W2180229411",
+    "W2499343687"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2124026197",
+     "W2180229411",
+     "W2499343687"
+    ],
+    []
+   ]
+  },
+  "W2587142564": {
+   "title": "mTORC1-independent TFEB activation via Akt inhibition promotes cellular clearance in neurodegenerative storage diseases",
+   "year": 2017,
+   "doi": "10.1038/ncomms14338",
+   "n": 69,
+   "refs": [
+    "W2053430145"
+   ],
+   "common": [
+    [
+     "W2053430145"
+    ],
+    [],
+    [],
+    [
+     "W2053430145"
+    ]
+   ]
+  },
+  "W2587625522": {
+   "title": "cryoSPARC: algorithms for rapid unsupervised cryo-EM structure determination",
+   "year": 2017,
+   "doi": "10.1038/nmeth.4169",
+   "n": 47,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2587964467": {
+   "title": "Transient auditory nerve demyelination as a new mechanism for hidden hearing loss",
+   "year": 2017,
+   "doi": "10.1038/ncomms14487",
+   "n": 70,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2596343924": {
+   "title": "Effects of Cdh23 single nucleotide substitutions on age-related hearing loss in C57BL/6 and 129S1/Sv mice and comparisons with congenic strains",
+   "year": 2017,
+   "doi": "10.1038/srep44450",
+   "n": 36,
+   "refs": [
+    "W2013496968",
+    "W2489638061"
+   ],
+   "common": [
+    [
+     "W2013496968",
+     "W2489638061"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2605671347": {
+   "title": "Mini-G proteins: Novel tools for studying GPCRs in their active conformation",
+   "year": 2017,
+   "doi": "10.1371/journal.pone.0175642",
+   "n": 52,
+   "refs": [
+    "W1199870172",
+    "W1980962873",
+    "W2102513649",
+    "W2499343687"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1199870172",
+     "W1980962873",
+     "W2499343687"
+    ],
+    []
+   ]
+  },
+  "W2608512240": {
+   "title": "Adenosine A1 and A2A Receptors in the Brain: Current Research and Their Role in Neurodegeneration",
+   "year": 2017,
+   "doi": "10.3390/molecules22040676",
+   "n": 140,
+   "refs": [
+    "W1784703590",
+    "W2016036161",
+    "W2086069748",
+    "W2089043139",
+    "W2111126213",
+    "W2114808612",
+    "W2145758516"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W1784703590",
+     "W2016036161",
+     "W2086069748",
+     "W2089043139",
+     "W2111126213",
+     "W2114808612",
+     "W2145758516"
+    ]
+   ]
+  },
+  "W2725591498": {
+   "title": "Restoring auditory cortex plasticity in adult mice by restricting thalamic adenosine signaling",
+   "year": 2017,
+   "doi": "10.1126/science.aaf4612",
+   "n": 69,
+   "refs": [
+    "W2049000129",
+    "W2145758516"
+   ],
+   "common": [
+    [
+     "W2049000129"
+    ],
+    [],
+    [],
+    [
+     "W2145758516"
+    ]
+   ]
+  },
+  "W2739598026": {
+   "title": "Loss of Brain Aerobic Glycolysis in Normal Human Aging",
+   "year": 2017,
+   "doi": "10.1016/j.cmet.2017.07.010",
+   "n": 64,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2743010525": {
+   "title": "The mechanisms of action of metformin",
+   "year": 2017,
+   "doi": "10.1007/s00125-017-4342-z",
+   "n": 61,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2757504816": {
+   "title": "Myelin development, plasticity, and pathology in the auditory system",
+   "year": 2017,
+   "doi": "10.1002/dneu.22538",
+   "n": 122,
+   "refs": [
+    "W2587964467"
+   ],
+   "common": [
+    [
+     "W2587964467"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2763516532": {
+   "title": "Chronic inflammation – inflammaging – in the ageing cochlea: A novel target for future presbycusis therapy",
+   "year": 2017,
+   "doi": "10.1016/j.arr.2017.10.002",
+   "n": 80,
+   "refs": [
+    "W2098930053",
+    "W2129155846"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2098930053",
+     "W2129155846"
+    ]
+   ]
+  },
+  "W2767550123": {
+   "title": "Extending the Structural View of Class B GPCRs",
+   "year": 2017,
+   "doi": "10.1016/j.tibs.2017.10.003",
+   "n": 87,
+   "refs": [
+    "W2499343687"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2499343687"
+    ],
+    []
+   ]
+  },
+  "W2769071992": {
+   "title": "Microglia and macrophages in brain homeostasis and disease",
+   "year": 2017,
+   "doi": "10.1038/nri.2017.125",
+   "n": 157,
+   "refs": [
+    "W1977213877"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W1977213877"
+    ]
+   ]
+  },
+  "W2769387217": {
+   "title": "Abnormal Microglia and Enhanced Inflammation-Related Gene Transcription in Mice with Conditional Deletion of Ctcf in Camk2a-Cre-Expressing Neurons",
+   "year": 2017,
+   "doi": "10.1523/jneurosci.0936-17.2017",
+   "n": 97,
+   "refs": [
+    "W2086400668",
+    "W2099005297"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2086400668",
+     "W2099005297"
+    ]
+   ]
+  },
+  "W2771502417": {
+   "title": "Macrophage-Mediated Glial Cell Elimination in the Postnatal Mouse Cochlea",
+   "year": 2017,
+   "doi": "10.3389/fnmol.2017.00407",
+   "n": 84,
+   "refs": [
+    "W1977213877",
+    "W2132864045"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W1977213877",
+     "W2132864045"
+    ]
+   ]
+  },
+  "W2774484667": {
+   "title": "Structural Mapping of Adenosine Receptor Mutations: Ligand Binding and Signaling Mechanisms",
+   "year": 2017,
+   "doi": "10.1016/j.tips.2017.11.001",
+   "n": 81,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2008813940",
+    "W2039399096",
+    "W2049864289",
+    "W2059594639",
+    "W2073654245",
+    "W2087620184",
+    "W2088162433",
+    "W2102513649",
+    "W2121443918",
+    "W2142322475",
+    "W2280969907",
+    "W2499343687"
+   ],
+   "common": [
+    [],
+    [
+     "W2008813940",
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2008813940",
+     "W2039399096",
+     "W2049864289",
+     "W2059594639",
+     "W2073654245",
+     "W2087620184",
+     "W2088162433",
+     "W2121443918",
+     "W2142322475",
+     "W2280969907",
+     "W2499343687"
+    ],
+    []
+   ]
+  },
+  "W2774982216": {
+   "title": "On the G protein-coupling selectivity of the native A2B adenosine receptor",
+   "year": 2017,
+   "doi": "10.1016/j.bcp.2017.12.003",
+   "n": 67,
+   "refs": [
+    "W1984979635",
+    "W2052643013",
+    "W2068141324",
+    "W2171564382",
+    "W2515863781"
+   ],
+   "common": [
+    [
+     "W1984979635",
+     "W2171564382",
+     "W2515863781"
+    ],
+    [],
+    [
+     "W2052643013",
+     "W2068141324"
+    ],
+    [
+     "W2515863781"
+    ]
+   ]
+  },
+  "W2775167938": {
+   "title": "Aging, Obesity, and Inflammatory Age-Related Diseases",
+   "year": 2017,
+   "doi": "10.3389/fimmu.2017.01745",
+   "n": 140,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2775170184": {
+   "title": "Human Adenosine A2A Receptor: Molecular Mechanism of Ligand Binding and Activation",
+   "year": 2017,
+   "doi": "10.3389/fphar.2017.00898",
+   "n": 76,
+   "refs": [
+    "W1199870172",
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2039399096",
+    "W2068141324",
+    "W2093777829",
+    "W2102513649",
+    "W2106861254",
+    "W2121443918",
+    "W2142322475",
+    "W2280969907",
+    "W2499343687",
+    "W2605671347"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1199870172",
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2039399096",
+     "W2068141324",
+     "W2093777829",
+     "W2106861254",
+     "W2121443918",
+     "W2142322475",
+     "W2280969907",
+     "W2499343687",
+     "W2605671347"
+    ],
+    []
+   ]
+  },
+  "W2781548160": {
+   "title": "Metabolic Abnormalities of Erythrocytes as a Risk Factor for Alzheimer's Disease",
+   "year": 2018,
+   "doi": "10.3389/fnins.2017.00728",
+   "n": 281,
+   "refs": [
+    "W1129063180",
+    "W195534244",
+    "W2046124737",
+    "W2170796558",
+    "W2206536916",
+    "W2256902667"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W1129063180",
+     "W195534244",
+     "W2046124737",
+     "W2170796558",
+     "W2206536916",
+     "W2256902667"
+    ]
+   ]
+  },
+  "W2785458335": {
+   "title": "Noise-Induced Dysregulation of Quaking RNA Binding Proteins Contributes to Auditory Nerve Demyelination and Hearing Loss",
+   "year": 2018,
+   "doi": "10.1523/jneurosci.2487-17.2018",
+   "n": 80,
+   "refs": [
+    "W2587964467"
+   ],
+   "common": [
+    [
+     "W2587964467"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2788731808": {
+   "title": "Macrophage-Derived Extracellular Succinate Licenses Neural Stem Cells to Suppress Chronic Neuroinflammation",
+   "year": 2018,
+   "doi": "10.1016/j.stem.2018.01.020",
+   "n": 65,
+   "refs": [
+    "W2089532303"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2089532303"
+    ]
+   ]
+  },
+  "W2789361216": {
+   "title": "Aerobic glycolysis and tau deposition in preclinical Alzheimer's disease",
+   "year": 2018,
+   "doi": "10.1016/j.neurobiolaging.2018.03.014",
+   "n": 21,
+   "refs": [
+    "W2739598026"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2739598026"
+    ]
+   ]
+  },
+  "W2790984926": {
+   "title": "Cryo-EM structure of the adenosine A2A receptor coupled to an engineered heterotrimeric G protein",
+   "year": 2018,
+   "doi": "10.7554/elife.35946",
+   "n": 53,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2039399096",
+    "W2102513649",
+    "W2104234755",
+    "W2106861254",
+    "W2121443918",
+    "W2142322475",
+    "W2180229411",
+    "W2499343687",
+    "W2605671347"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2039399096",
+     "W2104234755",
+     "W2106861254",
+     "W2121443918",
+     "W2142322475",
+     "W2180229411",
+     "W2499343687",
+     "W2605671347"
+    ],
+    []
+   ]
+  },
+  "W2791280007": {
+   "title": "The aminopyridine-3,5-dicarbonitrile core for the design of new non-nucleoside-like agonists of the human adenosine A2B receptor",
+   "year": 2018,
+   "doi": "10.1016/j.ejmech.2018.02.081",
+   "n": 53,
+   "refs": [
+    "W1980962873",
+    "W2001189110",
+    "W2008813940",
+    "W2052643013",
+    "W2068141324",
+    "W2093777829",
+    "W2102513649",
+    "W2290031963",
+    "W4231144384"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2001189110",
+     "W2008813940",
+     "W2102513649"
+    ],
+    [
+     "W1980962873",
+     "W2008813940",
+     "W2052643013",
+     "W2068141324",
+     "W2093777829",
+     "W2290031963",
+     "W4231144384"
+    ],
+    []
+   ]
+  },
+  "W2794843685": {
+   "title": "Microglia after Seizures and in Epilepsy",
+   "year": 2018,
+   "doi": "10.3390/cells7040026",
+   "n": 89,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2800497740": {
+   "title": "Young blood products: emerging treatment for Alzheimer's disease?",
+   "year": 2018,
+   "doi": "10.4103/1673-5374.230277",
+   "n": 19,
+   "refs": [
+    "W2067028731"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2067028731"
+    ]
+   ]
+  },
+  "W2800932870": {
+   "title": "Age-related cognitive impairment is associated with long-term neuroinflammation and oxidative stress in a mouse model of episodic systemic inflammation",
+   "year": 2018,
+   "doi": "10.1186/s12974-018-1059-y",
+   "n": 57,
+   "refs": [
+    "W2129155846",
+    "W2159914115"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2129155846",
+     "W2159914115"
+    ]
+   ]
+  },
+  "W2801805397": {
+   "title": "Tritium-labeled agonists as tools for studying adenosine A2B receptors",
+   "year": 2018,
+   "doi": "10.1007/s11302-018-9608-5",
+   "n": 58,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2001189110",
+    "W2052643013",
+    "W2068141324",
+    "W2073654245",
+    "W2093777829",
+    "W2102513649",
+    "W2106861254",
+    "W2121443918",
+    "W2142322475",
+    "W2581696375",
+    "W2774982216",
+    "W4231144384"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2001189110",
+     "W2102513649",
+     "W2774982216"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2052643013",
+     "W2068141324",
+     "W2073654245",
+     "W2093777829",
+     "W2106861254",
+     "W2121443918",
+     "W2142322475",
+     "W2581696375",
+     "W2774982216",
+     "W4231144384"
+    ],
+    []
+   ]
+  },
+  "W2805539079": {
+   "title": "Pharmacology of Adenosine Receptors: The State of the Art",
+   "year": 2018,
+   "doi": "10.1152/physrev.00049.2017",
+   "n": 448,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2102513649",
+    "W2106861254",
+    "W2290031963",
+    "W2436125142",
+    "W2499343687",
+    "W2556511870",
+    "W3164176808"
+   ],
+   "common": [
+    [
+     "W2436125142"
+    ],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2106861254",
+     "W2290031963",
+     "W2499343687",
+     "W2556511870",
+     "W3164176808"
+    ],
+    []
+   ]
+  },
+  "W2807506055": {
+   "title": "Association between age‑related hearing loss and cognitive decline in C57BL/6J mice",
+   "year": 2018,
+   "doi": "10.3892/mmr.2018.9118",
+   "n": 36,
+   "refs": [
+    "W2122522567"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2122522567"
+    ]
+   ]
+  },
+  "W2884081989": {
+   "title": "Inflammaging: a new immune–metabolic viewpoint for age-related diseases",
+   "year": 2018,
+   "doi": "10.1038/s41574-018-0059-4",
+   "n": 185,
+   "refs": [
+    "W2129155846",
+    "W2159914115"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2129155846",
+     "W2159914115"
+    ]
+   ]
+  },
+  "W2889733245": {
+   "title": "Development of an antibody fragment that stabilizes GPCR/G-protein complexes",
+   "year": 2018,
+   "doi": "10.1038/s41467-018-06002-w",
+   "n": 42,
+   "refs": [
+    "W1199870172",
+    "W2124026197",
+    "W2180229411",
+    "W2499343687"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1199870172",
+     "W2124026197",
+     "W2180229411",
+     "W2499343687"
+    ],
+    []
+   ]
+  },
+  "W2894791754": {
+   "title": "Red blood cells as an organ? How deep omics characterization of the most abundant cell in the human body highlights other systemic metabolic functions beyond oxygen transport",
+   "year": 2018,
+   "doi": "10.1080/14789450.2018.1531710",
+   "n": 124,
+   "refs": [
+    "W2466448487",
+    "W2504097392",
+    "W2515863781"
+   ],
+   "common": [
+    [
+     "W2504097392",
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2466448487",
+     "W2515863781"
+    ]
+   ]
+  },
+  "W2903922543": {
+   "title": "Adenosine Actions on Oligodendroglia and Myelination in Autism Spectrum Disorder",
+   "year": 2018,
+   "doi": "10.3389/fncel.2018.00482",
+   "n": 127,
+   "refs": [
+    "W2145758516",
+    "W2162772229",
+    "W2290031963"
+   ],
+   "common": [
+    [
+     "W2162772229"
+    ],
+    [],
+    [
+     "W2290031963"
+    ],
+    [
+     "W2145758516"
+    ]
+   ]
+  },
+  "W2904701356": {
+   "title": "Brain Glucose Metabolism: Integration of Energetics with Function",
+   "year": 2018,
+   "doi": "10.1152/physrev.00062.2017",
+   "n": 709,
+   "refs": [
+    "W2739598026"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2739598026"
+    ]
+   ]
+  },
+  "W2916213038": {
+   "title": "Young bone marrow transplantation preserves learning and memory in old mice",
+   "year": 2019,
+   "doi": "10.1038/s42003-019-0298-5",
+   "n": 42,
+   "refs": [
+    "W2067028731",
+    "W2111256919"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2067028731",
+     "W2111256919"
+    ]
+   ]
+  },
+  "W2916710245": {
+   "title": "Early Enzyme Replacement Therapy Improves Hearing and Immune Defects in Adenosine Deaminase Deficient-Mice",
+   "year": 2019,
+   "doi": "10.3389/fimmu.2019.00416",
+   "n": 39,
+   "refs": [
+    "W1964606745",
+    "W1988873661",
+    "W2046400750",
+    "W2100115694"
+   ],
+   "common": [
+    [
+     "W1964606745",
+     "W1988873661",
+     "W2046400750",
+     "W2100115694"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2924961148": {
+   "title": "Peripheral Demyelinating Diseases: From Biology to Translational Medicine",
+   "year": 2019,
+   "doi": "10.3389/fneur.2019.00087",
+   "n": 105,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2940542436": {
+   "title": "Metabolomic and molecular insights into sickle cell disease and innovative therapies",
+   "year": 2019,
+   "doi": "10.1182/bloodadvances.2018030619",
+   "n": 58,
+   "refs": [
+    "W1984979635",
+    "W2015731194",
+    "W2100115694",
+    "W2116723965",
+    "W2136150072",
+    "W2171564382",
+    "W2436125142",
+    "W2466448487",
+    "W2504097392",
+    "W2515863781"
+   ],
+   "common": [
+    [
+     "W1984979635",
+     "W2015731194",
+     "W2100115694",
+     "W2116723965",
+     "W2136150072",
+     "W2171564382",
+     "W2436125142",
+     "W2504097392",
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2466448487",
+     "W2515863781"
+    ]
+   ]
+  },
+  "W2963219749": {
+   "title": "Traumatic Brain Injury Induces Tau Aggregation and Spreading",
+   "year": 2019,
+   "doi": "10.1089/neu.2018.6348",
+   "n": 69,
+   "refs": [
+    "W10948360"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W10948360"
+    ]
+   ]
+  },
+  "W2965218714": {
+   "title": "Age-Related Changes in Immune Cells of the Human Cochlea",
+   "year": 2019,
+   "doi": "10.3389/fneur.2019.00895",
+   "n": 52,
+   "refs": [
+    "W2771502417"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2771502417"
+    ]
+   ]
+  },
+  "W2981983429": {
+   "title": "Acoustic Trauma Modulates Cochlear Blood Flow and Vasoactive Factors in a Rodent Model of Noise-Induced Hearing Loss",
+   "year": 2019,
+   "doi": "10.3390/ijms20215316",
+   "n": 101,
+   "refs": [
+    "W1964606745"
+   ],
+   "common": [
+    [
+     "W1964606745"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2989683066": {
+   "title": "Inflammation associated with noise-induced hearing loss",
+   "year": 2019,
+   "doi": "10.1121/1.5132545",
+   "n": 150,
+   "refs": [
+    "W2051300727",
+    "W2132864045",
+    "W619479224"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2051300727",
+     "W2132864045",
+     "W619479224"
+    ]
+   ]
+  },
+  "W2991100424": {
+   "title": "Disability incidence and functional decline among older adults with major chronic diseases",
+   "year": 2019,
+   "doi": "10.1186/s12877-019-1348-z",
+   "n": 23,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2992375318": {
+   "title": "The age-performance relationship in the general population and strategies to delay age related decline in performance",
+   "year": 2019,
+   "doi": "10.1186/s13690-019-0375-8",
+   "n": 113,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W2996405687": {
+   "title": "Common activation mechanism of class A GPCRs",
+   "year": 2019,
+   "doi": "10.7554/elife.50279",
+   "n": 214,
+   "refs": [
+    "W1199870172",
+    "W1833104430",
+    "W1975740938",
+    "W2039399096",
+    "W2109014958",
+    "W2499343687",
+    "W2605671347"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1199870172",
+     "W1833104430",
+     "W1975740938",
+     "W2039399096",
+     "W2109014958",
+     "W2499343687",
+     "W2605671347"
+    ],
+    []
+   ]
+  },
+  "W3012176060": {
+   "title": "Prediction of the Binding Affinities and Selectivity for CB1 and CB2 Ligands Using Homology Modeling, Molecular Docking, Molecular Dynamics Simulations, and MM-PBSA Binding Free Energy Calculations",
+   "year": 2020,
+   "doi": "10.1021/acschemneuro.9b00696",
+   "n": 82,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3018142824": {
+   "title": "Age-related decreases in endocochlear potential are associated with vascular abnormalities in the stria vascularis",
+   "year": 1996,
+   "doi": "10.1016/0378-5955(96)00011-1",
+   "n": 20,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3018627250": {
+   "title": "Characterization of cancer-related somatic mutations in the adenosine A2B receptor",
+   "year": 2020,
+   "doi": "10.1016/j.ejphar.2020.173126",
+   "n": 69,
+   "refs": [
+    "W1833104430",
+    "W1965554200",
+    "W1980962873",
+    "W2001189110",
+    "W2039399096",
+    "W2087620184",
+    "W2106861254",
+    "W2109014958",
+    "W2121443918",
+    "W2147237170",
+    "W2774484667",
+    "W3164176808"
+   ],
+   "common": [
+    [],
+    [
+     "W1965554200",
+     "W2001189110"
+    ],
+    [
+     "W1833104430",
+     "W1980962873",
+     "W2039399096",
+     "W2087620184",
+     "W2106861254",
+     "W2109014958",
+     "W2121443918",
+     "W2147237170",
+     "W2774484667",
+     "W3164176808"
+    ],
+    []
+   ]
+  },
+  "W3037179421": {
+   "title": "Adenosine/A2B Receptor Signaling Ameliorates the Effects of Aging and Counteracts Obesity",
+   "year": 2020,
+   "doi": "10.1016/j.cmet.2020.06.006",
+   "n": 108,
+   "refs": [
+    "W2001189110",
+    "W2106861254",
+    "W2790984926"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110"
+    ],
+    [
+     "W2106861254",
+     "W2790984926"
+    ],
+    []
+   ]
+  },
+  "W3041860193": {
+   "title": "Blood factors transfer beneficial effects of exercise on neurogenesis and cognition to the aged brain",
+   "year": 2020,
+   "doi": "10.1126/science.aaw2622",
+   "n": 58,
+   "refs": [
+    "W2067028731"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2067028731"
+    ]
+   ]
+  },
+  "W3049106914": {
+   "title": "Cryo-EM structure of an activated VIP1 receptor-G protein complex revealed by a NanoBiT tethering strategy",
+   "year": 2020,
+   "doi": "10.1038/s41467-020-17933-8",
+   "n": 48,
+   "refs": [
+    "W2104234755",
+    "W2132629607",
+    "W2180229411",
+    "W2889733245"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2104234755",
+     "W2132629607",
+     "W2180229411",
+     "W2889733245"
+    ],
+    []
+   ]
+  },
+  "W3094766103": {
+   "title": "Adenosine A2B receptor: A pathogenic factor and a therapeutic target for sensorineural hearing loss",
+   "year": 2020,
+   "doi": "10.1096/fj.202000939r",
+   "n": 63,
+   "refs": [
+    "W156675924",
+    "W1964606745",
+    "W1970462390",
+    "W1971247019",
+    "W1979265577",
+    "W1984979635",
+    "W1988873661",
+    "W1993324234",
+    "W1994827966",
+    "W1999820883",
+    "W2011306112",
+    "W2013082085",
+    "W2013496968",
+    "W2015731194",
+    "W2017194107",
+    "W2023509715",
+    "W2027619264",
+    "W2029784001",
+    "W2032169621",
+    "W2040520742",
+    "W2042887543",
+    "W2046400750",
+    "W2049000129",
+    "W2051321058",
+    "W2053430145",
+    "W2054427361",
+    "W2055007382",
+    "W2057648184",
+    "W2063206709",
+    "W2073490328",
+    "W2085043682",
+    "W2093777829",
+    "W2094842387",
+    "W2096823883",
+    "W2100115694",
+    "W2116723965",
+    "W2129004651",
+    "W2131478576",
+    "W2136150072",
+    "W2137161025",
+    "W2145211974",
+    "W2148732408",
+    "W2162772229",
+    "W2166841247",
+    "W2171564382",
+    "W2236009497",
+    "W2242613625",
+    "W2436125142",
+    "W2489638061",
+    "W2504097392",
+    "W2510258949",
+    "W2515863781",
+    "W2587964467",
+    "W2596343924",
+    "W2725591498",
+    "W2757504816",
+    "W2903922543",
+    "W2916710245",
+    "W2924961148",
+    "W2940542436",
+    "W2981983429",
+    "W3018142824",
+    "W4231303787"
+   ],
+   "common": [
+    [
+     "W156675924",
+     "W1964606745",
+     "W1970462390",
+     "W1971247019",
+     "W1979265577",
+     "W1984979635",
+     "W1988873661",
+     "W1993324234",
+     "W1994827966",
+     "W1999820883",
+     "W2011306112",
+     "W2013082085",
+     "W2013496968",
+     "W2015731194",
+     "W2017194107",
+     "W2023509715",
+     "W2027619264",
+     "W2029784001",
+     "W2032169621",
+     "W2040520742",
+     "W2042887543",
+     "W2046400750",
+     "W2049000129",
+     "W2051321058",
+     "W2053430145",
+     "W2054427361",
+     "W2055007382",
+     "W2057648184",
+     "W2063206709",
+     "W2073490328",
+     "W2085043682",
+     "W2093777829",
+     "W2094842387",
+     "W2096823883",
+     "W2100115694",
+     "W2116723965",
+     "W2129004651",
+     "W2131478576",
+     "W2136150072",
+     "W2137161025",
+     "W2145211974",
+     "W2148732408",
+     "W2162772229",
+     "W2166841247",
+     "W2171564382",
+     "W2236009497",
+     "W2242613625",
+     "W2436125142",
+     "W2489638061",
+     "W2504097392",
+     "W2510258949",
+     "W2515863781",
+     "W2587964467",
+     "W2596343924",
+     "W2725591498",
+     "W2757504816",
+     "W2903922543",
+     "W2916710245",
+     "W2924961148",
+     "W2940542436",
+     "W2981983429",
+     "W3018142824",
+     "W4231303787"
+    ],
+    [],
+    [
+     "W2093777829"
+    ],
+    [
+     "W2053430145",
+     "W2515863781",
+     "W2757504816"
+    ]
+   ]
+  },
+  "W3101671646": {
+   "title": "Hyperbaric oxygen therapy increases telomere length and decreases immunosenescence in isolated blood cells : a prospective trial",
+   "year": 2020,
+   "doi": "10.18632/aging.202188",
+   "n": 48,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3113089816": {
+   "title": "A2B Adenosine Receptors: When Outsiders May Become an Attractive Target to Treat Brain Ischemia or Demyelination",
+   "year": 2020,
+   "doi": "10.3390/ijms21249697",
+   "n": 102,
+   "refs": [
+    "W2515863781",
+    "W2791280007",
+    "W2805539079",
+    "W3094766103"
+   ],
+   "common": [
+    [
+     "W2515863781"
+    ],
+    [],
+    [
+     "W2791280007",
+     "W2805539079"
+    ],
+    [
+     "W2515863781"
+    ]
+   ]
+  },
+  "W3139033888": {
+   "title": "BAY 60-6583 Enhances the Antitumor Function of Chimeric Antigen Receptor-Modified T Cells Independent of the Adenosine A2b Receptor",
+   "year": 2021,
+   "doi": "10.3389/fphar.2021.619800",
+   "n": 36,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3163947603": {
+   "title": "Metabolic Aspects of Adenosine Functions in the Brain",
+   "year": 2021,
+   "doi": "10.3389/fphar.2021.672182",
+   "n": 270,
+   "refs": [
+    "W2510258949",
+    "W2916710245",
+    "W3094766103"
+   ],
+   "common": [
+    [
+     "W2510258949",
+     "W2916710245"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3163983435": {
+   "title": "A2B Adenosine Receptors and Sphingosine 1-Phosphate Signaling Cross-Talk in Oligodendrogliogenesis",
+   "year": 2021,
+   "doi": "10.3389/fnins.2021.677988",
+   "n": 245,
+   "refs": [
+    "W2162772229",
+    "W2515863781",
+    "W2791280007",
+    "W3094766103",
+    "W3113089816"
+   ],
+   "common": [
+    [
+     "W2162772229",
+     "W2515863781"
+    ],
+    [],
+    [
+     "W2791280007"
+    ],
+    [
+     "W2515863781"
+    ]
+   ]
+  },
+  "W3164176808": {
+   "title": "Adenosine receptors and cancer",
+   "year": 2010,
+   "doi": "10.1016/j.bbamem.2010.09.020",
+   "n": 151,
+   "refs": [
+    "W1965554200",
+    "W2106861254"
+   ],
+   "common": [
+    [],
+    [
+     "W1965554200"
+    ],
+    [
+     "W2106861254"
+    ],
+    []
+   ]
+  },
+  "W3171797675": {
+   "title": "Erythrocyte adenosine A2B receptor prevents cognitive and auditory dysfunction by promoting hypoxic and metabolic reprogramming",
+   "year": 2021,
+   "doi": "10.1371/journal.pbio.3001239",
+   "n": 77,
+   "refs": [
+    "W10948360",
+    "W1122507964",
+    "W1129063180",
+    "W1784703590",
+    "W195534244",
+    "W1961123905",
+    "W1977213877",
+    "W1985802000",
+    "W1986969808",
+    "W2016036161",
+    "W2046124737",
+    "W2048893204",
+    "W2048926737",
+    "W2051300727",
+    "W2052886290",
+    "W2053430145",
+    "W2056897758",
+    "W2067028731",
+    "W2067975928",
+    "W2069436393",
+    "W2076904179",
+    "W2086069748",
+    "W2086400668",
+    "W2089043139",
+    "W2089532303",
+    "W2098930053",
+    "W2099005297",
+    "W2104083311",
+    "W2111126213",
+    "W2111256919",
+    "W2114808612",
+    "W2118924632",
+    "W2122522567",
+    "W2129155846",
+    "W2132864045",
+    "W2136717001",
+    "W2139731089",
+    "W2141114982",
+    "W2145758516",
+    "W2159914115",
+    "W2170796558",
+    "W2206536916",
+    "W2256902667",
+    "W2289120809",
+    "W2466448487",
+    "W2515863781",
+    "W2587142564",
+    "W2608512240",
+    "W2739598026",
+    "W2743010525",
+    "W2757504816",
+    "W2763516532",
+    "W2769071992",
+    "W2769387217",
+    "W2771502417",
+    "W2775167938",
+    "W2781548160",
+    "W2785458335",
+    "W2788731808",
+    "W2789361216",
+    "W2794843685",
+    "W2800497740",
+    "W2800932870",
+    "W2807506055",
+    "W2884081989",
+    "W2894791754",
+    "W2904701356",
+    "W2916213038",
+    "W2963219749",
+    "W2965218714",
+    "W2989683066",
+    "W2991100424",
+    "W2992375318",
+    "W3041860193",
+    "W3101671646",
+    "W605176161",
+    "W619479224"
+   ],
+   "common": [
+    [
+     "W2053430145",
+     "W2515863781",
+     "W2757504816"
+    ],
+    [],
+    [],
+    [
+     "W10948360",
+     "W1122507964",
+     "W1129063180",
+     "W1784703590",
+     "W195534244",
+     "W1961123905",
+     "W1977213877",
+     "W1985802000",
+     "W1986969808",
+     "W2016036161",
+     "W2046124737",
+     "W2048893204",
+     "W2048926737",
+     "W2051300727",
+     "W2052886290",
+     "W2053430145",
+     "W2056897758",
+     "W2067028731",
+     "W2067975928",
+     "W2069436393",
+     "W2076904179",
+     "W2086069748",
+     "W2086400668",
+     "W2089043139",
+     "W2089532303",
+     "W2098930053",
+     "W2099005297",
+     "W2104083311",
+     "W2111126213",
+     "W2111256919",
+     "W2114808612",
+     "W2118924632",
+     "W2122522567",
+     "W2129155846",
+     "W2132864045",
+     "W2136717001",
+     "W2139731089",
+     "W2141114982",
+     "W2145758516",
+     "W2159914115",
+     "W2170796558",
+     "W2206536916",
+     "W2256902667",
+     "W2289120809",
+     "W2466448487",
+     "W2515863781",
+     "W2587142564",
+     "W2608512240",
+     "W2739598026",
+     "W2743010525",
+     "W2757504816",
+     "W2763516532",
+     "W2769071992",
+     "W2769387217",
+     "W2771502417",
+     "W2775167938",
+     "W2781548160",
+     "W2785458335",
+     "W2788731808",
+     "W2789361216",
+     "W2794843685",
+     "W2800497740",
+     "W2800932870",
+     "W2807506055",
+     "W2884081989",
+     "W2894791754",
+     "W2904701356",
+     "W2916213038",
+     "W2963219749",
+     "W2965218714",
+     "W2989683066",
+     "W2991100424",
+     "W2992375318",
+     "W3041860193",
+     "W3101671646",
+     "W605176161",
+     "W619479224"
+    ]
+   ]
+  },
+  "W3177828909": {
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "year": 2021,
+   "doi": "10.1038/s41586-021-03819-2",
+   "n": 80,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3181637627": {
+   "title": "Glial-Specific Deletion of Med12 Results in Rapid Hearing Loss via Degradation of the Stria Vascularis",
+   "year": 2021,
+   "doi": "10.1523/jneurosci.0070-21.2021",
+   "n": 43,
+   "refs": [
+    "W3094766103"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W3182410650": {
+   "title": "Identification of V6.51L as a selectivity hotspot in stereoselective A2B adenosine receptor antagonist recognition",
+   "year": 2021,
+   "doi": "10.1038/s41598-021-93419-x",
+   "n": 43,
+   "refs": [
+    "W1833104430",
+    "W2008813940",
+    "W2039399096",
+    "W2088162433",
+    "W2280969907",
+    "W2774484667"
+   ],
+   "common": [
+    [],
+    [
+     "W2008813940"
+    ],
+    [
+     "W1833104430",
+     "W2008813940",
+     "W2039399096",
+     "W2088162433",
+     "W2280969907",
+     "W2774484667"
+    ],
+    []
+   ]
+  },
+  "W3184194537": {
+   "title": "Response to Hypoxia in Cognitive Decline",
+   "year": 2021,
+   "doi": "10.1089/rej.2021.0051",
+   "n": 51,
+   "refs": [
+    "W1122507964",
+    "W1129063180",
+    "W2016036161",
+    "W2046124737",
+    "W2048893204",
+    "W2052886290",
+    "W2056897758",
+    "W2086069748",
+    "W2089043139",
+    "W2089532303",
+    "W2111126213",
+    "W2114808612",
+    "W2136717001",
+    "W2145758516",
+    "W2170796558",
+    "W2515863781",
+    "W2608512240",
+    "W2739598026",
+    "W2769071992",
+    "W2775167938",
+    "W2781548160",
+    "W2788731808",
+    "W2789361216",
+    "W2800932870",
+    "W3101671646",
+    "W3171797675",
+    "W605176161"
+   ],
+   "common": [
+    [
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W1122507964",
+     "W1129063180",
+     "W2016036161",
+     "W2046124737",
+     "W2048893204",
+     "W2052886290",
+     "W2056897758",
+     "W2086069748",
+     "W2089043139",
+     "W2089532303",
+     "W2111126213",
+     "W2114808612",
+     "W2136717001",
+     "W2145758516",
+     "W2170796558",
+     "W2515863781",
+     "W2608512240",
+     "W2739598026",
+     "W2769071992",
+     "W2775167938",
+     "W2781548160",
+     "W2788731808",
+     "W2789361216",
+     "W2800932870",
+     "W3101671646",
+     "W605176161"
+    ]
+   ]
+  },
+  "W3198678175": {
+   "title": "Positive allosteric mechanisms of adenosine A1 receptor-mediated analgesia",
+   "year": 2021,
+   "doi": "10.1038/s41586-021-03897-2",
+   "n": 73,
+   "refs": [
+    "W2124026197",
+    "W2132629607",
+    "W2180229411",
+    "W2889733245"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2124026197",
+     "W2132629607",
+     "W2180229411",
+     "W2889733245"
+    ],
+    []
+   ]
+  },
+  "W3206486961": {
+   "title": "Adenosine receptor antagonists: Recent advances and therapeutic perspective",
+   "year": 2021,
+   "doi": "10.1016/j.ejmech.2021.113907",
+   "n": 171,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2039399096",
+    "W2102513649",
+    "W2142322475",
+    "W2145758516",
+    "W2290031963",
+    "W2608512240",
+    "W2775170184",
+    "W2805539079"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2039399096",
+     "W2142322475",
+     "W2290031963",
+     "W2775170184",
+     "W2805539079"
+    ],
+    [
+     "W2145758516",
+     "W2608512240"
+    ]
+   ]
+  },
+  "W3211795435": {
+   "title": "AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models",
+   "year": 2021,
+   "doi": "10.1093/nar/gkab1061",
+   "n": 21,
+   "refs": [
+    "W3177828909"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W3177828909"
+    ],
+    []
+   ]
+  },
+  "W4205171738": {
+   "title": "Purinergic regulation: From a risky hypothesis to a triumphant theory",
+   "year": 2021,
+   "doi": "10.21638/spbu11.2021.306",
+   "n": 70,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4207056883": {
+   "title": "Structural perspective of class B1 GPCR signaling",
+   "year": 2022,
+   "doi": "10.1016/j.tips.2022.01.002",
+   "n": 85,
+   "refs": [
+    "W2767550123",
+    "W3049106914"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2767550123",
+     "W3049106914"
+    ],
+    []
+   ]
+  },
+  "W4210474529": {
+   "title": "Structure-based discovery of nonhallucinogenic psychedelic analogs",
+   "year": 2022,
+   "doi": "10.1126/science.abl8615",
+   "n": 47,
+   "refs": [
+    "W2180229411",
+    "W2581696375"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2180229411",
+     "W2581696375"
+    ],
+    []
+   ]
+  },
+  "W4220685105": {
+   "title": "Crystal structure of a constitutive active mutant of adenosine A 2A receptor",
+   "year": 2022,
+   "doi": "10.1107/s2052252522001907",
+   "n": 47,
+   "refs": [
+    "W1833104430",
+    "W1980962873",
+    "W2039399096",
+    "W2102513649",
+    "W2121443918",
+    "W2124026197",
+    "W2180229411",
+    "W2499343687",
+    "W2581696375",
+    "W2790984926",
+    "W2996405687"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649",
+     "W2996405687"
+    ],
+    [
+     "W1833104430",
+     "W1980962873",
+     "W2039399096",
+     "W2121443918",
+     "W2124026197",
+     "W2180229411",
+     "W2499343687",
+     "W2581696375",
+     "W2790984926",
+     "W2996405687"
+    ],
+    []
+   ]
+  },
+  "W4223986150": {
+   "title": "Activation of A2Badenosine receptor protects against demyelination in a mouse model of schizophrenia",
+   "year": 2022,
+   "doi": "10.3892/etm.2022.11323",
+   "n": 54,
+   "refs": [
+    "W2404404568",
+    "W3094766103"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W4231144384": {
+   "title": "Recent improvements in the development of A2B adenosine receptor agonists",
+   "year": 2009,
+   "doi": "10.1007/s11302-009-9140-8",
+   "n": 86,
+   "refs": [
+    "W1994827966",
+    "W2001189110",
+    "W2046467234",
+    "W2106861254",
+    "W2404404568"
+   ],
+   "common": [
+    [
+     "W1994827966"
+    ],
+    [
+     "W2001189110"
+    ],
+    [
+     "W2046467234",
+     "W2106861254",
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W4231303787": {
+   "title": "Apoptosis: Physiology and Pathology",
+   "year": 2011,
+   "doi": "10.1017/cbo9780511976094",
+   "n": 0,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4282032416": {
+   "title": "The interplay of hypoxic and mental stress: Implications for anxiety and depressive disorders",
+   "year": 2022,
+   "doi": "10.1016/j.neubiorev.2022.104718",
+   "n": 300,
+   "refs": [
+    "W3171797675",
+    "W3184194537"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4283834343": {
+   "title": "Apoptotic brown adipocytes enhance energy expenditure via extracellular inosine",
+   "year": 2022,
+   "doi": "10.1038/s41586-022-05041-0",
+   "n": 53,
+   "refs": [
+    "W2001189110",
+    "W3037179421"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110",
+     "W3037179421"
+    ],
+    [],
+    []
+   ]
+  },
+  "W4297743065": {
+   "title": "Screening of activators of 2,3-diphosphoglycerate mutase from traditional Chinese herb medicines",
+   "year": 2022,
+   "doi": "10.3724/zdxbyxb-2022-0178",
+   "n": 5,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4304813435": {
+   "title": "G protein-coupled receptors in cochlea: Potential therapeutic targets for hearing loss",
+   "year": 2022,
+   "doi": "10.3389/fnmol.2022.1028125",
+   "n": 280,
+   "refs": [
+    "W1964606745",
+    "W2057648184",
+    "W3094766103",
+    "W3177828909"
+   ],
+   "common": [
+    [
+     "W1964606745",
+     "W2057648184"
+    ],
+    [],
+    [
+     "W3177828909"
+    ],
+    []
+   ]
+  },
+  "W4310039533": {
+   "title": "Is altitude a determinant of the health benefits of nature exposure? A systematic review and meta-analysis",
+   "year": 2022,
+   "doi": "10.3389/fpubh.2022.1021618",
+   "n": 195,
+   "refs": [
+    "W3171797675",
+    "W4282032416"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4310215443": {
+   "title": "Purinergic Signalling in the Cochlea",
+   "year": 2022,
+   "doi": "10.3390/ijms232314874",
+   "n": 103,
+   "refs": [
+    "W1964606745",
+    "W2023509715",
+    "W2057648184",
+    "W2073490328",
+    "W2131478576",
+    "W2236009497",
+    "W2916710245",
+    "W3094766103"
+   ],
+   "common": [
+    [
+     "W1964606745",
+     "W2023509715",
+     "W2057648184",
+     "W2073490328",
+     "W2131478576",
+     "W2236009497",
+     "W2916710245"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4312179380": {
+   "title": "Cryo-EM structure of the human adenosine A 2B receptor–G s signaling complex",
+   "year": 2022,
+   "doi": "10.1126/sciadv.add3709",
+   "n": 58,
+   "refs": [
+    "W1199870172",
+    "W180620693",
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2008813940",
+    "W2025766653",
+    "W2039399096",
+    "W2046467234",
+    "W2049864289",
+    "W2052643013",
+    "W2059594639",
+    "W2065207694",
+    "W2068141324",
+    "W2073654245",
+    "W2078837421",
+    "W2087620184",
+    "W2088162433",
+    "W2093777829",
+    "W2104234755",
+    "W2106861254",
+    "W2109014958",
+    "W2121443918",
+    "W2124026197",
+    "W2132629607",
+    "W2142322475",
+    "W2147237170",
+    "W2180229411",
+    "W2280969907",
+    "W2290031963",
+    "W2404404568",
+    "W2499343687",
+    "W2556511870",
+    "W2581696375",
+    "W2587625522",
+    "W2605671347",
+    "W2767550123",
+    "W2774484667",
+    "W2774982216",
+    "W2775170184",
+    "W2790984926",
+    "W2791280007",
+    "W2801805397",
+    "W2805539079",
+    "W2889733245",
+    "W2996405687",
+    "W3018627250",
+    "W3049106914",
+    "W3164176808",
+    "W3177828909",
+    "W3182410650",
+    "W3198678175",
+    "W3206486961",
+    "W3211795435",
+    "W4207056883",
+    "W4210474529",
+    "W4220685105",
+    "W4231144384"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2008813940",
+     "W2774982216",
+     "W2996405687",
+     "W3198678175"
+    ],
+    [
+     "W1199870172",
+     "W180620693",
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2008813940",
+     "W2025766653",
+     "W2039399096",
+     "W2046467234",
+     "W2049864289",
+     "W2052643013",
+     "W2059594639",
+     "W2065207694",
+     "W2068141324",
+     "W2073654245",
+     "W2078837421",
+     "W2087620184",
+     "W2088162433",
+     "W2093777829",
+     "W2104234755",
+     "W2106861254",
+     "W2109014958",
+     "W2121443918",
+     "W2124026197",
+     "W2132629607",
+     "W2142322475",
+     "W2147237170",
+     "W2180229411",
+     "W2280969907",
+     "W2290031963",
+     "W2404404568",
+     "W2499343687",
+     "W2556511870",
+     "W2581696375",
+     "W2587625522",
+     "W2605671347",
+     "W2767550123",
+     "W2774484667",
+     "W2774982216",
+     "W2775170184",
+     "W2790984926",
+     "W2791280007",
+     "W2801805397",
+     "W2805539079",
+     "W2889733245",
+     "W2996405687",
+     "W3018627250",
+     "W3049106914",
+     "W3164176808",
+     "W3177828909",
+     "W3182410650",
+     "W3198678175",
+     "W3206486961",
+     "W3211795435",
+     "W4207056883",
+     "W4210474529",
+     "W4220685105",
+     "W4231144384"
+    ],
+    []
+   ]
+  },
+  "W4312212530": {
+   "title": "Structures of adenosine receptor A2BR bound to endogenous and synthetic agonists",
+   "year": 2022,
+   "doi": "10.1038/s41421-022-00503-1",
+   "n": 12,
+   "refs": [
+    "W1965554200",
+    "W2001189110",
+    "W2008813940",
+    "W2100363461",
+    "W2102513649",
+    "W2774982216",
+    "W2996405687",
+    "W3012176060",
+    "W3037179421",
+    "W3139033888",
+    "W3198678175",
+    "W4283834343"
+   ],
+   "common": [
+    [],
+    [
+     "W1965554200",
+     "W2001189110",
+     "W2008813940",
+     "W2100363461",
+     "W2102513649",
+     "W2774982216",
+     "W2996405687",
+     "W3012176060",
+     "W3037179421",
+     "W3139033888",
+     "W3198678175",
+     "W4283834343"
+    ],
+    [
+     "W2008813940",
+     "W2774982216",
+     "W2996405687",
+     "W3198678175"
+    ],
+    []
+   ]
+  },
+  "W4312997995": {
+   "title": "A2B Adenosine Receptor as a New and Attractive Target to Treat Brain Ischemia or Demyelination",
+   "year": 2022,
+   "doi": "10.1007/7355_2022_153",
+   "n": 72,
+   "refs": [
+    "W2162772229",
+    "W2515863781",
+    "W2791280007",
+    "W2805539079",
+    "W3094766103",
+    "W3113089816",
+    "W4223986150"
+   ],
+   "common": [
+    [
+     "W2162772229",
+     "W2515863781"
+    ],
+    [],
+    [
+     "W2791280007",
+     "W2805539079"
+    ],
+    [
+     "W2515863781"
+    ]
+   ]
+  },
+  "W4317821226": {
+   "title": "Unexplored Roles of Erythrocytes in Atherothrombotic Stroke",
+   "year": 2023,
+   "doi": "10.3390/neurolint15010011",
+   "n": 102,
+   "refs": [
+    "W1984979635",
+    "W2466448487",
+    "W3171797675"
+   ],
+   "common": [
+    [
+     "W1984979635"
+    ],
+    [],
+    [],
+    [
+     "W2466448487"
+    ]
+   ]
+  },
+  "W4320914105": {
+   "title": "Adenosine Receptor Signaling in Diseases with Focus on Cancer",
+   "year": 2022,
+   "doi": "10.52547/jorjanibiomedj.10.1.41",
+   "n": 119,
+   "refs": [
+    "W2106861254",
+    "W2608512240",
+    "W2805539079",
+    "W3164176808",
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2106861254",
+     "W2805539079",
+     "W3164176808"
+    ],
+    [
+     "W2608512240"
+    ]
+   ]
+  },
+  "W4321350498": {
+   "title": "Mechanistic considerations for adenosine-lidocaine-magnesium (ALM) in controlling coagulopathy",
+   "year": 2023,
+   "doi": "10.1016/j.tips.2023.01.006",
+   "n": 76,
+   "refs": [
+    "W2805539079",
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4324045094": {
+   "title": "New paradigms in purinergic receptor ligand discovery",
+   "year": 2023,
+   "doi": "10.1016/j.neuropharm.2023.109503",
+   "n": 158,
+   "refs": [
+    "W2049000129",
+    "W2068141324",
+    "W2093777829",
+    "W2791280007",
+    "W3198678175",
+    "W3206486961",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [
+     "W2049000129",
+     "W2093777829"
+    ],
+    [
+     "W3198678175"
+    ],
+    [
+     "W2068141324",
+     "W2093777829",
+     "W2791280007",
+     "W3198678175",
+     "W3206486961"
+    ],
+    []
+   ]
+  },
+  "W4367317304": {
+   "title": "Are Two Riboses Better Than One? The Case of the Recognition and Activation of Adenosine Receptors",
+   "year": 2023,
+   "doi": "10.1002/cmdc.202300109",
+   "n": 35,
+   "refs": [
+    "W1965554200",
+    "W2102513649",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W1965554200",
+     "W2102513649"
+    ],
+    [],
+    []
+   ]
+  },
+  "W4379053718": {
+   "title": "Crystal structure of adenosine A2A receptor in complex with clinical candidate Etrumadenant reveals unprecedented antagonist interaction",
+   "year": 2023,
+   "doi": "10.1038/s42004-023-00894-6",
+   "n": 53,
+   "refs": [
+    "W2039399096",
+    "W2102513649",
+    "W2124026197",
+    "W2142322475",
+    "W2774982216",
+    "W2775170184",
+    "W2805539079",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649",
+     "W2774982216"
+    ],
+    [
+     "W2039399096",
+     "W2124026197",
+     "W2142322475",
+     "W2774982216",
+     "W2775170184",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4382024177": {
+   "title": "Inborn Errors of Purine Salvage and Catabolism",
+   "year": 2023,
+   "doi": "10.3390/metabo13070787",
+   "n": 307,
+   "refs": [
+    "W2916710245",
+    "W3094766103",
+    "W3163947603"
+   ],
+   "common": [
+    [
+     "W2916710245"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4382461109": {
+   "title": "Red Blood Cell Metabolism In Vivo and In Vitro",
+   "year": 2023,
+   "doi": "10.3390/metabo13070793",
+   "n": 221,
+   "refs": [
+    "W2466448487",
+    "W2504097392",
+    "W2515863781",
+    "W2894791754",
+    "W3171797675"
+   ],
+   "common": [
+    [
+     "W2504097392",
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2466448487",
+     "W2515863781",
+     "W2894791754"
+    ]
+   ]
+  },
+  "W4384461434": {
+   "title": "Development of Purinergic Receptor Agonists and Antagonists",
+   "year": 2023,
+   "doi": "10.1007/978-3-031-26945-5_14",
+   "n": 96,
+   "refs": [
+    "W2556511870",
+    "W2805539079",
+    "W3037179421",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W3037179421"
+    ],
+    [
+     "W2556511870",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4385658002": {
+   "title": "First Potent Macrocyclic A3 Adenosine Receptor Agonists Reveal G-Protein and β-Arrestin2 Signaling Preferences",
+   "year": 2023,
+   "doi": "10.1021/acsptsci.3c00126",
+   "n": 76,
+   "refs": [
+    "W1980962873",
+    "W2121443918",
+    "W4312179380"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1980962873",
+     "W2121443918"
+    ],
+    []
+   ]
+  },
+  "W4386156284": {
+   "title": "A2A adenosine receptor agonists, antagonists, inverse agonists and partial agonists",
+   "year": 2023,
+   "doi": "10.1016/bs.irn.2023.08.001",
+   "n": 115,
+   "refs": [
+    "W1975740938",
+    "W2039399096",
+    "W2059594639",
+    "W2093777829",
+    "W2102513649",
+    "W2121443918",
+    "W2142322475",
+    "W2790984926",
+    "W2805539079",
+    "W4312179380",
+    "W4379053718"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938",
+     "W2039399096",
+     "W2059594639",
+     "W2093777829",
+     "W2121443918",
+     "W2142322475",
+     "W2790984926",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4388288148": {
+   "title": "Pyrazolo-triazolo-pyrimidine Scaffold as a Molecular Passepartout for the Pan-Recognition of Human Adenosine Receptors",
+   "year": 2023,
+   "doi": "10.3390/biom13111610",
+   "n": 42,
+   "refs": [
+    "W1833104430",
+    "W2039399096",
+    "W2059594639",
+    "W2132629607",
+    "W2805539079",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1833104430",
+     "W2039399096",
+     "W2059594639",
+     "W2132629607",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4388637392": {
+   "title": "Modeling Red Blood Cell Metabolism in the Omics Era",
+   "year": 2023,
+   "doi": "10.3390/metabo13111145",
+   "n": 89,
+   "refs": [
+    "W2894791754",
+    "W3171797675",
+    "W4382461109"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2894791754"
+    ]
+   ]
+  },
+  "W4390102304": {
+   "title": "Deep learning-based design and screening of benzimidazole-pyrazine derivatives as adenosine A 2B receptor antagonists",
+   "year": 2023,
+   "doi": "10.1080/07391102.2023.2295974",
+   "n": 94,
+   "refs": [
+    "W2008813940",
+    "W2805539079",
+    "W3182410650",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2008813940"
+    ],
+    [
+     "W2008813940",
+     "W2805539079",
+     "W3182410650"
+    ],
+    []
+   ]
+  },
+  "W4390266155": {
+   "title": "Translocation of Adenosine A2B Receptor to Mitochondria Influences Cytochrome P450 2E1 Activity after Acetaminophen Overdose",
+   "year": 2023,
+   "doi": "10.3390/livers4010002",
+   "n": 57,
+   "refs": [
+    "W2100363461",
+    "W2404404568",
+    "W3037179421",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2100363461",
+     "W3037179421"
+    ],
+    [
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W4390972517": {
+   "title": "Computational Workflow for Refining AlphaFold Models in Drug Design Using Kinetic and Thermodynamic Binding Calculations: A Case Study for the Unresolved Inactive Human Adenosine A 3 Receptor",
+   "year": 2024,
+   "doi": "10.1021/acs.jpcb.3c05986",
+   "n": 184,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W2039399096",
+    "W2102513649",
+    "W2142322475",
+    "W2280969907",
+    "W2499343687",
+    "W2581696375",
+    "W2790984926",
+    "W3177828909",
+    "W3211795435",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W2039399096",
+     "W2142322475",
+     "W2280969907",
+     "W2499343687",
+     "W2581696375",
+     "W2790984926",
+     "W3177828909",
+     "W3211795435"
+    ],
+    []
+   ]
+  },
+  "W4391563500": {
+   "title": "Structural insight into the dual-antagonistic mechanism of AB928 on adenosine A2 receptors",
+   "year": 2024,
+   "doi": "10.1007/s11427-023-2459-8",
+   "n": 41,
+   "refs": [
+    "W1975740938",
+    "W2039399096",
+    "W2106861254",
+    "W2124026197",
+    "W2142322475",
+    "W2180229411",
+    "W2805539079",
+    "W2996405687",
+    "W3182410650",
+    "W3206486961",
+    "W4220685105",
+    "W4312179380",
+    "W4379053718"
+   ],
+   "common": [
+    [],
+    [
+     "W2996405687"
+    ],
+    [
+     "W1975740938",
+     "W2039399096",
+     "W2106861254",
+     "W2124026197",
+     "W2142322475",
+     "W2180229411",
+     "W2805539079",
+     "W2996405687",
+     "W3182410650",
+     "W3206486961",
+     "W4220685105"
+    ],
+    []
+   ]
+  },
+  "W4391828188": {
+   "title": "Mechanotransduction signaling pathways of erythrocytes associated with restructuring of cell metabolism",
+   "year": 2023,
+   "doi": "10.15421/022389",
+   "n": 44,
+   "refs": [
+    "W2515863781",
+    "W3171797675",
+    "W4382461109"
+   ],
+   "common": [
+    [
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2515863781"
+    ]
+   ]
+  },
+  "W4392235892": {
+   "title": "Sensorineural hearing loss and cognitive impairment: three hypotheses",
+   "year": 2024,
+   "doi": "10.3389/fnagi.2024.1368232",
+   "n": 166,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4392481678": {
+   "title": "Exploring Biginelli-based scaffolds as A2B adenosine receptor antagonists: Unveiling novel structure-activity relationship trends, lead compounds, and potent colorectal anticancer agents",
+   "year": 2024,
+   "doi": "10.1016/j.biopha.2024.116345",
+   "n": 46,
+   "refs": [
+    "W2100363461",
+    "W3182410650",
+    "W4312179380"
+   ],
+   "common": [
+    [],
+    [
+     "W2100363461"
+    ],
+    [
+     "W3182410650"
+    ],
+    []
+   ]
+  },
+  "W4393142516": {
+   "title": "Age-related changes after intracerebral hemorrhage: a comparative proteomics analysis of perihematomal tissue",
+   "year": 2024,
+   "doi": "10.3389/ebm.2024.10117",
+   "n": 62,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4394849700": {
+   "title": "Cryo-EM structures of adenosine receptor A3AR bound to selective agonists",
+   "year": 2024,
+   "doi": "10.1038/s41467-024-47207-6",
+   "n": 45,
+   "refs": [
+    "W1975740938",
+    "W2102513649",
+    "W2132629607",
+    "W2587625522",
+    "W2605671347",
+    "W2790984926",
+    "W2889733245",
+    "W2996405687",
+    "W3049106914",
+    "W3177828909",
+    "W3198678175",
+    "W4312212530",
+    "W4385658002"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649",
+     "W2996405687",
+     "W3198678175"
+    ],
+    [
+     "W1975740938",
+     "W2132629607",
+     "W2587625522",
+     "W2605671347",
+     "W2790984926",
+     "W2889733245",
+     "W2996405687",
+     "W3049106914",
+     "W3177828909",
+     "W3198678175"
+    ],
+    []
+   ]
+  },
+  "W4396214069": {
+   "title": "Structural Insights into Partial Activation of the Prototypic G Protein-Coupled Adenosine A2A Receptor",
+   "year": 2024,
+   "doi": "10.1021/acsptsci.4c00051",
+   "n": 66,
+   "refs": [
+    "W2039399096",
+    "W2052643013",
+    "W2093777829",
+    "W2124026197",
+    "W2142322475",
+    "W2499343687",
+    "W2805539079",
+    "W4312179380",
+    "W4312212530",
+    "W4379053718"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [],
+    [
+     "W2039399096",
+     "W2052643013",
+     "W2093777829",
+     "W2124026197",
+     "W2142322475",
+     "W2499343687",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4399327180": {
+   "title": "A2B adenosine receptor signaling and regulation",
+   "year": 2024,
+   "doi": "10.1007/s11302-024-10025-y",
+   "n": 208,
+   "refs": [
+    "W1994827966",
+    "W2001189110",
+    "W2052643013",
+    "W2068141324",
+    "W2096823883",
+    "W2106861254",
+    "W2137161025",
+    "W2171564382",
+    "W2436125142",
+    "W2774982216",
+    "W3018627250",
+    "W3037179421",
+    "W3171797675",
+    "W4312179380",
+    "W4312212530",
+    "W4379053718",
+    "W4386156284"
+   ],
+   "common": [
+    [
+     "W1994827966",
+     "W2096823883",
+     "W2137161025",
+     "W2171564382",
+     "W2436125142"
+    ],
+    [
+     "W2001189110",
+     "W2774982216",
+     "W3037179421"
+    ],
+    [
+     "W2052643013",
+     "W2068141324",
+     "W2106861254",
+     "W2774982216",
+     "W3018627250"
+    ],
+    []
+   ]
+  },
+  "W4399330962": {
+   "title": "NECA alleviates inflammatory responses in diabetic retinopathy through dendritic cell toll-like receptor signaling pathway",
+   "year": 2024,
+   "doi": "10.3389/fimmu.2024.1415004",
+   "n": 60,
+   "refs": [
+    "W2805539079",
+    "W4312179380"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4399887253": {
+   "title": "A novel and selective fluorescent ligand for the study of adenosine A2B receptors",
+   "year": 2024,
+   "doi": "10.1002/prp2.1223",
+   "n": 47,
+   "refs": [
+    "W1975740938",
+    "W1980962873",
+    "W2008813940",
+    "W2052643013",
+    "W2093777829",
+    "W2102513649",
+    "W2774982216",
+    "W2790984926",
+    "W2805539079",
+    "W4312179380"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2008813940",
+     "W2102513649",
+     "W2774982216"
+    ],
+    [
+     "W1975740938",
+     "W1980962873",
+     "W2008813940",
+     "W2052643013",
+     "W2093777829",
+     "W2774982216",
+     "W2790984926",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4400015971": {
+   "title": "Structural insights into ligand recognition and activation of the succinate receptor SUCNR1",
+   "year": 2024,
+   "doi": "10.1016/j.celrep.2024.114381",
+   "n": 59,
+   "refs": [
+    "W1833104430",
+    "W2124026197",
+    "W2132629607",
+    "W2587625522",
+    "W2788731808",
+    "W2996405687",
+    "W3049106914",
+    "W3177828909",
+    "W4312179380"
+   ],
+   "common": [
+    [],
+    [
+     "W2996405687"
+    ],
+    [
+     "W1833104430",
+     "W2124026197",
+     "W2132629607",
+     "W2587625522",
+     "W2996405687",
+     "W3049106914",
+     "W3177828909"
+    ],
+    [
+     "W2788731808"
+    ]
+   ]
+  },
+  "W4400059798": {
+   "title": "N-Acyl-N-Alkyl Sulfonamide Probes for Ligand-Directed Covalent Labeling of GPCRs: The Adenosine A2B Receptor as Case Study",
+   "year": 2024,
+   "doi": "10.1021/acschembio.4c00210",
+   "n": 42,
+   "refs": [
+    "W1999820883",
+    "W3018627250",
+    "W4312179380"
+   ],
+   "common": [
+    [
+     "W1999820883"
+    ],
+    [],
+    [
+     "W3018627250"
+    ],
+    []
+   ]
+  },
+  "W4400657507": {
+   "title": "Novel immunomodulatory properties of adenosine analogs promote their antiviral activity against SARS-CoV-2",
+   "year": 2024,
+   "doi": "10.1038/s44319-024-00189-4",
+   "n": 50,
+   "refs": [
+    "W2032169621",
+    "W2102513649",
+    "W4312212530"
+   ],
+   "common": [
+    [
+     "W2032169621"
+    ],
+    [
+     "W2102513649"
+    ],
+    [],
+    []
+   ]
+  },
+  "W4401134603": {
+   "title": "Adenosine A2B receptors differently modulate oligodendrogliogenesis and myelination depending on their cellular localization",
+   "year": 2024,
+   "doi": "10.1002/glia.24593",
+   "n": 74,
+   "refs": [
+    "W2008813940",
+    "W2162772229",
+    "W3094766103",
+    "W3113089816",
+    "W3139033888",
+    "W4223986150"
+   ],
+   "common": [
+    [
+     "W2162772229"
+    ],
+    [
+     "W2008813940",
+     "W3139033888"
+    ],
+    [
+     "W2008813940"
+    ],
+    []
+   ]
+  },
+  "W4401719703": {
+   "title": "Screening and toxicity evaluation of natural compounds as adenosine 2a and 2b receptor ligands: insights from molecular docking, dynamics, and ADMET analysis",
+   "year": 2024,
+   "doi": "10.1080/01480545.2024.2389982",
+   "n": 29,
+   "refs": [
+    "W2093777829",
+    "W2121443918",
+    "W4312212530",
+    "W4367317304"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [],
+    [
+     "W2093777829",
+     "W2121443918"
+    ],
+    []
+   ]
+  },
+  "W4402567581": {
+   "title": "Assessing the Causal Effect of Inflammation-Related Genes on Myocarditis: A Mendelian Randomization Study",
+   "year": 2024,
+   "doi": "10.1002/ehf2.15064",
+   "n": 26,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4402933597": {
+   "title": "Aplospojaveedins A–C, unusual sulfur-containing alkaloids produced by the endophytic fungus Aplosporella javeedii using OSMAC strategy",
+   "year": 2024,
+   "doi": "10.3389/fmicb.2024.1458622",
+   "n": 50,
+   "refs": [
+    "W3177828909",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W3177828909"
+    ],
+    []
+   ]
+  },
+  "W4404016767": {
+   "title": "Hypoxia-adenosinergic regulation of B cell responses",
+   "year": 2024,
+   "doi": "10.3389/fimmu.2024.1478506",
+   "n": 246,
+   "refs": [
+    "W2001189110",
+    "W2805539079",
+    "W3139033888",
+    "W4312179380"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110",
+     "W3139033888"
+    ],
+    [
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W4404144004": {
+   "title": "Structural insights into the agonist selectivity of the adenosine A3 receptor",
+   "year": 2024,
+   "doi": "10.1038/s41467-024-53473-1",
+   "n": 75,
+   "refs": [
+    "W1199870172",
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2102513649",
+    "W2142322475",
+    "W2280969907",
+    "W2499343687",
+    "W2587625522",
+    "W2790984926",
+    "W2805539079",
+    "W2996405687",
+    "W3049106914",
+    "W3177828909",
+    "W3198678175",
+    "W4312179380",
+    "W4312212530",
+    "W4394849700"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649",
+     "W2996405687",
+     "W3198678175"
+    ],
+    [
+     "W1199870172",
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2142322475",
+     "W2280969907",
+     "W2499343687",
+     "W2587625522",
+     "W2790984926",
+     "W2805539079",
+     "W2996405687",
+     "W3049106914",
+     "W3177828909",
+     "W3198678175"
+    ],
+    []
+   ]
+  },
+  "W4404600193": {
+   "title": "The Potential of AlphaFold2-Predicted Adenosine Receptor Structures in Drug Discovery and Molecular Modeling",
+   "year": 2024,
+   "doi": "10.32523/2616-7034-2024-146-1-188-204",
+   "n": 29,
+   "refs": [
+    "W3177828909",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W3177828909"
+    ],
+    []
+   ]
+  },
+  "W4405686109": {
+   "title": "Biased signaling in GPCRs: Structural insights and implications for drug development",
+   "year": 2024,
+   "doi": "10.1016/j.pharmthera.2024.108786",
+   "n": 160,
+   "refs": [
+    "W1199870172",
+    "W2039399096",
+    "W2996405687",
+    "W3198678175",
+    "W4210474529",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2996405687",
+     "W3198678175"
+    ],
+    [
+     "W1199870172",
+     "W2039399096",
+     "W2996405687",
+     "W3198678175",
+     "W4210474529"
+    ],
+    []
+   ]
+  },
+  "W4406144687": {
+   "title": "Role of Ligand Design on the Stability of Metal Complexes and Its Catalytic Properties - A Mini-Review",
+   "year": 2024,
+   "doi": "10.33263/briac143.064",
+   "n": 36,
+   "refs": [
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4406165243": {
+   "title": "Ligand and Residue Free Energy Perturbations Solve the Dual Binding Mode Proposal for an A2BAR Partial Agonist",
+   "year": 2025,
+   "doi": "10.1021/acs.jpcb.4c07391",
+   "n": 96,
+   "refs": [
+    "W1994827966",
+    "W2008813940",
+    "W2052643013",
+    "W2100363461",
+    "W2102513649",
+    "W2145758516",
+    "W2404404568",
+    "W2775170184",
+    "W2790984926",
+    "W2791280007",
+    "W3182410650",
+    "W3198678175",
+    "W4231144384",
+    "W4312179380",
+    "W4312212530",
+    "W4394849700",
+    "W4399327180"
+   ],
+   "common": [
+    [
+     "W1994827966"
+    ],
+    [
+     "W2008813940",
+     "W2100363461",
+     "W2102513649",
+     "W3198678175"
+    ],
+    [
+     "W2008813940",
+     "W2052643013",
+     "W2404404568",
+     "W2775170184",
+     "W2790984926",
+     "W2791280007",
+     "W3182410650",
+     "W3198678175",
+     "W4231144384"
+    ],
+    [
+     "W2145758516"
+    ]
+   ]
+  },
+  "W4406277533": {
+   "title": "Cryo-EM structure of an activated GPR4–Gs signaling complex",
+   "year": 2025,
+   "doi": "10.1038/s41467-025-55901-2",
+   "n": 57,
+   "refs": [
+    "W1199870172",
+    "W1833104430",
+    "W1993324234",
+    "W2124026197",
+    "W2132629607",
+    "W2180229411",
+    "W2499343687",
+    "W2587625522",
+    "W2605671347",
+    "W2889733245",
+    "W3049106914",
+    "W3177828909",
+    "W3211795435",
+    "W4312179380"
+   ],
+   "common": [
+    [
+     "W1993324234"
+    ],
+    [],
+    [
+     "W1199870172",
+     "W1833104430",
+     "W2124026197",
+     "W2132629607",
+     "W2180229411",
+     "W2499343687",
+     "W2587625522",
+     "W2605671347",
+     "W2889733245",
+     "W3049106914",
+     "W3177828909",
+     "W3211795435"
+    ],
+    []
+   ]
+  },
+  "W4407311000": {
+   "title": "Longevity Humans Have Youthful Erythrocyte Function and Metabolic Signatures",
+   "year": 2025,
+   "doi": "10.1111/acel.14482",
+   "n": 88,
+   "refs": [
+    "W1129063180",
+    "W1984979635",
+    "W2046124737",
+    "W2466448487",
+    "W2515863781",
+    "W2894791754",
+    "W3171797675",
+    "W4382461109",
+    "W4388637392"
+   ],
+   "common": [
+    [
+     "W1984979635",
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W1129063180",
+     "W2046124737",
+     "W2466448487",
+     "W2515863781",
+     "W2894791754"
+    ]
+   ]
+  },
+  "W4408884715": {
+   "title": "A nomogram for predicting cancer-related cognitive impairment in lung cancer patients from a nursing science precision health model perspective",
+   "year": 2025,
+   "doi": "10.1007/s00520-025-09383-z",
+   "n": 61,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4408991469": {
+   "title": "Age-related hearing loss: the complex interaction of carbohydrate metabolism in auditory and cognitive dysfunction during aging",
+   "year": 2025,
+   "doi": "10.20517/and.2024.35",
+   "n": 168,
+   "refs": [
+    "W1129063180",
+    "W2046124737",
+    "W2781548160",
+    "W2904701356",
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W1129063180",
+     "W2046124737",
+     "W2781548160",
+     "W2904701356"
+    ]
+   ]
+  },
+  "W4409537307": {
+   "title": "Endogenous purines as natural ligands of the A2B adenosine receptor",
+   "year": 2025,
+   "doi": "10.32523/2616-7034-2025-150-1-134-154",
+   "n": 48,
+   "refs": [
+    "W1999820883",
+    "W2100363461",
+    "W4312212530",
+    "W4404600193"
+   ],
+   "common": [
+    [
+     "W1999820883"
+    ],
+    [
+     "W2100363461"
+    ],
+    [],
+    []
+   ]
+  },
+  "W4410545667": {
+   "title": "Establishment of reference intervals for complete blood count in healthy adults at different altitudes on the Western Sichuan Plateau",
+   "year": 2025,
+   "doi": "10.3389/fmed.2025.1586778",
+   "n": 65,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4410595314": {
+   "title": "Erythrocyte-related indicators as biomarkers in diabetes: Improvement of erythrocyte function by fruit extracts from different cultivars of the cornelian cherry (Cornus mas L. and Cornus mas × Сornus officinalis hybrids)",
+   "year": 2025,
+   "doi": "10.1016/j.biopha.2025.118194",
+   "n": 71,
+   "refs": [
+    "W3171797675",
+    "W4382461109"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4410728985": {
+   "title": "Research progress of CD73-adenosine signaling regulating hepatocellular carcinoma through tumor microenvironment",
+   "year": 2025,
+   "doi": "10.1186/s13046-025-03416-5",
+   "n": 181,
+   "refs": [
+    "W4312179380",
+    "W4394849700",
+    "W4404144004"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4412387514": {
+   "title": "Molecular docking study of some active principles from Silybum marianum, Chelidonium majus, ginkgo biloba, gelsemium sempervirens, Artemisia annua, and taraxacum officinale",
+   "year": 2025,
+   "doi": "10.19261/cjm.2025.1337",
+   "n": 22,
+   "refs": [
+    "W4312212530",
+    "W4406165243"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4413207341": {
+   "title": "In Vitro Evaluation of Annona muricata Leaf Infusion as a Modulator of Antineoplastic Drug-Induced Cytotoxicity in Cancer Cell Lines",
+   "year": 2025,
+   "doi": "10.3390/ph18081177",
+   "n": 67,
+   "refs": [
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4413287333": {
+   "title": "Molecular basis of ligand binding and receptor activation at the human A3 adenosine receptor",
+   "year": 2025,
+   "doi": "10.1038/s41467-025-62872-x",
+   "n": 130,
+   "refs": [
+    "W1833104430",
+    "W1975740938",
+    "W1980962873",
+    "W2073654245",
+    "W2093777829",
+    "W2102513649",
+    "W2121443918",
+    "W2124026197",
+    "W2132629607",
+    "W2142322475",
+    "W2180229411",
+    "W2280969907",
+    "W2499343687",
+    "W2587625522",
+    "W2605671347",
+    "W2774484667",
+    "W2775170184",
+    "W2790984926",
+    "W2889733245",
+    "W3049106914",
+    "W3164176808",
+    "W3198678175",
+    "W4312179380",
+    "W4324045094",
+    "W4394849700",
+    "W4404144004"
+   ],
+   "common": [
+    [
+     "W2093777829"
+    ],
+    [
+     "W2102513649",
+     "W3198678175"
+    ],
+    [
+     "W1833104430",
+     "W1975740938",
+     "W1980962873",
+     "W2073654245",
+     "W2093777829",
+     "W2121443918",
+     "W2124026197",
+     "W2132629607",
+     "W2142322475",
+     "W2180229411",
+     "W2280969907",
+     "W2499343687",
+     "W2587625522",
+     "W2605671347",
+     "W2774484667",
+     "W2775170184",
+     "W2790984926",
+     "W2889733245",
+     "W3049106914",
+     "W3164176808",
+     "W3198678175"
+    ],
+    []
+   ]
+  },
+  "W4413432231": {
+   "title": "Synergistic Enhancement of Anti-aging Effects on Human Umbilical Vein Endothelial Cells Treated With the Combination of Ferulic Acid and Rapamycin",
+   "year": 2025,
+   "doi": "10.2174/0118746098383170250728163902",
+   "n": 75,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4413432278": {
+   "title": "Immunometabolic Role of 2,3-Bisphosphoglycerate: Connecting Obesity, Hypoxia, and Inflammation",
+   "year": 2025,
+   "doi": "10.2174/0115734080406532250801113145",
+   "n": 26,
+   "refs": [
+    "W2466448487",
+    "W2515863781",
+    "W3171797675"
+   ],
+   "common": [
+    [
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2466448487",
+     "W2515863781"
+    ]
+   ]
+  },
+  "W4414399061": {
+   "title": "(N)-Methanocarba-adenosines as monoamine transporter allosteric inhibitors: Extended N6 groups for bitopic stabilization",
+   "year": 2025,
+   "doi": "10.1016/j.ejmech.2025.118167",
+   "n": 65,
+   "refs": [
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4414533095": {
+   "title": "Sex‐Specific Differences in the Secretome of Oligodendrocyte Progenitor Cells Post Hyperoxic Stress",
+   "year": 2025,
+   "doi": "10.1002/jex2.70082",
+   "n": 75,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4414649524": {
+   "title": "Red Blood Cell Metabolism",
+   "year": 2025,
+   "doi": "10.1007/978-3-031-19369-9_9-1",
+   "n": 263,
+   "refs": [
+    "W2466448487",
+    "W2504097392",
+    "W2515863781",
+    "W2894791754",
+    "W3171797675"
+   ],
+   "common": [
+    [
+     "W2504097392",
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2466448487",
+     "W2515863781",
+     "W2894791754"
+    ]
+   ]
+  },
+  "W4414891326": {
+   "title": "Conformational Heterogeneity Underlying Divergent Signaling in Class A G Protein-Coupled Receptors",
+   "year": 2025,
+   "doi": "10.1021/acsptsci.5c00102",
+   "n": 301,
+   "refs": [
+    "W1199870172",
+    "W1833104430",
+    "W1975740938",
+    "W2039399096",
+    "W2102513649",
+    "W2142322475",
+    "W2499343687",
+    "W2775170184",
+    "W2790984926",
+    "W2996405687",
+    "W3198678175",
+    "W4312212530",
+    "W4396214069"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649",
+     "W2996405687",
+     "W3198678175"
+    ],
+    [
+     "W1199870172",
+     "W1833104430",
+     "W1975740938",
+     "W2039399096",
+     "W2142322475",
+     "W2499343687",
+     "W2775170184",
+     "W2790984926",
+     "W2996405687",
+     "W3198678175"
+    ],
+    []
+   ]
+  },
+  "W4415489363": {
+   "title": "Anticancer Activity of Triterpene Glycosides Cucumarioside A0-1 and Djakonovioside A Against MDA-MB-231 as A2B Adenosine Receptor Antagonists",
+   "year": 2025,
+   "doi": "10.3390/ijms262110327",
+   "n": 54,
+   "refs": [
+    "W2008813940",
+    "W2100363461",
+    "W2106861254",
+    "W2775170184",
+    "W3164176808",
+    "W4312179380",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2008813940",
+     "W2100363461"
+    ],
+    [
+     "W2008813940",
+     "W2106861254",
+     "W2775170184",
+     "W3164176808"
+    ],
+    []
+   ]
+  },
+  "W4415918361": {
+   "title": "SETD7 exacerbates diabetic nephropathy through activating A2B receptor-JAK2/STAT3 pathway",
+   "year": 2025,
+   "doi": "10.1186/s13578-025-01488-6",
+   "n": 48,
+   "refs": [
+    "W4312179380",
+    "W4399327180"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4416301129": {
+   "title": "Unraveling the complexity of cognitive impairment following high-altitude exposure: from preclinical animal models to human organoids",
+   "year": 2025,
+   "doi": "10.3389/fnins.2025.1679858",
+   "n": 136,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W4416778835": {
+   "title": "A2BAR-Mediated Antiproliferative and Anticancer Effects of Okhotoside A1-1 in Monolayer and 3D Culture of Human Breast Cancer MDA-MB-231 Cells",
+   "year": 2025,
+   "doi": "10.3390/md23120456",
+   "n": 82,
+   "refs": [
+    "W2008813940",
+    "W2100363461",
+    "W4312212530",
+    "W4390266155",
+    "W4400059798",
+    "W4406165243",
+    "W4415489363"
+   ],
+   "common": [
+    [],
+    [
+     "W2008813940",
+     "W2100363461"
+    ],
+    [
+     "W2008813940"
+    ],
+    []
+   ]
+  },
+  "W4417239827": {
+   "title": "Adenosine receptors in GtoPdb v.2025.4",
+   "year": 2025,
+   "doi": "10.2218/gtopdb/f3/2025.4",
+   "n": 272,
+   "refs": [
+    "W1980962873",
+    "W1994827966",
+    "W1999820883",
+    "W2059594639",
+    "W2102513649",
+    "W2106861254",
+    "W2404404568",
+    "W4312179380",
+    "W4312212530",
+    "W4394849700",
+    "W4404144004"
+   ],
+   "common": [
+    [
+     "W1994827966",
+     "W1999820883"
+    ],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1980962873",
+     "W2059594639",
+     "W2106861254",
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W605176161": {
+   "title": "Role of pro-inflammatory cytokines released from microglia in Alzheimer's disease.",
+   "year": 2015,
+   "doi": "10.3978/j.issn.2305-5839.2015.03.49",
+   "n": 128,
+   "refs": [],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W619479224": {
+   "title": "Activation of the antigen presentation function of mononuclear phagocyte populations associated with the basilar membrane of the cochlea after acoustic overstimulation",
+   "year": 2015,
+   "doi": "10.1016/j.neuroscience.2015.05.081",
+   "n": 47,
+   "refs": [
+    "W2051300727",
+    "W2132864045"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    [
+     "W2051300727",
+     "W2132864045"
+    ]
+   ]
+  },
+  "W7126265329": {
+   "title": "Transcriptomic Profiling in Aged Mice Reveals an Association Between Sevoflurane Anesthesia and Neurocognitive Dysfunction",
+   "year": 2026,
+   "doi": "10.1007/s10571-026-01677-y",
+   "n": 96,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7127442703": {
+   "title": "Targeting Post‐Irradiation Thyroid Dysfunction: Electrospun Scaffolds As A Dual‐Action Approach for Antioxidant and Immune Modulation",
+   "year": 2026,
+   "doi": "10.1002/adhm.202501857",
+   "n": 181,
+   "refs": [
+    "W2102513649",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [],
+    []
+   ]
+  },
+  "W7135181055": {
+   "title": "Target-Centric Multiplexed Screening of an Herbal Extract Identifies a Novel Dual A2A/A2B Receptor Antagonist for Cancer Immunotherapy",
+   "year": 2026,
+   "doi": "10.1021/acscentsci.5c01843",
+   "n": 69,
+   "refs": [
+    "W1975740938",
+    "W2039399096",
+    "W2142322475",
+    "W4312179380",
+    "W4391563500"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1975740938",
+     "W2039399096",
+     "W2142322475"
+    ],
+    []
+   ]
+  },
+  "W7138395198": {
+   "title": "Inosine promotes erythrocyte metabolic reprogramming and restores oxygen release for rejuvenation via 2,3-BPG-PNP axis",
+   "year": 2026,
+   "doi": "10.1038/s41421-026-00877-6",
+   "n": 79,
+   "refs": [
+    "W1129063180",
+    "W2466448487",
+    "W2515863781",
+    "W3171797675",
+    "W4283834343",
+    "W4407311000"
+   ],
+   "common": [
+    [
+     "W2515863781"
+    ],
+    [
+     "W4283834343"
+    ],
+    [],
+    [
+     "W1129063180",
+     "W2466448487",
+     "W2515863781"
+    ]
+   ]
+  },
+  "W7140105552": {
+   "title": "Effects of GABAAR modulators CL218872 and MRK-016 on neural repair and synaptic plasticity in mice with Intracerebral hemorrhage",
+   "year": 2026,
+   "doi": "10.1371/journal.pone.0345025",
+   "n": 71,
+   "refs": [
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7140167292": {
+   "title": "Protective effects of adenosine A2B receptor antagonism in a cuprizone-induced demyelination model",
+   "year": 2026,
+   "doi": "10.1016/j.neuropharm.2026.110944",
+   "n": 65,
+   "refs": [
+    "W2162772229",
+    "W3094766103",
+    "W3113089816",
+    "W4401134603"
+   ],
+   "common": [
+    [
+     "W2162772229"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7151517498": {
+   "title": "Adenosine receptors in GtoPdb v.2026.1",
+   "year": 2026,
+   "doi": "10.2218/gtopdb/f3/2026.1",
+   "n": 273,
+   "refs": [
+    "W1980962873",
+    "W1994827966",
+    "W1999820883",
+    "W2059594639",
+    "W2102513649",
+    "W2106861254",
+    "W2404404568",
+    "W4312179380",
+    "W4312212530",
+    "W4394849700",
+    "W4404144004"
+   ],
+   "common": [
+    [
+     "W1994827966",
+     "W1999820883"
+    ],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1980962873",
+     "W2059594639",
+     "W2106861254",
+     "W2404404568"
+    ],
+    []
+   ]
+  },
+  "W7152604268": {
+   "title": "Brimonidine Therapy for Protection From Noise‐Induced Hearing Loss",
+   "year": 2026,
+   "doi": "10.1111/acel.70481",
+   "n": 63,
+   "refs": [
+    "W3094766103"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7155843138": {
+   "title": "ADORA2B, deubiquitinated by USP14, facilitates IL-1β-induced chondrocyte apoptosis, ferroptosis and inflammation to accelerate osteoarthritis process",
+   "year": 2026,
+   "doi": "10.1097/md.0000000000048474",
+   "n": 42,
+   "refs": [
+    "W3094766103",
+    "W3171797675"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7160637637": {
+   "title": "Advances in GPCRs Associated With Wnt Signaling Within the Auditory System",
+   "year": 2026,
+   "doi": "10.1002/mdb2.70038",
+   "n": 179,
+   "refs": [
+    "W1964606745",
+    "W3094766103",
+    "W3171797675",
+    "W4304813435"
+   ],
+   "common": [
+    [
+     "W1964606745"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7161161733": {
+   "title": "Evaluating 7-Aminopyrazolo[4,3- d]pyrimidines as Human A 1 and A 3 Adenosine Receptor Antagonists",
+   "year": 2026,
+   "doi": "10.1021/acsomega.5c13024",
+   "n": 71,
+   "refs": [
+    "W1975740938",
+    "W2805539079",
+    "W3206486961",
+    "W4312179380",
+    "W4312212530",
+    "W4390972517",
+    "W4406165243",
+    "W4413287333"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1975740938",
+     "W2805539079",
+     "W3206486961"
+    ],
+    []
+   ]
+  },
+  "W7162867838": {
+   "title": "Adenosine receptors in blood cells: Biomarkers and beyond",
+   "year": 2026,
+   "doi": "10.1016/j.phrs.2026.108274",
+   "n": 140,
+   "refs": [
+    "W2290031963",
+    "W2556511870",
+    "W2774982216",
+    "W2805539079",
+    "W4312179380",
+    "W4399327180",
+    "W4413287333"
+   ],
+   "common": [
+    [],
+    [
+     "W2774982216"
+    ],
+    [
+     "W2290031963",
+     "W2556511870",
+     "W2774982216",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W7165627686": {
+   "title": "Clemastine alleviates cognitive dysfunction after SAH by targeting neuronal CNTN1 to regulate the ADA-adenosine pathway",
+   "year": 2026,
+   "doi": "10.1038/s41401-026-01852-3",
+   "n": 51,
+   "refs": [
+    "W3094766103",
+    "W4401134603"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "W7165911043": {
+   "title": "Synthesis and mode of action of photoswitchable ligands for neuromodulation",
+   "year": 2023,
+   "doi": "10.70675/b8b59419zee17z4243zadeaz4b8d338174f6",
+   "n": 253,
+   "refs": [
+    "W1975740938",
+    "W2039399096",
+    "W2102513649",
+    "W2109014958",
+    "W2142322475",
+    "W2499343687",
+    "W2775170184",
+    "W2790984926",
+    "W2805539079",
+    "W3198678175",
+    "W3206486961",
+    "W4312212530"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649",
+     "W3198678175"
+    ],
+    [
+     "W1975740938",
+     "W2039399096",
+     "W2109014958",
+     "W2142322475",
+     "W2499343687",
+     "W2775170184",
+     "W2790984926",
+     "W2805539079",
+     "W3198678175",
+     "W3206486961"
+    ],
+    []
+   ]
+  },
+  "W7197036594": {
+   "title": "Adenosine A2A and A2B Receptors as Therapeutic Targets in Cardiovascular Diseases: Mechanistic Insights and Clinical Prospects",
+   "year": 2026,
+   "doi": "10.1021/acsptsci.6c00184",
+   "n": 188,
+   "refs": [
+    "W2068141324",
+    "W2774982216",
+    "W2805539079",
+    "W4312212530",
+    "W4399327180"
+   ],
+   "common": [
+    [],
+    [
+     "W2774982216"
+    ],
+    [
+     "W2068141324",
+     "W2774982216",
+     "W2805539079"
+    ],
+    []
+   ]
+  },
+  "W7204247163": {
+   "title": "Thermodynamic, Kinetic, and Structural Determinants of Ligand Selectivity in A2A and A2B Adenosine Receptors",
+   "year": 2026,
+   "doi": "10.64898/2026.08.24.746716",
+   "n": 105,
+   "refs": [
+    "W2059594639",
+    "W2102513649",
+    "W2132629607",
+    "W2142322475",
+    "W2280969907",
+    "W2499343687",
+    "W2775170184",
+    "W2790984926",
+    "W2801805397",
+    "W3177828909",
+    "W3182410650",
+    "W3211795435",
+    "W4312179380",
+    "W4312212530",
+    "W4379053718"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W2059594639",
+     "W2132629607",
+     "W2142322475",
+     "W2280969907",
+     "W2499343687",
+     "W2775170184",
+     "W2790984926",
+     "W2801805397",
+     "W3177828909",
+     "W3182410650",
+     "W3211795435"
+    ],
+    []
+   ]
+  },
+  "W7204953839": {
+   "title": "High-Throughput Metabolomics in Transfusion Medicine",
+   "year": 2026,
+   "doi": "10.1007/978-1-0716-5376-0_25",
+   "n": 181,
+   "refs": [
+    "W2515863781",
+    "W3171797675"
+   ],
+   "common": [
+    [
+     "W2515863781"
+    ],
+    [],
+    [],
+    [
+     "W2515863781"
+    ]
+   ]
+  },
+  "W7214050533": {
+   "title": "Novel Fluorophenylated Dihydroimidazotriazinones as Potential Anticancer Agents: Design, Synthesis, In Vitro, Ex Vivo and In Silico Characterisation",
+   "year": 2026,
+   "doi": "10.3390/ijms27188388",
+   "n": 85,
+   "refs": [
+    "W1975740938",
+    "W2102513649",
+    "W4312212530",
+    "W4415489363"
+   ],
+   "common": [
+    [],
+    [
+     "W2102513649"
+    ],
+    [
+     "W1975740938"
+    ],
+    []
+   ]
+  },
+  "W7214071202": {
+   "title": "Structural insight into the activation of adenosine A2AR/A2BR by the dual-agonist MRS3997",
+   "year": 2026,
+   "doi": "10.1038/s42003-026-11012-2",
+   "n": 78,
+   "refs": [
+    "W2001189110",
+    "W2039399096",
+    "W2068141324",
+    "W2121443918",
+    "W2132629607",
+    "W2142322475",
+    "W2280969907",
+    "W2605671347",
+    "W2774484667",
+    "W2790984926",
+    "W2805539079",
+    "W2889733245",
+    "W3037179421",
+    "W3049106914",
+    "W3182410650",
+    "W4312179380",
+    "W4312212530",
+    "W4367317304",
+    "W4385658002",
+    "W4391563500",
+    "W4399327180",
+    "W4406165243"
+   ],
+   "common": [
+    [],
+    [
+     "W2001189110",
+     "W3037179421"
+    ],
+    [
+     "W2039399096",
+     "W2068141324",
+     "W2121443918",
+     "W2132629607",
+     "W2142322475",
+     "W2280969907",
+     "W2605671347",
+     "W2774484667",
+     "W2790984926",
+     "W2805539079",
+     "W2889733245",
+     "W3049106914",
+     "W3182410650"
+    ],
+    []
+   ]
+  },
+  "W7214348621": {
+   "title": "Structure-based analysis reveals a hydrophobic pocket governing P2Y 12 receptor agonist potency and selectivity",
+   "year": 2026,
+   "doi": "10.1080/14756366.2026.2726538",
+   "n": 68,
+   "refs": [
+    "W1833104430",
+    "W4312179380",
+    "W4312212530",
+    "W4367317304"
+   ],
+   "common": [
+    [],
+    [],
+    [
+     "W1833104430"
+    ],
+    []
+   ]
+  },
+  "W7214379658": {
+   "title": "Pantoprazole as a potential repurposed drug targeting the adenosinergic system in esophageal cancer",
+   "year": 2026,
+   "doi": "10.1007/s00044-026-03618-2",
+   "n": 59,
+   "refs": [
+    "W4312179380",
+    "W4391563500",
+    "W4394849700",
+    "W4399327180"
+   ],
+   "common": [
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ },
+ "route": [
+  "W3094766103",
+  "W4401134603",
+  "W2008813940",
+  "W4312212530"
+ ],
+ "links": 1220,
+ "maps": [
+  {
+   "code": "8HDP",
+   "lig": "ADN",
+   "sha256": "00f1fbfb543c51a643f6187d0d0e70fa466f4fe24cbad1ed8b895c92bb6f5332",
+   "atoms": 2166,
+   "drug": [
+    [
+     "Adn401",
+     "O5'",
+     114878,
+     100010,
+     81960
+    ],
+    [
+     "Adn401",
+     "C5'",
+     113551,
+     100518,
+     81851
+    ],
+    [
+     "Adn401",
+     "C4'",
+     112679,
+     99463,
+     81192
+    ],
+    [
+     "Adn401",
+     "O4'",
+     112970,
+     99403,
+     79796
+    ],
+    [
+     "Adn401",
+     "C3'",
+     112951,
+     98078,
+     81751
+    ],
+    [
+     "Adn401",
+     "O3'",
+     112009,
+     97743,
+     82769
+    ],
+    [
+     "Adn401",
+     "C2'",
+     112826,
+     97160,
+     80556
+    ],
+    [
+     "Adn401",
+     "O2'",
+     111507,
+     96642,
+     80438
+    ],
+    [
+     "Adn401",
+     "C1'",
+     113018,
+     98047,
+     79352
+    ],
+    [
+     "Adn401",
+     "N9",
+     114324,
+     97741,
+     78738
+    ],
+    [
+     "Adn401",
+     "C8",
+     115513,
+     98228,
+     79081
+    ],
+    [
+     "Adn401",
+     "N7",
+     116492,
+     97739,
+     78290
+    ],
+    [
+     "Adn401",
+     "C5",
+     115948,
+     96888,
+     77423
+    ],
+    [
+     "Adn401",
+     "C6",
+     116426,
+     96018,
+     76322
+    ],
+    [
+     "Adn401",
+     "N6",
+     117712,
+     95902,
+     75934
+    ],
+    [
+     "Adn401",
+     "N1",
+     115503,
+     95307,
+     75682
+    ],
+    [
+     "Adn401",
+     "C2",
+     114231,
+     95405,
+     76050
+    ],
+    [
+     "Adn401",
+     "N3",
+     113698,
+     96147,
+     77015
+    ],
+    [
+     "Adn401",
+     "C4",
+     114516,
+     96904,
+     77740
+    ]
+   ],
+   "near": [
+    {
+     "a": [
+      "Asn254",
+      "OD1",
+      119338,
+      97650,
+      77048
+     ],
+     "b": [
+      "Adn401",
+      "N6",
+      117712,
+      95902,
+      75934
+     ],
+     "q": 6940376
+    },
+    {
+     "a": [
+      "His280",
+      "CE1",
+      110034,
+      95267,
+      82697
+     ],
+     "b": [
+      "Adn401",
+      "O2'",
+      111507,
+      96642,
+      80438
+     ],
+     "q": 9163435
+    },
+    {
+     "a": [
+      "Met182",
+      "CE",
+      115574,
+      101349,
+      78413
+     ],
+     "b": [
+      "Adn401",
+      "C8",
+      115513,
+      98228,
+      79081
+     ],
+     "q": 10190586
+    },
+    {
+     "a": [
+      "Val250",
+      "CG2",
+      117044,
+      95666,
+      80691
+     ],
+     "b": [
+      "Adn401",
+      "N7",
+      116492,
+      97739,
+      78290
+     ],
+     "q": 10366834
+    },
+    {
+     "a": [
+      "His251",
+      "NE2",
+      117420,
+      101795,
+      82935
+     ],
+     "b": [
+      "Adn401",
+      "O5'",
+      114878,
+      100010,
+      81960
+     ],
+     "q": 10598614
+    },
+    {
+     "a": [
+      "Phe173",
+      "CD2",
+      113421,
+      98477,
+      74756
+     ],
+     "b": [
+      "Adn401",
+      "N3",
+      113698,
+      96147,
+      77015
+     ],
+     "q": 10608710
+    },
+    {
+     "a": [
+      "Ile276",
+      "CD1",
+      113802,
+      93189,
+      78456
+     ],
+     "b": [
+      "Adn401",
+      "N3",
+      113698,
+      96147,
+      77015
+     ],
+     "q": 10837061
+    },
+    {
+     "a": [
+      "Thr89",
+      "CG2",
+      110391,
+      100550,
+      84055
+     ],
+     "b": [
+      "Adn401",
+      "O3'",
+      112009,
+      97743,
+      82769
+     ],
+     "q": 12150969
+    },
+    {
+     "a": [
+      "Leu86",
+      "CD2",
+      112295,
+      102931,
+      78983
+     ],
+     "b": [
+      "Adn401",
+      "O4'",
+      112970,
+      99403,
+      79796
+     ],
+     "q": 13563378
+    },
+    {
+     "a": [
+      "Ser279",
+      "CB",
+      114299,
+      95648,
+      85023
+     ],
+     "b": [
+      "Adn401",
+      "O3'",
+      112009,
+      97743,
+      82769
+     ],
+     "q": 14713641
+    },
+    {
+     "a": [
+      "Val85",
+      "CG1",
+      108409,
+      99354,
+      80315
+     ],
+     "b": [
+      "Adn401",
+      "O2'",
+      111507,
+      96642,
+      80438
+     ],
+     "q": 16967677
+    },
+    {
+     "a": [
+      "Met179",
+      "SD",
+      119092,
+      99175,
+      73437
+     ],
+     "b": [
+      "Adn401",
+      "N6",
+      117712,
+      95902,
+      75934
+     ],
+     "q": 18851938
+    },
+    {
+     "a": [
+      "Trp247",
+      "CZ3",
+      113830,
+      99473,
+      86345
+     ],
+     "b": [
+      "Adn401",
+      "O3'",
+      112009,
+      97743,
+      82769
+     ],
+     "q": 19096717
+    },
+    {
+     "a": [
+      "Ala64",
+      "CB",
+      107537,
+      94741,
+      79184
+     ],
+     "b": [
+      "Adn401",
+      "O2'",
+      111507,
+      96642,
+      80438
+     ],
+     "q": 20947217
+    },
+    {
+     "a": [
+      "Met272",
+      "SD",
+      115159,
+      90646,
+      76571
+     ],
+     "b": [
+      "Adn401",
+      "N1",
+      115503,
+      95307,
+      75682
+     ],
+     "q": 22633578
+    },
+    {
+     "a": [
+      "Val253",
+      "CG1",
+      121609,
+      93834,
+      77809
+     ],
+     "b": [
+      "Adn401",
+      "N6",
+      117712,
+      95902,
+      75934
+     ],
+     "q": 22978858
+    },
+    {
+     "a": [
+      "Asn186",
+      "OD1",
+      116642,
+      104477,
+      81916
+     ],
+     "b": [
+      "Adn401",
+      "O5'",
+      114878,
+      100010,
+      81960
+     ],
+     "q": 23067721
+    },
+    {
+     "a": [
+      "Glu174",
+      "N",
+      114219,
+      97126,
+      71304
+     ],
+     "b": [
+      "Adn401",
+      "N1",
+      115503,
+      95307,
+      75682
+     ],
+     "q": 24124301
+    },
+    {
+     "a": [
+      "Leu172",
+      "O",
+      112595,
+      94676,
+      71393
+     ],
+     "b": [
+      "Adn401",
+      "C2",
+      114231,
+      95405,
+      76050
+     ],
+     "q": 24895586
+    }
+   ],
+   "resolution": 3.2
+  },
+  {
+   "code": "7XY7",
+   "lig": "NEC",
+   "sha256": "8939c9fb037f2b8a59bc4f737414ae55c317750058c420da542dbe2b468efdc9",
+   "atoms": 2189,
+   "drug": [
+    [
+     "Nec501",
+     "C5'",
+     139307,
+     135332,
+     161875
+    ],
+    [
+     "Nec501",
+     "O5'",
+     138839,
+     136094,
+     162705
+    ],
+    [
+     "Nec501",
+     "N5'",
+     140071,
+     135740,
+     160865
+    ],
+    [
+     "Nec501",
+     "C51",
+     140426,
+     137137,
+     160700
+    ],
+    [
+     "Nec501",
+     "C52",
+     141292,
+     137361,
+     159480
+    ],
+    [
+     "Nec501",
+     "C4'",
+     139037,
+     133859,
+     161955
+    ],
+    [
+     "Nec501",
+     "O4'",
+     139591,
+     133331,
+     163163
+    ],
+    [
+     "Nec501",
+     "C3'",
+     137536,
+     133613,
+     161980
+    ],
+    [
+     "Nec501",
+     "O3'",
+     137152,
+     132861,
+     160822
+    ],
+    [
+     "Nec501",
+     "C2'",
+     137250,
+     132878,
+     163283
+    ],
+    [
+     "Nec501",
+     "O2'",
+     136657,
+     131589,
+     163075
+    ],
+    [
+     "Nec501",
+     "C1'",
+     138591,
+     132719,
+     163983
+    ],
+    [
+     "Nec501",
+     "N9",
+     138547,
+     133394,
+     165305
+    ],
+    [
+     "Nec501",
+     "C8",
+     138952,
+     134653,
+     165558
+    ],
+    [
+     "Nec501",
+     "N7",
+     138780,
+     134968,
+     166867
+    ],
+    [
+     "Nec501",
+     "C5",
+     138252,
+     133891,
+     167477
+    ],
+    [
+     "Nec501",
+     "C6",
+     137824,
+     133544,
+     168853
+    ],
+    [
+     "Nec501",
+     "N6",
+     137929,
+     134439,
+     169866
+    ],
+    [
+     "Nec501",
+     "N1",
+     137325,
+     132306,
+     169063
+    ],
+    [
+     "Nec501",
+     "C2",
+     137216,
+     131408,
+     168066
+    ],
+    [
+     "Nec501",
+     "N3",
+     137584,
+     131655,
+     166796
+    ],
+    [
+     "Nec501",
+     "C4",
+     138101,
+     132856,
+     166443
+    ]
+   ],
+   "near": [
+    {
+     "a": [
+      "His280",
+      "NE2",
+      135995,
+      130517,
+      160268
+     ],
+     "b": [
+      "Nec501",
+      "O3'",
+      137152,
+      132861,
+      160822
+     ],
+     "q": 7139901
+    },
+    {
+     "a": [
+      "Ser279",
+      "OG",
+      134814,
+      134659,
+      160066
+     ],
+     "b": [
+      "Nec501",
+      "O3'",
+      137152,
+      132861,
+      160822
+     ],
+     "q": 9270584
+    },
+    {
+     "a": [
+      "Asn186",
+      "OD1",
+      142877,
+      138818,
+      161862
+     ],
+     "b": [
+      "Nec501",
+      "C51",
+      140426,
+      137137,
+      160700
+     ],
+     "q": 10183406
+    },
+    {
+     "a": [
+      "Ile276",
+      "CD1",
+      134681,
+      132574,
+      165495
+     ],
+     "b": [
+      "Nec501",
+      "O2'",
+      136657,
+      131589,
+      163075
+     ],
+     "q": 10731201
+    },
+    {
+     "a": [
+      "Gln90",
+      "OE1",
+      144153,
+      138750,
+      158407
+     ],
+     "b": [
+      "Nec501",
+      "C52",
+      141292,
+      137361,
+      159480
+     ],
+     "q": 11265971
+    },
+    {
+     "a": [
+      "Met182",
+      "SD",
+      141683,
+      136706,
+      166277
+     ],
+     "b": [
+      "Nec501",
+      "N7",
+      138780,
+      134968,
+      166867
+     ],
+     "q": 11796153
+    },
+    {
+     "a": [
+      "Met272",
+      "CE",
+      134097,
+      133641,
+      168761
+     ],
+     "b": [
+      "Nec501",
+      "N1",
+      137325,
+      132306,
+      169063
+     ],
+     "q": 12293413
+    },
+    {
+     "a": [
+      "Asn254",
+      "OD1",
+      138237,
+      137928,
+      170040
+     ],
+     "b": [
+      "Nec501",
+      "N6",
+      137929,
+      134439,
+      169866
+     ],
+     "q": 12298261
+    },
+    {
+     "a": [
+      "Thr89",
+      "OG1",
+      141226,
+      133330,
+      158562
+     ],
+     "b": [
+      "Nec501",
+      "N5'",
+      140071,
+      135740,
+      160865
+     ],
+     "q": 12445934
+    },
+    {
+     "a": [
+      "Phe173",
+      "CD2",
+      141235,
+      132228,
+      168690
+     ],
+     "b": [
+      "Nec501",
+      "C5",
+      138252,
+      133891,
+      167477
+     ],
+     "q": 13135227
+    },
+    {
+     "a": [
+      "Trp247",
+      "CZ3",
+      137139,
+      137161,
+      158716
+     ],
+     "b": [
+      "Nec501",
+      "C51",
+      140426,
+      137137,
+      160700
+     ],
+     "q": 14741201
+    },
+    {
+     "a": [
+      "His251",
+      "NE2",
+      139060,
+      140006,
+      162961
+     ],
+     "b": [
+      "Nec501",
+      "C51",
+      140426,
+      137137,
+      160700
+     ],
+     "q": 15209238
+    },
+    {
+     "a": [
+      "Val250",
+      "CG1",
+      135792,
+      137166,
+      165221
+     ],
+     "b": [
+      "Nec501",
+      "C8",
+      138952,
+      134653,
+      165558
+     ],
+     "q": 16414338
+    },
+    {
+     "a": [
+      "Leu86",
+      "CD1",
+      143640,
+      132766,
+      163328
+     ],
+     "b": [
+      "Nec501",
+      "O4'",
+      139591,
+      133331,
+      163163
+     ],
+     "q": 16740851
+    },
+    {
+     "a": [
+      "Val85",
+      "CG1",
+      140723,
+      129621,
+      161186
+     ],
+     "b": [
+      "Nec501",
+      "O4'",
+      139591,
+      133331,
+      163163
+     ],
+     "q": 18954053
+    },
+    {
+     "a": [
+      "Ile93",
+      "CD1",
+      139442,
+      139638,
+      156188
+     ],
+     "b": [
+      "Nec501",
+      "C52",
+      141292,
+      137361,
+      159480
+     ],
+     "q": 19444493
+    },
+    {
+     "a": [
+      "Met179",
+      "CE",
+      141958,
+      136027,
+      171523
+     ],
+     "b": [
+      "Nec501",
+      "N6",
+      137929,
+      134439,
+      169866
+     ],
+     "q": 21500234
+    },
+    {
+     "a": [
+      "Val191",
+      "CG2",
+      140458,
+      142041,
+      159356
+     ],
+     "b": [
+      "Nec501",
+      "C52",
+      141292,
+      137361,
+      159480
+     ],
+     "q": 22613332
+    }
+   ],
+   "resolution": 3.26
+  },
+  {
+   "code": "8HDO",
+   "lig": "I5D",
+   "sha256": "25f6bd7b3044ee2759512277ec6452728c1a7508ca4cb1c3e37ddb2f3471374e",
+   "atoms": 2135,
+   "drug": [
+    [
+     "I5d408",
+     "N1",
+     136094,
+     131883,
+     111492
+    ],
+    [
+     "I5d408",
+     "N3",
+     140665,
+     129080,
+     103825
+    ],
+    [
+     "I5d408",
+     "C5",
+     138322,
+     130551,
+     111355
+    ],
+    [
+     "I5d408",
+     "C6",
+     137372,
+     131509,
+     112095
+    ],
+    [
+     "I5d408",
+     "C8",
+     139788,
+     130193,
+     107104
+    ],
+    [
+     "I5d408",
+     "C10",
+     138483,
+     125091,
+     104262
+    ],
+    [
+     "I5d408",
+     "C13",
+     138813,
+     123039,
+     101470
+    ],
+    [
+     "I5d408",
+     "C15",
+     139677,
+     122894,
+     100207
+    ],
+    [
+     "I5d408",
+     "C17",
+     136744,
+     127316,
+     104689
+    ],
+    [
+     "I5d408",
+     "C1'",
+     138188,
+     129367,
+     108624
+    ],
+    [
+     "I5d408",
+     "C11",
+     137348,
+     125177,
+     103582
+    ],
+    [
+     "I5d408",
+     "C12",
+     137784,
+     124195,
+     101464
+    ],
+    [
+     "I5d408",
+     "C14",
+     140289,
+     123470,
+     101491
+    ],
+    [
+     "I5d408",
+     "C16",
+     136412,
+     126375,
+     103811
+    ],
+    [
+     "I5d408",
+     "C18",
+     139432,
+     129206,
+     106187
+    ],
+    [
+     "I5d408",
+     "C19",
+     140144,
+     129137,
+     104832
+    ],
+    [
+     "I5d408",
+     "C2'",
+     137827,
+     128375,
+     107710
+    ],
+    [
+     "I5d408",
+     "C3'",
+     138453,
+     128306,
+     106498
+    ],
+    [
+     "I5d408",
+     "C4'",
+     138062,
+     127211,
+     105477
+    ],
+    [
+     "I5d408",
+     "C5'",
+     138868,
+     126177,
+     105278
+    ],
+    [
+     "I5d408",
+     "CAA",
+     136729,
+     127369,
+     108067
+    ],
+    [
+     "I5d408",
+     "N2",
+     135915,
+     126619,
+     108324
+    ],
+    [
+     "I5d408",
+     "N9",
+     139162,
+     130261,
+     108310
+    ],
+    [
+     "I5d408",
+     "NAA",
+     140835,
+     131155,
+     106768
+    ],
+    [
+     "I5d408",
+     "O6",
+     137678,
+     131946,
+     113157
+    ],
+    [
+     "I5d408",
+     "OP3",
+     137011,
+     124165,
+     102649
+    ],
+    [
+     "I5d408",
+     "S1",
+     137355,
+     129467,
+     110246
+    ]
+   ],
+   "near": [
+    {
+     "a": [
+      "Thr89",
+      "OG1",
+      133625,
+      131163,
+      112329
+     ],
+     "b": [
+      "I5d408",
+      "N1",
+      136094,
+      131883,
+      111492
+     ],
+     "q": 7314930
+    },
+    {
+     "a": [
+      "Asn254",
+      "ND2",
+      143352,
+      131235,
+      108374
+     ],
+     "b": [
+      "I5d408",
+      "NAA",
+      140835,
+      131155,
+      106768
+     ],
+     "q": 8920925
+    },
+    {
+     "a": [
+      "Phe173",
+      "CD1",
+      138281,
+      131293,
+      103241
+     ],
+     "b": [
+      "I5d408",
+      "C19",
+      140144,
+      129137,
+      104832
+     ],
+     "q": 10650386
+    },
+    {
+     "a": [
+      "Met182",
+      "CE",
+      138478,
+      133581,
+      108202
+     ],
+     "b": [
+      "I5d408",
+      "N9",
+      139162,
+      130261,
+      108310
+     ],
+     "q": 11501920
+    },
+    {
+     "a": [
+      "Ile276",
+      "CD1",
+      140551,
+      123120,
+      106104
+     ],
+     "b": [
+      "I5d408",
+      "C10",
+      138483,
+      125091,
+      104262
+     ],
+     "q": 11554429
+    },
+    {
+     "a": [
+      "Ala64",
+      "O",
+      134074,
+      122440,
+      102750
+     ],
+     "b": [
+      "I5d408",
+      "OP3",
+      137011,
+      124165,
+      102649
+     ],
+     "q": 11611795
+    },
+    {
+     "a": [
+      "His251",
+      "NE2",
+      141075,
+      131861,
+      113827
+     ],
+     "b": [
+      "I5d408",
+      "O6",
+      137678,
+      131946,
+      113157
+     ],
+     "q": 11995734
+    },
+    {
+     "a": [
+      "Asn186",
+      "OD1",
+      139074,
+      134857,
+      111761
+     ],
+     "b": [
+      "I5d408",
+      "O6",
+      137678,
+      131946,
+      113157
+     ],
+     "q": 12371553
+    },
+    {
+     "a": [
+      "Met179",
+      "CE",
+      142752,
+      131807,
+      102989
+     ],
+     "b": [
+      "I5d408",
+      "N3",
+      140665,
+      129080,
+      103825
+     ],
+     "q": 12490994
+    },
+    {
+     "a": [
+      "Met272",
+      "CE",
+      142850,
+      127014,
+      105698
+     ],
+     "b": [
+      "I5d408",
+      "N3",
+      140665,
+      129080,
+      103825
+     ],
+     "q": 12550710
+    },
+    {
+     "a": [
+      "His280",
+      "NE2",
+      134654,
+      124134,
+      110537
+     ],
+     "b": [
+      "I5d408",
+      "N2",
+      135915,
+      126619,
+      108324
+     ],
+     "q": 12662715
+    },
+    {
+     "a": [
+      "Val85",
+      "CG1",
+      132536,
+      127990,
+      108257
+     ],
+     "b": [
+      "I5d408",
+      "N2",
+      135915,
+      126619,
+      108324
+     ],
+     "q": 13301771
+    },
+    {
+     "a": [
+      "Ile67",
+      "CG2",
+      134970,
+      125934,
+      99916
+     ],
+     "b": [
+      "I5d408",
+      "C12",
+      137784,
+      124195,
+      101464
+     ],
+     "q": 13339021
+    },
+    {
+     "a": [
+      "Ser68",
+      "CB",
+      136248,
+      120437,
+      101036
+     ],
+     "b": [
+      "I5d408",
+      "C13",
+      138813,
+      123039,
+      101470
+     ],
+     "q": 13537985
+    },
+    {
+     "a": [
+      "Trp247",
+      "CZ3",
+      137206,
+      128654,
+      114901
+     ],
+     "b": [
+      "I5d408",
+      "O6",
+      137678,
+      131946,
+      113157
+     ],
+     "q": 14101584
+    },
+    {
+     "a": [
+      "Leu86",
+      "CD1",
+      134762,
+      132241,
+      107828
+     ],
+     "b": [
+      "I5d408",
+      "N1",
+      136094,
+      131883,
+      111492
+     ],
+     "q": 15327284
+    },
+    {
+     "a": [
+      "Leu172",
+      "CD2",
+      138465,
+      125392,
+      97408
+     ],
+     "b": [
+      "I5d408",
+      "C15",
+      139677,
+      122894,
+      100207
+     ],
+     "q": 15543349
+    },
+    {
+     "a": [
+      "Ile93",
+      "CD1",
+      136448,
+      132126,
+      116993
+     ],
+     "b": [
+      "I5d408",
+      "O6",
+      137678,
+      131946,
+      113157
+     ],
+     "q": 16260196
+    },
+    {
+     "a": [
+      "Val250",
+      "CG2",
+      142497,
+      127759,
+      109414
+     ],
+     "b": [
+      "I5d408",
+      "C8",
+      139788,
+      130193,
+      107104
+     ],
+     "q": 18599137
+    },
+    {
+     "a": [
+      "Val191",
+      "CG2",
+      139760,
+      134910,
+      115542
+     ],
+     "b": [
+      "I5d408",
+      "O6",
+      137678,
+      131946,
+      113157
+     ],
+     "q": 18808245
+    },
+    {
+     "a": [
+      "Asn273",
+      "ND2",
+      142309,
+      120259,
+      103687
+     ],
+     "b": [
+      "I5d408",
+      "C14",
+      140289,
+      123470,
+      101491
+     ],
+     "q": 19213337
+    },
+    {
+     "a": [
+      "Tyr10",
+      "OH",
+      137446,
+      121008,
+      105686
+     ],
+     "b": [
+      "I5d408",
+      "OP3",
+      137011,
+      124165,
+      102649
+     ],
+     "q": 19379243
+    },
+    {
+     "a": [
+      "Gln90",
+      "OE1",
+      135086,
+      135681,
+      114663
+     ],
+     "b": [
+      "I5d408",
+      "O6",
+      137678,
+      131946,
+      113157
+     ],
+     "q": 22936725
+    },
+    {
+     "a": [
+      "Ser279",
+      "OG",
+      138288,
+      125902,
+      113417
+     ],
+     "b": [
+      "I5d408",
+      "S1",
+      137355,
+      129467,
+      110246
+     ],
+     "q": 23634955
+    },
+    {
+     "a": [
+      "Glu174",
+      "N",
+      139269,
+      130748,
+      99416
+     ],
+     "b": [
+      "I5d408",
+      "N3",
+      140665,
+      129080,
+      103825
+     ],
+     "q": 24170321
+    }
+   ],
+   "resolution": 2.87
+  },
+  {
+   "code": "7XY6",
+   "lig": "I5D",
+   "sha256": "067ceaba6b1b49b13bd043af2d54f9567bedf06e2c0b8f4ed0fe5f2a4f4a2fd2",
+   "atoms": 2212,
+   "drug": [
+    [
+     "I5d501",
+     "N1",
+     127976,
+     134378,
+     152129
+    ],
+    [
+     "I5d501",
+     "N3",
+     124019,
+     126130,
+     151938
+    ],
+    [
+     "I5d501",
+     "C5",
+     125430,
+     133941,
+     152624
+    ],
+    [
+     "I5d501",
+     "C6",
+     126922,
+     133503,
+     152635
+    ],
+    [
+     "I5d501",
+     "C8",
+     124579,
+     129496,
+     152639
+    ],
+    [
+     "I5d501",
+     "C10",
+     122303,
+     126512,
+     148248
+    ],
+    [
+     "I5d501",
+     "C13",
+     122936,
+     123997,
+     144534
+    ],
+    [
+     "I5d501",
+     "C15",
+     122366,
+     122582,
+     144340
+    ],
+    [
+     "I5d501",
+     "C17",
+     124161,
+     128631,
+     147972
+    ],
+    [
+     "I5d501",
+     "C1'",
+     124469,
+     131421,
+     151326
+    ],
+    [
+     "I5d501",
+     "C11",
+     122958,
+     126776,
+     146901
+    ],
+    [
+     "I5d501",
+     "C12",
+     122854,
+     124602,
+     145951
+    ],
+    [
+     "I5d501",
+     "C14",
+     121585,
+     123790,
+     143827
+    ],
+    [
+     "I5d501",
+     "C16",
+     123819,
+     127760,
+     146768
+    ],
+    [
+     "I5d501",
+     "C18",
+     124217,
+     128733,
+     151551
+    ],
+    [
+     "I5d501",
+     "C19",
+     124103,
+     127238,
+     151767
+    ],
+    [
+     "I5d501",
+     "C2'",
+     124109,
+     130655,
+     150224
+    ],
+    [
+     "I5d501",
+     "C3'",
+     123978,
+     129303,
+     150343
+    ],
+    [
+     "I5d501",
+     "C4'",
+     123602,
+     128416,
+     149143
+    ],
+    [
+     "I5d501",
+     "C5'",
+     122598,
+     127272,
+     149285
+    ],
+    [
+     "I5d501",
+     "CAA",
+     123866,
+     131388,
+     148905
+    ],
+    [
+     "I5d501",
+     "N2",
+     123690,
+     131940,
+     147930
+    ],
+    [
+     "I5d501",
+     "N9",
+     124701,
+     130835,
+     152523
+    ],
+    [
+     "I5d501",
+     "NAA",
+     124815,
+     128833,
+     153913
+    ],
+    [
+     "I5d501",
+     "O6",
+     127162,
+     132609,
+     153343
+    ],
+    [
+     "I5d501",
+     "OP3",
+     122637,
+     125979,
+     145793
+    ],
+    [
+     "I5d501",
+     "S1",
+     124633,
+     133229,
+     151145
+    ]
+   ],
+   "near": [
+    {
+     "a": [
+      "Thr89",
+      "OG1",
+      120897,
+      126551,
+      142568
+     ],
+     "b": [
+      "I5d501",
+      "C14",
+      121585,
+      123790,
+      143827
+     ],
+     "q": 9681546
+    },
+    {
+     "a": [
+      "Asn186",
+      "ND2",
+      120248,
+      121897,
+      146627
+     ],
+     "b": [
+      "I5d501",
+      "C15",
+      122366,
+      122582,
+      144340
+     ],
+     "q": 10185518
+    },
+    {
+     "a": [
+      "His251",
+      "NE2",
+      124762,
+      121619,
+      146269
+     ],
+     "b": [
+      "I5d501",
+      "C15",
+      122366,
+      122582,
+      144340
+     ],
+     "q": 10389226
+    },
+    {
+     "a": [
+      "Asn254",
+      "ND2",
+      124545,
+      122967,
+      152428
+     ],
+     "b": [
+      "I5d501",
+      "N3",
+      124019,
+      126130,
+      151938
+     ],
+     "q": 10521345
+    },
+    {
+     "a": [
+      "Ile276",
+      "CD1",
+      127695,
+      130816,
+      150650
+     ],
+     "b": [
+      "I5d501",
+      "O6",
+      127162,
+      132609,
+      153343
+     ],
+     "q": 10751187
+    },
+    {
+     "a": [
+      "Met182",
+      "CE",
+      121622,
+      123840,
+      150073
+     ],
+     "b": [
+      "I5d501",
+      "C10",
+      122303,
+      126512,
+      148248
+     ],
+     "q": 10933970
+    },
+    {
+     "a": [
+      "Tyr10",
+      "OH",
+      128212,
+      134892,
+      148826
+     ],
+     "b": [
+      "I5d501",
+      "N1",
+      127976,
+      134378,
+      152129
+     ],
+     "q": 11229701
+    },
+    {
+     "a": [
+      "Asn273",
+      "OD1",
+      130875,
+      133289,
+      153582
+     ],
+     "b": [
+      "I5d501",
+      "N1",
+      127976,
+      134378,
+      152129
+     ],
+     "q": 11701331
+    },
+    {
+     "a": [
+      "Val85",
+      "CG1",
+      120916,
+      131386,
+      145917
+     ],
+     "b": [
+      "I5d501",
+      "N2",
+      123690,
+      131940,
+      147930
+     ],
+     "q": 12054161
+    },
+    {
+     "a": [
+      "Glu174",
+      "OE2",
+      125094,
+      130342,
+      157048
+     ],
+     "b": [
+      "I5d501",
+      "NAA",
+      124815,
+      128833,
+      153913
+     ],
+     "q": 12183147
+    },
+    {
+     "a": [
+      "Phe173",
+      "CB",
+      121552,
+      131209,
+      154106
+     ],
+     "b": [
+      "I5d501",
+      "N9",
+      124701,
+      130835,
+      152523
+     ],
+     "q": 12561966
+    },
+    {
+     "a": [
+      "Trp247",
+      "CZ3",
+      126100,
+      124805,
+      143134
+     ],
+     "b": [
+      "I5d501",
+      "C13",
+      122936,
+      123997,
+      144534
+     ],
+     "q": 12623760
+    },
+    {
+     "a": [
+      "Ser68",
+      "CB",
+      126123,
+      137428,
+      152930
+     ],
+     "b": [
+      "I5d501",
+      "C5",
+      125430,
+      133941,
+      152624
+     ],
+     "q": 12733054
+    },
+    {
+     "a": [
+      "Val191",
+      "CG2",
+      122619,
+      119100,
+      143582
+     ],
+     "b": [
+      "I5d501",
+      "C15",
+      122366,
+      122582,
+      144340
+     ],
+     "q": 12762897
+    },
+    {
+     "a": [
+      "Met272",
+      "CE",
+      127647,
+      126550,
+      153595
+     ],
+     "b": [
+      "I5d501",
+      "NAA",
+      124815,
+      128833,
+      153913
+     ],
+     "q": 13333437
+    },
+    {
+     "a": [
+      "Ala64",
+      "CB",
+      124175,
+      135513,
+      147190
+     ],
+     "b": [
+      "I5d501",
+      "N2",
+      123690,
+      131940,
+      147930
+     ],
+     "q": 13549154
+    },
+    {
+     "a": [
+      "Leu86",
+      "CD1",
+      118833,
+      127920,
+      147608
+     ],
+     "b": [
+      "I5d501",
+      "C10",
+      122303,
+      126512,
+      148248
+     ],
+     "q": 14432964
+    },
+    {
+     "a": [
+      "Gln90",
+      "N",
+      119459,
+      125256,
+      140401
+     ],
+     "b": [
+      "I5d501",
+      "C14",
+      121585,
+      123790,
+      143827
+     ],
+     "q": 18406508
+    },
+    {
+     "a": [
+      "Ile67",
+      "CG2",
+      121091,
+      135436,
+      153031
+     ],
+     "b": [
+      "I5d501",
+      "S1",
+      124633,
+      133229,
+      151145
+     ],
+     "q": 20973609
+    },
+    {
+     "a": [
+      "His280",
+      "NE2",
+      126120,
+      131754,
+      144000
+     ],
+     "b": [
+      "I5d501",
+      "N2",
+      123690,
+      131940,
+      147930
+     ],
+     "q": 21384396
+    },
+    {
+     "a": [
+      "Ile93",
+      "CG1",
+      122899,
+      121923,
+      139438
+     ],
+     "b": [
+      "I5d501",
+      "C14",
+      121585,
+      123790,
+      143827
+     ],
+     "q": 24475606
+    },
+    {
+     "a": [
+      "Val250",
+      "CG1",
+      127623,
+      125124,
+      148613
+     ],
+     "b": [
+      "I5d501",
+      "C17",
+      124161,
+      128631,
+      147972
+     ],
+     "q": 24695374
+    },
+    {
+     "a": [
+      "Ser279",
+      "OG",
+      128269,
+      128232,
+      144406
+     ],
+     "b": [
+      "I5d501",
+      "C16",
+      123819,
+      127760,
+      146768
+     ],
+     "q": 25604328
+    }
+   ],
+   "resolution": 2.99
+  }
+ ]
+}
