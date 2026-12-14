@@ -1,0 +1,168 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adenosine and hearing • An evidence map</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1ef;color:#142f42;font:16px/1.52 system-ui,sans-serif;--teal:#006f68;--rust:#ad4429;--slate:#496375;--line:#cfdbdd}
+nav{background:#122e40;padding:15px 4%;display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:wrap}nav a{color:#e7f7fa;text-decoration:none;font-size:14px}nav b{color:#79ded2;letter-spacing:2px;font-size:12px}main{max-width:1080px;margin:auto}section{background:white;padding:4.5%;margin:20px 0}h1,h2,h3,p{margin:0 0 13px}h1,h2{font:normal clamp(34px,5vw,57px)/1.08 Georgia,serif;letter-spacing:-1.2px}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:18px}small,.eyebrow{display:block;color:var(--teal);font-size:12px;font-weight:750;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px}.intro{color:var(--slate);font:normal 21px/1.4 Georgia,serif;max-width:810px}a{color:var(--teal);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button{font:inherit;font-size:14px;font-weight:600;border:1px solid #aebfc4;border-radius:20px;background:white;color:#193c4c;padding:7px 15px;cursor:pointer}button[aria-pressed=true],button:hover{background:#15384b;color:white}button:focus-visible{outline:3px solid #ebaf49}
+#root{margin:22px auto 0;background:#16394a;color:white;width:54%;text-align:center;padding:12px;border-radius:6px}#root b{font:normal 24px Georgia}#root div{color:#bedadc;font-size:14px}.fork{height:36px;width:52%;border:2px solid #90a6af;border-bottom:none;margin:auto;border-radius:9px 9px 0 0;position:relative;top:0}.fork:after{content:"";position:absolute;left:50%;height:17px;top:-17px;border-left:2px solid #90a6af}.cols,.charts{display:grid;grid-template-columns:1fr 1fr;gap:4%}.branch{background:#fcf2ed;--accent:var(--rust);padding:22px;border-top:4px solid var(--accent)}.branch:nth-child(2){background:#eaf6f3;--accent:var(--teal)}.branch small,.branch h3,.branch a{color:var(--accent)}.branch h3{font:normal 25px/1.1 Georgia}.branch p{font-size:15px;margin-bottom:0}.step{padding:0 0 13px 24px;position:relative}.step:before{position:absolute;content:"";width:9px;height:9px;top:7px;left:0;border-radius:50%;background:var(--accent)}.step:not(:last-child):after{position:absolute;content:"";height:calc(100% - 12px);top:17px;left:4px;border-left:1px solid var(--accent)}.step:last-child{padding-bottom:0}.step span{display:block;font-size:14px;color:#384f5a}.call{padding:14px 18px;background:#f0f4f6;border-left:3px solid #58778c;margin:18px 0}.note,footer{font-size:14px;color:var(--slate)}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:15px}.timeline div{border-top:1px solid var(--line);padding-top:10px;font-size:14px}.timeline b{font:normal 23px Georgia;display:block;margin-bottom:5px}
+.chart{margin:12px 0}.chart svg{width:100%;display:block}.charts{gap:2%}.charts>div{min-width:0}.buttons{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.keys{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 10px}.math{padding:19px;background:#f0f6f4;border-top:2px solid var(--teal);margin-top:20px}.formula{font:22px Georgia;margin:14px 0}.math p:last-child{margin:0}.structure{display:grid;grid-template-columns:55% 1fr;gap:3%;margin:18px 0}.stage{position:relative;background:#102939;border-radius:8px;align-self:start;overflow:hidden}canvas{width:100%;display:block;aspect-ratio:1.06;touch-action:none;cursor:grab}.stage span{position:absolute;top:12px;left:14px;color:#bee3e4;font-size:12px;letter-spacing:1.5px;pointer-events:none}.stage span:last-child{top:auto;bottom:12px;color:#ffd07c}.stage canvas:active{cursor:grabbing}ol{columns:2;padding-left:22px;font-size:14px;color:var(--slate);column-gap:38px}li{break-inside:avoid;margin-bottom:8px}.break{height:16px}footer{border-top:1px solid var(--line);padding-top:10px}.print{display:none}
+@media(max-width:720px){body{font-size:15px}section{padding:24px 16px;margin:8px 0}.cols,.charts,.structure,.timeline{display:block}.branch,.timeline div{margin:10px 0}.fork{display:none}#root{width:100%}.stage{margin-bottom:15px}ol{columns:1}nav{gap:12px}nav b{width:100%;text-align:center}.intro{font-size:18px}}
+@page{size: 210mm 315mm;margin:0}
+@media print{body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{max-width:none}nav,.buttons,.screen{display:none}.print{display:block}section{margin:0;break-after:page;padding:36px 40px}section:last-child{break-after:auto}h1{font-size:45px}h2{font-size:35px}.intro{font-size:19px}.branch{padding:16px}.branch h3{font-size:21px}.branch small{letter-spacing:1px}.branch p,.note,footer,li,.timeline div,.step span{font-size:13px}.step{font-size:14px}h3{margin-bottom:8px}.call{font-size:14px}.structure{grid-template-columns:53% 1fr}.structure p{font-size:14px}.keys{font-size:13px}.math{font-size:14px}section{break-inside:avoid}}
+</style>
+<nav><b>HEARING RESEARCH</b><a href="#map">Evidence map</a><a href="#results">Hearing data</a><a href="#shape">3D receptor</a><a href="#sources">Sources</a></nav>
+<main>
+<section id="map"><small>01 &nbsp; / &nbsp; Evidence map &nbsp; · &nbsp; Auditory biology</small>
+<h1>Adenosine and hearing</h1>
+<p class="intro">Why might reducing one receptor’s activity improve hearing in one experiment, yet removing it from red blood cells slow the auditory nerve’s response in another?</p>
+<p>Jeanne M. Manalo contributed to both studies. The first examined hearing loss in mice with a metabolic disorder and in aging mice. The second isolated one part of the system by removing the receptor specifically from the red blood cell lineage.</p>
+<div id="root"><b>Adenosine → A₂B receptor</b><div>One molecular signal, two experimental contexts</div></div>
+<div class="break"></div><div class="fork"></div>
+<div class="cols">
+<div class="branch"><small>Manalo et al. &nbsp; / &nbsp; 2020 &nbsp; · &nbsp; <a href="#s5">[5]</a></small><h3>Injury in the inner ear</h3>
+<div class="step"><b>ADA deficiency</b><span>Adenosine deaminase (ADA) usually breaks down adenosine. In deficient mice, cochlear adenosine accumulated after enzyme withdrawal.</span></div>
+<div class="step"><b>Disrupted nerve insulation</b><span>Auditory nerve fibers showed disorganized myelin. Mice needed louder sounds to evoke a brainstem response.</span></div>
+<div class="step"><b>Two ways to test the pathway</b><span>Restoring ADA lowered adenosine. Separately, blocking A₂B improved hearing and myelin compaction. Neither experiment isolates a single cochlear cell type.</span></div></div>
+<div class="branch"><small>Qiang, Manalo et al. &nbsp; / &nbsp; 2021 &nbsp; · &nbsp; <a href="#s6">[6]</a></small><h3>Oxygen delivery from blood</h3>
+<div class="step"><b>Red blood cell A₂B</b><span>This receptor helps red blood cells adapt when oxygen is scarce. The researchers compared mice with and without it in this lineage.</span></div>
+<div class="step"><b>Oxygen release</b><span>Signaling promotes production of 2,3-BPG, a molecule that helps hemoglobin release oxygen to tissues.</span></div>
+<div class="step"><b>Slower first response after deletion</b><span>At six months, mice lacking this receptor in red blood cells had longer auditory Wave I latency. Hearing thresholds showed no significant genotype difference at either age.</span></div></div>
+</div>
+<div class="call"><b>What connects them?</b> Hearing depends on nerve structure and oxygen supply. The experiments changed different parts of that system. They leave open how much each pathway contributes in the same animal.</div>
+<h3>Three discoveries that set the context</h3>
+<div class="timeline">
+<div><b>2004 · Humans</b><a href="#s1">Albuquerque &amp; Gaspar [1]</a> reported bilateral sensorineural deafness in ADA deficiency. The clinical observation did not establish a receptor mechanism.</div>
+<div><b>2010 · Noise injury</b><a href="#s2">Wong et al. [2]</a> found that activating A₁ after noise exposure reduced hearing loss in animals. A₁ and A₂B are different receptor subtypes.</div>
+<div><b>2019 · Mice</b><a href="#s3">Xu et al. [3]</a> reported improved hearing with early enzyme replacement. Manalo then explored whether hearing could improve after impairment had developed.</div>
+</div></section>
+<section id="results"><small>02 &nbsp; / &nbsp; What the instruments measured</small>
+<h2>How quiet? How fast?</h2>
+<p class="intro">An auditory brainstem response (ABR) records electrical activity after sound. Its threshold tells us how quiet a detectable sound can be. Wave I latency tells us how soon the auditory nerve responds.</p>
+<h3>01 &nbsp; Enzyme resumption in ADA-deficient mice</h3>
+<div class="keys"><b style="color:#af492c">● Therapy stopped</b><b style="color:#00776f">◆ Therapy resumed</b></div>
+<div id="rescue" class="chart"></div>
+<p class="note">Approximate group readings from <a href="#s4">Manalo’s dissertation, Fig. 13 [4]</a>, rounded to about 5 dB. Five mice per cohort. At 8 kHz the groups differed by roughly 35 dB. These are group comparisons at selected frequencies. The same chapter reports no significant improvement in the separate measure of outer hair cell function.</p>
+<h3>02 &nbsp; Red blood cell A₂B deletion in aging mice</h3>
+<div class="buttons" id="age"><button aria-pressed="true">6 months</button><button aria-pressed="false">2 months</button></div>
+<div class="keys"><b style="color:#00776f">◆ Control</b><b style="color:#af492c">● Red blood cell A₂B deleted</b><b id="ageLabel">6 months</b></div>
+<div class="charts"><div class="chart" id="threshold"></div><div class="chart" id="latency"></div></div>
+<p id="finding" class="note" aria-live="polite"></p>
+<p class="note">Group means with individual observations in light gray, five mice per group. Overlapping observations can coincide. Latency was measured at 90 dB. Recalculated from <a href="#s6">Qiang et al., S1 Data, Fig. 1F and 1H [6]</a>. The authors reported an overall latency difference for the six-month deletion group. No new statistical tests are shown.</p>
+<div class="math"><small>Connection to the mathematical paper &nbsp; / &nbsp; Proposed extension</small>
+<b>Can two pathways pull in opposite directions?</b>
+<div class="formula">D′ = βu(1 − D) − (α + γv)D</div>
+<p>Let <i>u</i> represent tissue injury signaling and <i>v</i> represent oxygen support. Suppose support increases repair of a modeled deficit <i>D</i>, with positive rates α, β and γ. At constant inputs, setting D′ to zero gives <b>D* = βu / (α + βu + γv)</b>. Increasing <i>u</i> raises D*. Increasing <i>v</i> lowers it when <i>u</i> is positive. This example assumes a repair effect that neither study measures directly. It cannot predict the effect of a drug.</p>
+</div></section>
+<section id="shape"><small>03 &nbsp; / &nbsp; Molecular structure &nbsp; · &nbsp; PDB 8HDP</small>
+<h2>Where adenosine fits</h2>
+<p class="intro">Seven coiled segments cross the cell membrane. Together they form a pocket near the outside of the cell where adenosine binds.</p>
+<div class="structure"><div><div class="stage"><span id="pose">SIDE VIEW</span><canvas width="1140" height="1076" aria-label="Rotatable human A2B receptor backbone and bound adenosine" tabindex="0"></canvas><span>● ADENOSINE &nbsp; / &nbsp; GOLD</span></div>
+<div class="buttons" id="views"><button aria-pressed="true">Side</button><button>From outside</button><button>Pocket</button><button>Reset</button></div>
+<p class="screen note">Drag or use the arrow keys to rotate. Choose Pocket to see the ligand through the faded backbone.</p>
+</div><div>
+<h3>The human A₂B receptor</h3>
+<p>The <i>ADORA2B</i> gene encodes this G protein-coupled receptor. The seven membrane-spanning helices run from turquoise to violet. Shorter loops and other segments appear in gray.</p>
+<p><b>Reading the side view.</b> The extracellular side is up. The gold molecule sits partly inside the bundle. Its atoms are drawn over the protein so you can locate it. On the opposite face, the receptor can communicate with G proteins inside the cell.</p>
+<p><b>What was imaged?</b> Cai et al. determined an engineered human receptor complex by cryo-electron microscopy at 3.2 Å resolution in 2022. This is one bound shape. It cannot show whether a cell helps or harms hearing.</p></div></div>
+<p class="note">Rendered from <a href="https://www.rcsb.org/structure/8HDP">PDB 8HDP</a>, receptor chain R and adenosine ADN 401. The smoothed trace follows alpha-carbon coordinates. Unresolved stretches, other molecules and the G protein are omitted. Atom sizes and colors are illustrative. The orientation approximates the membrane normal.</p>
+<h3 id="sources">Primary sources</h3>
+<ol>
+<li id="s1"><a href="https://doi.org/10.1016/j.jpeds.2003.10.055">Albuquerque &amp; Gaspar (2004)</a>. Bilateral sensorineural deafness in ADA-deficient severe combined immunodeficiency.</li>
+<li id="s2"><a href="https://doi.org/10.1016/j.heares.2009.12.004">Wong et al. (2010)</a>. A₁ receptor agonists after noise exposure.</li>
+<li id="s3"><a href="https://doi.org/10.3389/fimmu.2019.00416">Xu et al. (2019)</a>. Early enzyme replacement in ADA-deficient mice.</li>
+<li id="s4"><a href="https://digitalcommons.library.tmc.edu/utgsbs_dissertations/1033/">Manalo (2020)</a>. Doctoral dissertation, pp. 28–34, Figs. 11–16.</li>
+<li id="s5"><a href="https://doi.org/10.1096/fj.202000939R">Manalo et al. (2020)</a>. A₂B signaling and sensorineural hearing loss.</li>
+<li id="s6"><a href="https://doi.org/10.1371/journal.pbio.3001239">Qiang, Manalo et al. (2021)</a>. Erythrocyte A₂B and auditory function. <a href="https://doi.org/10.1371/journal.pbio.3001239.s006">S1 Data</a>, CC BY 4.0, replotted here.</li>
+<li><a href="https://doi.org/10.1038/s41421-022-00503-1">Cai et al. (2022)</a>. A₂B structures with endogenous and synthetic agonists. <a href="https://doi.org/10.2210/pdb8HDP/pdb">PDB 8HDP</a>.</li>
+</ol>
+<footer>Independent, AI-assisted synthesis of selected studies. No endorsement by the cited authors is implied. The mouse findings do not establish a human treatment.</footer></section></main>
+<script>
+const data={"aa":[[2,-9.735,-24.517,12.143],[3,-7.844,-23.771,15.379],[4,-4.386,-24.916,14.32],[5,-1.216,-24.71,16.406],[6,-0.617,-21.116,15.272],[7,-2.797,-20.153,12.274],[8,-5.496,-19.111,14.759],[9,-3.33,-16.206,15.919],[10,-2.718,-15.464,12.235],[11,-6.453,-15.244,11.518],[12,-7.054,-13.119,14.617],[13,-4.277,-10.657,13.767],[14,-5.503,-10.441,10.171],[15,-9.046,-9.731,11.384],[16,-7.821,-6.971,13.703],[17,-5.688,-5.514,10.901],[18,-8.621,-5.566,8.476],[19,-10.932,-3.909,11.004],[20,-8.464,-1.125,11.798],[21,-7.599,-0.585,8.124],[22,-11.213,-0.405,6.959],[23,-12.103,1.923,9.837],[24,-9.251,4.333,9.144],[25,-9.685,4.334,5.375],[26,-13.469,4.761,5.541],[27,-12.897,7.713,7.867],[28,-10.414,9.133,5.345],[29,-12.865,8.653,2.47],[30,-15.709,10.276,4.412],[31,-13.496,13.232,5.338],[32,-12.464,13.672,1.7],[33,-16.051,13.395,0.463],[34,-17.846,15.628,2.955],[35,-15.242,18.405,2.967],[36,-15.679,20.316,-0.288],[37,-12.38,22.211,-0.013],[38,-10.595,18.825,0.019],[39,-11.611,18.153,-3.614],[40,-8.13,18.613,-5.08],[41,-5.81,16.398,-7.145],[42,-3.563,15.44,-4.225],[43,-6.708,14.721,-2.211],[44,-8.034,12.723,-5.173],[45,-4.95,10.495,-5.072],[46,-5.236,10.23,-1.284],[47,-8.875,9.124,-1.449],[48,-7.921,6.692,-4.22],[49,-5.328,5.174,-1.884],[50,-7.97,5.084,0.856],[51,-10.438,3.27,-1.411],[52,-7.75,0.788,-2.458],[53,-7.008,0.098,1.212],[54,-10.741,-0.29,1.898],[55,-10.985,-2.857,-0.895],[56,-7.923,-4.627,0.528],[57,-9.388,-4.8,4.029],[58,-12.839,-5.861,2.823],[59,-11.785,-8.222,0.005],[60,-8.07,-9.069,0.107],[61,-7.976,-9.959,3.819],[62,-10.919,-12.419,3.846],[63,-9.659,-14.075,0.659],[64,-6.169,-14.473,2.122],[65,-7.726,-15.862,5.309],[66,-9.793,-18.435,3.413],[67,-6.641,-19.365,1.482],[68,-4.484,-19.768,4.595],[69,-7.16,-21.894,6.284],[70,-6.299,-24.606,3.75],[71,-9.509,-25.368,1.876],[72,-9.92,-27.916,-0.926],[73,-11.975,-25.745,-3.279],[74,-11.692,-25.95,-7.055],[75,-8.514,-24.853,-8.815],[76,-9.915,-21.775,-10.558],[77,-11.998,-20.998,-7.47],[78,-8.859,-20.527,-5.373],[79,-6.949,-18.884,-8.226],[80,-9.698,-16.256,-8.501],[81,-9.384,-15.274,-4.838],[82,-5.581,-15.238,-5.044],[83,-5.61,-13.07,-8.172],[84,-8.086,-10.695,-6.526],[85,-5.796,-10.382,-3.497],[86,-2.925,-9.637,-5.878],[87,-4.988,-7.063,-7.794],[88,-5.857,-5.301,-4.54],[89,-2.262,-5.297,-3.281],[90,-1.011,-3.94,-6.611],[91,-3.735,-1.279,-6.607],[92,-2.653,-0.16,-3.136],[93,0.989,-0.088,-4.259],[94,0.112,1.926,-7.368],[95,-1.972,4.387,-5.34],[96,0.975,4.886,-2.982],[97,3.261,5.396,-5.986],[98,0.807,7.918,-7.438],[99,0.639,9.881,-4.18],[100,4.443,9.898,-4.08],[101,4.687,11.092,-7.691],[102,2.109,13.807,-6.991],[103,4.11,15.037,-4.001],[104,7.253,14.942,-6.153],[105,5.688,16.979,-8.959],[106,4.365,19.424,-6.36],[107,7.665,19.948,-4.528],[108,10.258,19.745,-7.308],[109,7.945,21.242,-9.962],[110,5.766,23.643,-7.936],[111,4.946,26.041,-10.782],[112,3.681,23.541,-13.369],[113,2.025,21.413,-10.661],[114,-1.416,23.023,-10.9],[115,-1.204,22.823,-14.709],[116,-0.013,19.22,-15.147],[117,-2.168,17.86,-12.281],[118,-5.901,18.62,-12.546],[119,-9.156,16.873,-11.711],[120,-9.591,15.293,-15.139],[121,-5.935,14.243,-15.293],[122,-6.15,12.962,-11.715],[123,-9.169,10.752,-12.407],[124,-7.637,9.559,-15.675],[125,-4.42,8.526,-13.942],[126,-6.427,6.842,-11.176],[127,-8.418,4.836,-13.721],[128,-5.238,3.905,-15.599],[129,-3.612,2.706,-12.373],[130,-6.685,0.666,-11.429],[131,-6.727,-0.954,-14.878],[132,-3.0,-1.683,-14.604],[133,-3.514,-3.297,-11.196],[134,-6.411,-5.423,-12.454],[135,-4.316,-6.525,-15.427],[136,-1.223,-7.357,-13.378],[137,-3.011,-9.247,-10.612],[138,-5.276,-11.109,-13.045],[139,-2.292,-11.944,-15.282],[140,-1.763,-15.559,-14.092],[141,-5.533,-16.13,-14.073],[142,-5.307,-16.333,-17.884],[143,-1.601,-16.133,-18.743],[144,-0.248,-18.634,-16.22],[145,3.336,-19.249,-17.345],[169,-7.062,-28.657,-5.057],[170,-5.318,-27.487,-1.885],[171,-5.915,-23.728,-1.602],[172,-2.696,-22.662,0.177],[173,-1.488,-19.83,-2.138],[174,2.035,-21.208,-2.871],[175,-0.019,-23.941,-4.593],[176,-2.35,-21.748,-6.693],[177,0.103,-18.849,-7.321],[178,3.741,-19.944,-7.952],[179,6.648,-17.795,-6.8],[180,7.624,-17.308,-10.393],[181,4.943,-14.634,-10.773],[182,5.329,-13.45,-7.169],[183,9.011,-12.62,-7.797],[184,9.876,-12.202,-11.475],[185,6.647,-10.427,-12.474],[186,5.14,-9.243,-9.178],[187,8.149,-8.302,-7.042],[188,10.591,-7.031,-9.677],[189,7.777,-5.779,-11.935],[190,5.335,-3.849,-9.747],[191,6.831,-3.745,-6.216],[192,10.586,-3.229,-6.503],[193,10.423,-0.757,-9.438],[194,7.863,1.4,-7.6],[195,9.739,0.861,-4.329],[196,12.902,2.369,-5.811],[197,10.864,5.082,-7.551],[198,9.349,6.157,-4.229],[199,12.791,5.937,-2.617],[200,14.309,8.311,-5.178],[201,11.244,10.563,-4.936],[202,11.55,10.959,-1.172],[203,15.332,11.355,-1.453],[204,14.877,14.257,-3.874],[205,12.188,15.695,-1.593],[206,14.576,15.516,1.37],[207,17.277,17.235,-0.685],[208,14.83,19.988,-1.654],[209,13.716,20.434,1.96],[210,17.351,20.696,3.06],[211,18.123,23.246,0.339],[212,15.106,25.3,1.434],[213,15.896,25.066,5.158],[214,19.337,26.64,4.69],[215,17.537,29.591,3.052],[216,14.931,30.204,5.785],[217,17.352,31.829,8.23],[218,15.264,32.203,11.39],[224,17.564,25.571,15.246],[225,17.781,24.671,11.559],[226,19.228,21.275,12.497],[227,16.105,20.39,14.491],[228,13.698,21.102,11.628],[229,16.012,19.378,9.141],[230,16.077,16.278,11.347],[231,12.287,16.437,11.724],[232,11.724,16.554,7.96],[233,14.276,13.781,7.427],[234,12.521,11.723,10.104],[235,9.138,12.177,8.42],[236,10.461,11.213,4.983],[237,12.324,8.221,6.434],[238,9.003,7.003,7.702],[239,7.016,7.153,4.485],[240,9.581,4.957,2.699],[241,10.866,2.866,5.627],[242,7.251,2.092,6.462],[243,6.607,1.297,2.804],[244,9.724,-0.903,2.905],[245,9.082,-2.819,6.142],[246,5.547,-3.325,4.797],[247,6.199,-4.702,1.279],[248,9.727,-6.166,1.51],[249,8.907,-9.016,3.954],[250,6.56,-11.132,1.861],[251,8.398,-10.42,-1.372],[252,11.791,-11.256,0.113],[253,10.344,-14.462,1.573],[254,9.121,-15.411,-1.902],[255,12.476,-14.428,-3.417],[256,14.458,-16.605,-1.005],[257,12.0,-19.467,-1.531],[258,12.311,-19.234,-5.326],[259,16.0,-18.486,-5.903],[260,17.156,-20.488,-2.848],[261,14.727,-23.422,-2.541],[262,15.147,-26.596,-0.436],[263,15.591,-24.484,2.724],[264,12.596,-26.365,4.155],[265,11.25,-23.131,5.694],[266,11.855,-24.317,9.25],[267,9.548,-21.55,10.538],[268,7.033,-21.21,7.685],[269,3.948,-20.77,9.88],[270,5.836,-17.936,11.63],[271,8.031,-16.4,8.919],[272,5.374,-16.174,6.206],[273,2.844,-15.541,8.976],[274,4.51,-12.279,10.014],[275,5.384,-11.438,6.402],[276,1.764,-11.524,5.232],[277,0.668,-9.899,8.498],[278,2.852,-6.869,7.771],[279,1.885,-6.886,4.086],[280,-1.755,-6.602,5.19],[281,-1.122,-4.119,8.016],[282,0.309,-1.912,5.269],[283,-3.333,-1.12,4.49],[284,-3.944,0.461,7.898],[285,-0.457,1.982,8.059],[286,-0.835,3.862,4.759],[287,-3.543,6.405,5.739],[288,-2.164,7.129,9.217],[289,1.175,8.027,7.596],[290,-0.137,9.818,4.481],[291,-3.664,11.089,5.164],[292,-3.557,11.954,8.866],[293,-0.21,13.694,8.48],[294,-1.389,16.4,6.085],[295,-2.377,19.853,7.302],[296,-5.575,19.909,5.235],[297,-6.685,16.53,6.592],[298,-6.033,17.6,10.187],[299,-7.948,20.836,9.589],[300,-10.873,18.885,8.128],[301,-10.88,16.48,11.08],[302,-10.794,19.371,13.557],[303,-13.659,21.12,11.762],[304,-15.698,17.904,11.686],[305,-15.196,17.148,15.382],[306,-16.088,20.771,16.159],[307,-19.291,20.546,14.11],[308,-20.12,17.322,15.952],[309,-18.534,18.573,19.188]],"lig":[[2.348,-9.789,-1.95,"O"],[1.016,-9.642,-2.437,"C"],[0.092,-10.502,-1.591,"C"],[0.265,-11.876,-1.936,"O"],[0.41,-10.383,-0.111,"C"],[-0.443,-9.43,0.521,"O"],[0.185,-11.775,0.433,"C"],[-1.139,-11.929,0.928,"O"],[0.276,-12.689,-0.762,"C"],[1.525,-13.468,-0.674,"N"],[2.739,-13.097,-1.072,"C"],[3.648,-14.071,-0.851,"N"],[3.033,-15.097,-0.267,"C"],[3.417,-16.435,0.244,"C"],[4.666,-16.942,0.215,"N"],[2.444,-17.174,0.766,"N"],[1.207,-16.692,0.807,"C"],[0.757,-15.517,0.381,"N"],[1.633,-14.675,-0.159,"C"]],"ranges":[[6,35],[40,69],[74,109],[118,144],[186,214],[225,260],[267,291]],"abrs":[[[[40,45,40,45,40],[40,50,40,50,45],[50,50,45,50,45],[50,50,50,50,50]],[[45,50,45,55,45],[45,60,45,55,55],[70,80,70,85,80],[90,90,90,90,90]],[[50,45,45,45,45],[50,50,45,45,45],[65,60,50,50,55],[60,60,50,55,55]],[[45,55,45,45,45],[45,55,55,45,50],[60,90,65,65,80],[90,90,90,90,90]]],[[[1.89,1.97,2.1,1.89,1.97],[1.89,1.93,2.1,1.89,1.93],[1.93,1.93,2.1,1.89,1.93],[1.93,1.93,2.1,1.89,1.93]],[[1.97,2.04,2.1,2.02,1.97],[1.93,2.02,2.1,1.97,1.93],[1.97,2.02,2.1,1.97,1.93],[1.97,2.02,2.1,1.97,1.93]],[[2.02,1.93,1.97,1.77,1.85],[2.02,1.93,1.93,1.77,2.02],[2.04,1.93,1.93,1.85,1.89],[2.02,1.93,1.93,1.85,1.89]],[[2.06,2.18,2.06,2.02,2.06],[2.02,2.14,2.06,2.02,2.02],[2.02,2.14,2.02,2.02,2.02],[2.02,2.14,2.02,2.02,2.02]]]]}, $=s=>document.querySelector(s)
+const mean=row=>row.reduce((s,x)=>x+s,0)/row.length
+function chart(sel,rows,ticks,title,big=false){
+let w=big?Math.min(694,Math.max(330,$(sel).clientWidth)):350,h=big?(w<500?160:128):155,n=rows[0].length,bot=h-26,x=i=>55+(i+.5)*(w-58)/n,y=v=>bot-(v-ticks[0])/(ticks.at(-1)-ticks[0])*(bot-25)
+let s='<svg role="img" aria-label="'+title+'" viewBox="0 0 '+w+' '+h+'" font-family="system-ui" font-size="12" fill="#405b6b"><text x="4" y="12" font-weight="650">'+title+'</text>'
+for(let t of ticks)s+='<path d="M46 '+y(t)+'H'+(w-4)+'" stroke="#d9e3e6"/><text x="39" y="'+(y(t)+4)+'" text-anchor="end">'+t+'</text>'
+for(let j=0;j<n;j++){
+ s+='<text x="'+x(j)+'" y="'+(h-5)+'" text-anchor="middle">'+(big?[4,8,16][j]:(j+1)*8)+' kHz</text>'
+ if(big)s+='<path d="M'+x(j)+' '+y(rows[0][j][0])+'V'+y(rows[1][j][0])+'" stroke="#b8cace" stroke-width="3"/>'
+ for(let k=0;k<2;k++){
+ let row=rows[k][j],m=mean(row),X=x(j)+(big?0:k?9:-9),Y=y(m),color=k?'#af492c':'#00776f'
+ if(!big)row.forEach((v,i)=>s+='<circle cx="'+(X+(i-2)*2.6)+'" cy="'+y(v)+'" r="2.6" fill="#92a7b1" opacity=".68"/>')
+ s+='<g transform="translate('+X+','+Y+')" fill="'+color+'" stroke="white"><title>'+(k?(big?'Stopped':'Deletion'):(big?'Resumed':'Control'))+' · '+m.toFixed(big?0:3)+'</title>'+(k?'<circle r="5"/>':'<path d="M0 -6L6 0L0 6L-6 0Z"/>')+'</g>'
+ if(big)s+='<text x="'+(X+12)+'" y="'+(Y+4)+'" fill="'+color+'" font-weight="bold">≈ '+m+'</text>'
+ }}
+ $(sel).innerHTML=s+'</svg>'
+}
+function charts(i){
+ let k=1-i
+ document.querySelectorAll('#age button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+ $('#ageLabel').textContent=k?'6 months':'2 months'
+ chart('#rescue',[[[65],[50],[55]],[[85],[85],[85]]],[40,55,70,85,100],'ABR threshold  /  dB SPL',true)
+ let a=data.abrs
+ chart('#threshold',[a[0][k],a[0][k+2]],[30,45,60,75,90],'ABR threshold  /  dB SPL')
+ chart('#latency',[a[1][k],a[1][k+2]],[1.8,1.9,2,2.1,2.2],'Wave I latency  /  ms')
+ $('#finding').innerHTML='<b>At 16 kHz and '+(k?'six':'two')+' months,</b> control and deletion groups had mean thresholds of '+mean(a[0][k][1])+' and '+mean(a[0][k+2][1])+' dB SPL. Their mean Wave I latencies were '+mean(a[1][k][1]).toFixed(3)+' and '+mean(a[1][k+2][1]).toFixed(3)+' ms, respectively.'
+}
+document.querySelectorAll('#age button').forEach((b,i)=>b.onclick=()=>charts(i));charts(0)
+window.addEventListener("resize",()=>charts($("#age button").getAttribute("aria-pressed")==="true"?0:1))
+const can=$('canvas'), ctx=can.getContext('2d'), W=can.width,H=can.height, {aa,lig,ranges}=data
+const sub=(p,q)=>p.map((v,i)=>v-q[i]),add=(p,q)=>p.map((v,i)=>v+q[i]),mul=(p,k)=>p.map(v=>v*k),norm=p=>mul(p,1/(Math.hypot(...p)||1)),cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x]
+const colors=[[72,213,185],[61,184,197],[69,160,224],[100,133,222],[143,133,238],[173,147,245],[198,146,222],[148,175,185]]
+let segments=[],last=null
+for(let j=0;j<aa.length-1;j++){
+ const [id,...p]=aa[j],q=aa[j+1].slice(1)
+ if(id+1!==aa[j+1][0]||Math.hypot(...sub(p,q))>4.5){last=null;continue}
+ const pre=aa[j-1]?.[0]===id-1?aa[j-1].slice(1):p,post=aa[j+2]?.[0]===id+2?aa[j+2].slice(1):q
+ const hel=ranges.findIndex(([a,b])=>a<=id&&id<b),col=colors[hel<0?7:hel]
+ for(let k=0;k<=7;k++){
+ let t=k/7,point=p.map((v,i)=>v+.5*t*((q[i]-pre[i])+t*((2*pre[i]-5*v+4*q[i]-post[i])+t*(3*v-3*q[i]+post[i]-pre[i]))))
+ let axis=norm(add(mul(sub(q,pre),1-t),mul(sub(post,p),t))),rad=norm(sub(point,add(mul(add(pre,q),.5*(1-t)),mul(add(p,post),.5*t))))
+ let transverse=norm(cross(axis,rad)),width=hel<0?.42:1.02,normal=norm(cross(transverse,axis))
+ let cur={point,transverse,normal,width,col}
+ if(last)segments.push([last,cur])
+ last=cur
+ }}
+let yaw,pitch,mode,drag
+const ligandCenter=mul(lig.reduce((p,v)=>add(p,v.slice(0,3)),[0,0,0]),1/lig.length)
+function render(){
+ const pocket=mode===2,S=pocket?42:13.6
+ const c=Math.cos(yaw),s=Math.sin(yaw),a=Math.cos(pitch),b=Math.sin(pitch)
+ function rot([x,y,z]){let u=c*x+s*z,v=-s*x+c*z;return [u,a*y-b*v,b*y+a*v]}
+ function project(p){let [x,y,z]=rot(pocket?sub(p,ligandCenter):p);return [W/2+S*x,H/2+S*y,z]}
+ ctx.clearRect(0,0,W,H)
+ let shapes=[]
+ for(const [l,r] of segments){
+ let p=project(l.point),q=project(r.point),z=(p[2]+q[2])/2
+ if(p[0]<-100||p[0]>W+100||p[1]<-100||p[1]>H+100)continue
+ let u=rot(l.transverse),v=rot(r.transverse),n=rot(l.normal),k=.66+.30*Math.abs(n[2])+.13*n[1]+z*.007
+ let w=S*l.width, pts=[[p,u,1],[q,v,1],[q,v,-1],[p,u,-1]].map(([h,t,f])=>[h[0]+w*f*t[0],h[1]+w*f*t[1]])
+ shapes.push({z,pts,col:'rgb('+l.col.map(x=>Math.round(x*k)).join(',')+')',p,q})
+ }
+ shapes.sort((l,r)=>l.z-r.z)
+ for(const {pts,col,p,q} of shapes){
+ ctx.fillStyle=ctx.strokeStyle=col;ctx.lineWidth=S*.23;ctx.lineJoin='round'
+ ctx.beginPath();ctx.moveTo(...pts[0]);for(let j=1;j<4;j++)ctx.lineTo(...pts[j]);ctx.closePath();ctx.fill();ctx.stroke()
+ }
+ if(pocket){ctx.fillStyle='#102939bf';ctx.fillRect(0,0,W,H)}
+ let L=lig.map(v=>project(v.slice(0,3)))
+ for(let i=0;i<L.length;i++)for(let j=0;j<i;j++){
+ let d=Math.hypot(...sub(lig[i].slice(0,3),lig[j].slice(0,3)))
+ if(d<1.8){ctx.beginPath();ctx.moveTo(...L[i].slice(0,2));ctx.lineTo(...L[j].slice(0,2));ctx.lineWidth=S*.42;ctx.strokeStyle='#ffb646';ctx.stroke()}
+ }
+ for(let [x,y,z] of L.sort((p,q)=>p[2]-q[2])){
+ let r=S*(pocket?.42:.62),g=ctx.createRadialGradient(x-.33*r,y-.4*r,0,x,y,r);g.addColorStop(0,'#fff3ad');g.addColorStop(.58,'#ffbd46');g.addColorStop(1,'#bd610e');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()
+ }
+}
+function pose(i){
+ mode=i===3?0:i;yaw=mode===2?.36414:-.3;pitch=mode===1?-Math.PI/2:mode===2?.364:0
+ $('#pose').innerText=['SIDE VIEW','EXTRACELLULAR VIEW','ADENOSINE POCKET'][mode]
+ document.querySelectorAll('#views button').forEach((b,j)=>b.setAttribute('aria-pressed',mode===j));render()
+}
+function turn(x,y){yaw+=x;pitch+=y;$('#pose').innerText='ROTATED VIEW';render()}
+can.onpointerdown=e=>{can.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]}
+can.onpointermove=e=>{if(!drag)return;turn((e.clientX-drag[0])*.012,(drag[1]-e.clientY)*.012);drag=[e.clientX,e.clientY]}
+can.onlostpointercapture=()=>drag=null
+can.onkeydown=e=>{let k=e.key;if(k.startsWith('Arrow')){e.preventDefault();turn(k==='ArrowLeft'?-.2:k==='ArrowRight'?.2:0,k==='ArrowDown'?-.2:k==='ArrowUp'?.2:0)}}
+document.querySelectorAll('#views button').forEach((b,i)=>b.onclick=()=>pose(i))
+pose(0)
+</script></html>

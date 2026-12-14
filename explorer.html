@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equal exposure, different outcomes | Recovery explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#162e45;font:16px/1.5 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:4vh 24px}small,b,label,th,button{font-weight:650}small{letter-spacing:.13em;color:#00776f;font-size:12px}h1,h2{font:normal clamp(30px,4.3vw,53px)/1.1 Georgia,serif;margin:14px 0}h2{font-size:26px}p{margin:8px 0 20px}section{background:white;display:grid;grid-template-columns:28% 1fr;gap:30px;padding:26px;border:1px solid #dbe3e2;border-radius:12px}label{display:block;font-size:14px;margin:10px 0 18px}output{float:right;color:#00776f}input{width:100%;margin:9px 0 0;accent-color:#00776f}button{color:#162e45;border:1px solid #b2c5ca;border-radius:30px;padding:8px 20px;background:white;cursor:pointer}button:hover{background:#eaf4f3}svg{width:100%;display:block}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px 2px;border-bottom:1px solid #dde6e5}td:first-child,th:first-child{text-align:left}#verdict{border-left:4px solid #00776f;padding:13px 18px;background:#e5f1ee;margin-top:18px}#verdict h2{margin:0 0 5px}footer,aside p{font-size:14px;color:#496076}details{margin:20px 0}summary{cursor:pointer;font-weight:bold}a{color:#00776f}article{min-width:0}@media(max-width:720px){section{display:block;padding:13px}main{padding:20px 12px}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;align-items:center}aside p{display:none}aside button{grid-column:span 2}label{margin:5px 0}td,th{font-size:12px}}
+</style>
+<main><small>MATHEMATICAL BIOLOGY &nbsp; / &nbsp; INTERACTIVE COMPANION</small>
+<h1>Equal exposure, different outcomes</h1>
+<p>Each curve receives the same total signal over four time units. Change the amount or the rate of repair to see whether timing can determine who crosses a hypothetical deficit limit.</p>
+<section><aside>
+<label>Total signal E <output></output><input id="E" type="range" min="0" max="4" step=".01" value="1"></label>
+<label>Repair rate α <output></output><input id="a" type="range" min=".1" max="3" step=".05" value="1"></label>
+<label>Damage rate β <output></output><input id="b" type="range" min=".1" max="4" step=".05" value="2"></label>
+<label>Limit c <output></output><input id="c" type="range" min=".05" max=".95" step=".01" value=".5"></label>
+<button id="reset">Reset example</button>
+<p>Try raising E to 2.30, then lowering it to 0.40. Watch the verdict below.</p>
+<p>All four start at zero deficit. A higher value means greater modeled loss of integrity.</p></aside>
+<article>
+<svg role="img" aria-label="Modeled deficit versus time for four exposure histories, with a dashed cutoff" viewBox="0 0 620 290"></svg>
+<table><thead><tr><th>Signal history</th><th>Peak</th><th>Final deficit</th><th>Crosses?</th></tr></thead><tbody></tbody></table>
+</article></section>
+<div id="verdict" aria-live="polite"></div>
+<details open><summary>How the four histories work</summary>
+<p>Early and late put all the signal in one uninterrupted block at full strength. Uniform spreads it evenly. The lowest-peak history starts at full strength, then uses just enough drive to hold the deficit steady. <span id="hold"></span></p>
+<p>The equation is D′ = βu(1 − D) − αD. Here u is the signal strength between zero and one. The total signal E is the area under u over time. A history crosses when D strictly exceeds c. Displayed values are rounded. Identical curves can overlap.</p></details>
+<footer>Independent mathematical illustration inspired by <a href="https://digitalcommons.library.tmc.edu/utgsbs_dissertations/1033/">Jeanne Manalo’s 2020 dissertation</a>. Rates and limits are hypothetical. This plot does not estimate mouse or human hearing outcomes. All curves recover toward zero if the drive stops. See Theorems 3 and 4 in the companion paper.</footer></main>
+<script>
+const el=s=>document.querySelector(s), inputs=[...document.querySelectorAll('input')],fmt=x=>x.toFixed(3)
+function draw(){
+const [E,a,b,c]=inputs.map(s=>{s.previousElementSibling.textContent=(+s.value).toFixed(2);return +s.value})
+const T=4,F=t=>b/(a+b)*(-Math.expm1(-(a+b)*t)),r=z=>a*z/(b*(1-z)),cap=t=>t+(T-t)*r(F(t))
+let l=0,h=T
+for(let i=0;i<65;i++){let m=(l+h)/2;if(cap(m)<E)l=m;else h=m}
+let tau=E===0?0:E===T?T:h
+const paths=[['Early','#b54421',[[E,1],[4-E,0]],''],['Late','#162e45',[[4-E,0],[E,1]],''],['Uniform','#626680',[[4,E/4]],'7 4'],['Lowest peak','#00776f',[[tau,1],[4-tau,r(F(tau))]],'10 3 2 3']]
+const X=t=>46+138*t,Y=d=>240-208*d
+let svg='<g font-family="system-ui" font-size="15" fill="#496076"><text x="46" y="17">Deficit D</text>'
+for(let j=0;j<=4;j++){
+let y=Y(j/4)
+svg+='<path d="M46 '+y+'h552" stroke="#dbe3e2"/><text x="38" y="'+(y+5)+'" text-anchor="end">'+j/4+'</text><text x="'+X(j)+'" y="260" text-anchor="middle">'+j+'</text>'}
+svg+='<text x="322" y="283" text-anchor="middle">Model time</text><path stroke="#805125" stroke-width="1.6" stroke-dasharray="3 4" d="M46 '+Y(c)+'h552"/><text x="598" y="'+(Y(c)-6)+'" text-anchor="end" fill="#805125">Limit '+c.toFixed(2)+'</text></g>'
+let rows=''
+for(let [name,col,parts,dash] of paths){
+let d=0,t=0,p=0,path='M46 240'
+for(let [len,u] of parts){
+const k=a+b*u,q=b*u/k,start=d
+for(let j=1;j<=160;j++){let s=j*len/160;d=q+(start-q)*Math.exp(-k*s);path+=' L'+X(t+s)+' '+Y(d)}
+t+=len;p=Math.max(p,d)}
+svg+='<path fill="none" stroke="'+col+'" stroke-width="3" stroke-dasharray="'+dash+'" d="'+path+'"/>'
+rows+='<tr><td style="color:'+col+'"><b>'+name+'</b></td><td>'+fmt(p)+'</td><td>'+fmt(d)+'</td><td>'+(p>c+1e-12?'Yes':'No')+'</td></tr>'}
+el('svg').innerHTML=svg;el('tbody').innerHTML=rows
+let title='No history can cross', explanation='Even four full units of drive reach only '+fmt(F(T))+'.'
+if(c<F(T)){
+let reach=-Math.log1p(-(a+b)*c/b)/(a+b),B=cap(reach)
+title=E<=reach+1e-12?title:E<=B+1e-12?'Timing determines whether crossing occurs':'Every history must cross'
+explanation='Crossing becomes possible above E = '+fmt(reach)+' and unavoidable above E = '+fmt(B)+'. These bounds cover every allowed history, including those outside the plot.'}
+el('#verdict').innerHTML='<h2>'+title+'</h2>'+explanation
+el('#hold').textContent='For this example, the initial block lasts '+fmt(tau)+' time units and the remaining '+fmt(T-tau)+' use drive '+fmt(r(F(tau)))+'.'
+}
+inputs.forEach(s=>s.oninput=draw);el('#reset').onclick=()=>{inputs.forEach(s=>s.value=s.defaultValue);draw()};draw()
+</script></html>

@@ -1,0 +1,214 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=0.94in,right=0.94in,top=0.98in,bottom=0.95in,headheight=15pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb,graphicx,booktabs,xcolor,fancyhdr,microtype}
+\usepackage[scaled=.91]{helvet}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{162E45}\definecolor{sea}{HTML}{00776F}\definecolor{rust}{HTML}{B54421}\definecolor{mist}{HTML}{EAF4F3}\definecolor{sl}{HTML}{526578}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Can cumulative exposure predict recovery?},pdfauthor={Independent mathematical working paper}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{sea}\sffamily\bfseries\footnotesize MATHEMATICAL BIOLOGY\quad / \quad WORKING PAPER 01}
+\fancyhead[R]{\color{sl}\sffamily\footnotesize COCHLEAR SIGNALING}
+\fancyfoot[L]{\color{sl}\sffamily\footnotesize Independent analysis\quad / \quad Version 1.0\quad / \quad Not peer reviewed}
+\fancyfoot[R]{\color{sea}\sffamily\bfseries\thepage\quad / \quad 8}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\linespread{1.04}\raggedbottom
+\newcommand{\topic}[2]{\pdfbookmark[1]{#2}{s\thepage}{\sffamily\bfseries\color{sea}\small #1}\par{\LARGE\bfseries #2\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{sea}#1}\par\nobreak}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{10pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-20pt\relax}{#1}}\par\endgroup}
+\newcommand{\capn}[1]{{\small\color{sl}#1\par}}
+\newcommand{\prf}{\textbf{Proof.}\ }
+\newcommand{\done}{\hfill\(\square\)}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\thm}[1]{\textbf{\color{ink}#1.}\ }
+\begin{document}\color{ink}
+\pdfbookmark[1]{Overview}{overview}
+{\sffamily\bfseries\color{sea} ADENOSINE \quad / \quad MYELIN \quad / \quad HEARING}\par
+{\fontsize{30}{34}\selectfont\bfseries Can cumulative exposure\\predict recovery?\par}
+{\large A mathematical study inspired by the doctoral research of\\ \textbf{Jeanne M. Manalo, PhD}}\par
+\vspace{4pt}
+In her 2020 dissertation, Jeanne Manalo asked how much hearing could return when enzyme therapy resumed in mice with adenosine deaminase deficiency. An earlier part of the experiment raises a mathematical puzzle of its own. Hearing thresholds changed little at first, then rose sharply. Can a single repair equation account for that timing?
+
+\includegraphics[width=\linewidth]{withdrawal.pdf}
+\capn{\textbf{Figure 1.} Green marks summarize approximate readings across 8 and 16 kHz in dissertation Fig.~11, p.~28 [1]. Bars are visual ranges, not confidence intervals. *The dashed chord joins 40 and 90 dB. Any concave trajectory through those endpoints must reach at least 65 dB by day 4. The plotted values appear lower. See pp.~2 and 4.}
+\note{\textbf{Main result.} In a model with continual repair, the timing of a signal can determine whether a damage cutoff is crossed. We derive the exact range where timing matters. Permanent loss requires an additional assumption about what happens after crossing.}
+\sub{How to read this paper}
+Pages 2--4 compare the model with the mouse observations. Pages 5--6 prove sharp bounds for arbitrary signal histories. Page 7 gives a numerical counterexample and page 8 describes how to test recovery. All equations and simulations here are independent proposals. The experimental credit belongs to Manalo and colleagues [1,2].
+\newpage
+\topic{01\quad / \quad EVIDENCE}{What changed when therapy resumed?}
+The dissertation follows mice lacking adenosine deaminase (ADA), an enzyme that breaks down adenosine. After withdrawal of PEG-ADA enzyme therapy, the investigators observed elevated cochlear adenosine and impaired hearing. They then examined whether restarting therapy improved hearing and nerve structure [1, Ch.~2].
+\sub{Three measurements, three different questions}
+\textbf{Hearing threshold.} A lower auditory brainstem response (ABR) threshold means a quieter sound elicits a detectable neural response. The following values are approximate visual readings of the plotted group markers in Fig.~13, p.~29. They compare cohorts at the displayed endpoint. They do not track individual mice.
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Frequency & STOP & RESCUE & Approx.\ decrease\\
+\midrule
+4 kHz & 85 dB & 65 dB & 20 dB\\
+8 kHz & 85 dB & 50 dB & 35 dB\\
+16 kHz & 85 dB & 55 dB & 30 dB\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\capn{Units are dB SPL for thresholds. Fig.~13 reports five mice per cohort and $p<0.0001$ at these three frequencies. Values are rounded to roughly 5 dB. The figure shows little separation at the highest frequencies. No raw measurements were used.}
+\textbf{Cochlear amplification.} Page 29 reports no significant change in distortion product otoacoustic emission (DPOAE) thresholds after resumption. These measurements probe outer hair cell function. A lack of significance does not establish equivalence.
+ 
+\textbf{Nerve structure.} Figure 16, p.~32, reports a difference in the NF200 nerve fiber measure ($p=0.0134$) and no significant difference in the total MPZ myelin protein measure ($p=0.397343$), with three mice per group. Myelin organization and total protein abundance are distinct. Neither measurement directly gives the scalar integrity variable on p.~3.
+\sub{Two details that constrain interpretation}
+The methods on pp.~13--14, the timeline in Fig.~12, the Fig.~13 caption and the discussion on p.~34 support \textbf{one week} of resumption after two weeks off therapy. One sentence on p.~29 says two weeks of resumption. We use the one-week description for context and estimate no recovery rate from it.
+
+ABR testing began at 90 dB SPL and proceeded in 5 dB steps [1, Ch.~2, Methods]. Values at 90 may reflect an upper measurement limit. The day 7--14 plateau alone cannot establish a biological steady state.
+\newpage
+\topic{02\quad / \quad DYNAMICS}{A model with continual repair}
+Let $M(t)\in[0,1]$ denote a hypothetical index of myelin integrity and let $D(t)=1-M(t)$ denote deficit. Let $u(t)\in[0,1]$ be a measurable normalized damaging signal. One possible link to cochlear adenosine concentration $A\ge0$ is $u=A/(K+A)$, $K>0$. We allow $u=1$ as an idealized upper bound. This link assumes saturating activation. Receptor expression alone does not measure it.
+\[
+ \boxed{\quad M'=\alpha(1-M)-\beta uM,\qquad
+ D'=\beta u-(\alpha+\beta u)D.\quad} \tag{1}
+\]
+Here $\alpha,\beta>0$ have units of inverse time. We assume constant repair capacity and damage proportional to remaining integrity. No mouse-specific rates are assumed.
+\sub{Theorem 1 \quad Existence, bounds and loss of memory}
+For every $M(0)=M_0\in[0,1]$, (1) has a unique absolutely continuous solution in $[0,1]$. Under a common input, the gap between two solutions contracts at least as fast as $e^{-\alpha t}$ times the initial gap.
+
+\prf Write $L(s,t)=\alpha(t-s)+\beta\int_s^t u(v)\dd v$. An integrating factor gives
+\[
+ M(t)=M_0e^{-L(0,t)}+\alpha\int_0^t e^{-L(s,t)}\dd s. \tag{2}
+\]
+This expression solves (1) almost everywhere and is nonnegative. The analogous expression for $D$ replaces $M_0$ by $D_0$ and $\alpha$ inside the integral by $\beta u(s)$, so $D\ge0$. Subtracting (2) for two initial states proves contraction and uniqueness.\done
+\sub{Corollary 1 \quad Constant drive and recovery}
+At constant $u=r$, put $k=\alpha+\beta r$. Then
+\[
+ M(t)=M_r+(M_0-M_r)e^{-kt},\qquad M_r=\frac{\alpha}{k}.
+\]
+With the proposed concentration link, $\mathrm{d}M_r/\mathrm{d}A=-\alpha\beta K/[\alpha K+(\alpha+\beta)A]^2<0$. Thus higher sustained adenosine lowers equilibrium integrity in this model.
+
+For $u=0$ after $T$, $D(T+s)=D(T)e^{-\alpha s}$. For $0<\epsilon<D(T)$, reaching $D\le\epsilon$ takes $\alpha^{-1}\log(D(T)/\epsilon)$. Exact recovery is asymptotic. A positive baseline drive gives its own limiting equilibrium.
+\note{\textbf{Consequence.} No finite history makes the long-run deficit permanent after the signal vanishes in (1). This statement concerns $D$. It does not imply complete recovery of hearing in a mouse or a person.}
+\newpage
+\topic{03\quad / \quad A TEST AGAINST FIGURE 11}{Can the simplest model rise fast enough?}
+Consider an extra observation assumption at one frequency. Suppose the expected ABR threshold $Y(t)$ in dB SPL satisfies $Y=b+gD$ with $g>0$. Assume drive is constant over days 1--7, rates are fixed, and the deficit increases. These are hypotheses we can check together.
+\sub{Theorem 2 \quad A three-point obstruction}
+For any three equally spaced times $t,t+h,t+2h$ with $h>0$ and increasing response, write $Y_i=Y(t+ih)$. Then
+\[
+ Y_2-Y_1=e^{-kh}(Y_1-Y_0),\qquad 2Y_1\ge Y_0+Y_2. \tag{3}
+\]
+The inequality also holds for any fixed weighted average of such trajectories with nonnegative weights, even with different rates.
+
+\prf Corollary 1 gives $Y(t)=B-Ce^{-kt}$ for constants $B$ and $C\ge0$. Subtract consecutive values. The ratio factor is at most one. Summing the inequalities with the specified weights proves the second assertion.\done
+\sub{How large is the discrepancy?}
+Let $y_i$ be plotted readings. If $|Y_i-y_i|\le\delta$ at all three times, then
+\[
+ \delta\ \ge\ \frac{\max(0,y_0-2y_1+y_2)}4 . \tag{4}
+\]
+Indeed, $(Y_0,Y_1,Y_2)$ can reduce this second difference by at most $\delta+2\delta+\delta$. Even taking day 1 as 40, day 4 as 55 and day 7 as 90 gives a required maximum discrepancy of at least \textbf{5 dB}. Taking day 7 as 85 instead gives 3.75 dB. These are conditional bounds on a curve through approximate readings. They are not statistical rejection tests. Figure 11 labels $n=4$ and contains overlapping markers.
+\sub{What would remove the obstruction?}
+One possibility is a delayed rise in drive. For example, take $D(1)=0$ with zero drive to day 4, followed by $u=1$ and $\alpha=\beta=0.5$ per day. Then $D(7)=(1-e^{-3})/2$. The illustrative readout $Y=45+90D$ gives 45, 45 and 87.8 dB. A delay is biologically plausible given the discussion of residual enzyme activity on p.~28 of [1]. This example merely shows mathematical feasibility.
+
+A nonlinear readout could also produce acceleration. With strictly increasing $D_i$ and ordered $y_i$, piecewise linear interpolation through $(D_i,y_i)$ gives a nondecreasing readout matching every point. Thresholds alone cannot distinguish these explanations.
+\newpage
+\topic{04\quad / \quad EQUAL EXPOSURE}{Why the order of events matters}
+Fix $T>0$, $D(0)=0$, and total normalized exposure $E=\int_0^T u(t)\dd t\in[0,T]$. Its unit is time. It measures integrated drive, which generally differs from integrated adenosine concentration. Define the deficit after full drive for $s$ time units by
+\[
+ F(s)=\frac{\beta}{\alpha+\beta}\big(1-e^{-(\alpha+\beta)s}\big).
+\]
+\sub{Theorem 3 \quad Sharp bounds on final deficit}
+Over all measurable histories with this budget,
+\[
+ \boxed{\quad e^{-\alpha(T-E)}F(E)\ \le\ D(T)\ \le\ F(E).\quad} \tag{5}
+\]
+Putting all drive at the beginning achieves the lower bound. Putting it at the end achieves the upper bound.
+
+\prf Define remaining exposure $U(s)=\int_s^T u(t)\dd t$. The bounds on drive and its total imply
+\[
+ \max(0,E-s)\le U(s)\le\min(E,T-s).
+\]
+The left function is attained simultaneously for every $s$ by $u=\mathbf{1}_{[0,E]}$. The right function is attained by $u=\mathbf{1}_{[T-E,T]}$. From (2),
+\[
+ M(T)=e^{-\alpha T-\beta E}+\alpha\int_0^T
+ e^{-\alpha(T-s)-\beta U(s)}\dd s.
+\]
+The integrand decreases with $U(s)$. Hence early drive maximizes $M(T)$ and late drive minimizes it. Applying Corollary 1 on the two constant segments yields (5).\done
+\sub{Corollary 2 \quad Peak deficit and waiting time}
+The largest attainable peak $\max_{0\le t\le T}D(t)$ is $F(E)$. To see this, apply (5) to $[0,t]$ with the exposure used so far, then use monotonicity of $F$. A single full-drive block attains the bound at its end.
+
+If exposure has ended and the desired tolerance lies below both endpoint deficits, the latest block requires exactly $T-E$ more units of recovery time than the earliest one. This follows by taking the logarithm of the endpoint ratio in (5) and dividing by $\alpha$.
+\note{\textbf{Why repair matters.} Setting $\alpha=0$ in (1) gives $D(T)=1-e^{-\beta E}$. Exposure then determines the endpoint exactly. With positive repair and $0<E<T$, the two bounds separate strictly.}
+\newpage
+\topic{05\quad / \quad A SHARP CUTOFF}{When is crossing unavoidable?}
+Keep the assumptions of p.~5. Fix a hypothetical deficit limit $0<c<F(T)$. Define crossing to mean $D(t)>c$ at some time. Touching the limit is allowed. Let
+\[
+ h_c=F^{-1}(c)=\frac{-\log(1-(\alpha+\beta)c/\beta)}{\alpha+\beta},
+ \qquad r_c=\frac{\alpha c}{\beta(1-c)} .
+\]
+Here $h_c<T$ is the first time full drive reaches $c$, and $0<r_c<1$ holds the state there by (1).
+\sub{Theorem 4 \quad Maximum exposure below a limit}
+The greatest exposure compatible with $D(t)\le c$ throughout $[0,T]$ is
+\[
+ \boxed{\quad B_T(c)=h_c+(T-h_c)r_c.\quad} \tag{6}
+\]
+\prf Since $D\le F(T)<1$, divide (1) by $1-D$ and integrate to get
+\[
+ \beta E=-\log(1-D(T))+\alpha\int_0^T\frac{D(t)}{1-D(t)}\dd t.
+\]
+Both terms increase with the state. By Corollary 2, $D(t)\le F(t)$, so any admissible capped trajectory lies below $D_*(t)=\min(F(t),c)$. This envelope is itself attainable by using full drive until $h_c$ and then $r_c$. It maximizes the right side and its exposure is (6). Truncating this input once any smaller budget is used and then setting $u=0$ preserves the cap.\done
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Budget & What follows for this hypothetical limit\\
+\midrule
+$0\le E\le h_c$ & No history crosses, by Corollary 2.\\
+$h_c<E\le B_T(c)$ & A full block crosses. A capped history avoids crossing.\\
+$B_T(c)<E\le T$ & Every history crosses, by Theorem 4.\\
+\bottomrule
+\end{tabular*}
+\end{center}
+If $c\ge F(T)$ no history crosses. For $0<E<T$, the smallest possible peak is the unique $c$ solving $B_T(c)=E$. Indeed $B_T$ extends from 0 to $T$ continuously and $B_T'=h_c'(1-r_c)+(T-h_c)r_c'>0$ in the interior.
+\sub{What would make a deficit permanent?}
+A hypothetical extra state $P$ could obey $P'=\gamma(D-c)_+(1-P)$, with $\gamma>0$, $P(0)=0$ and $x_+=\max(x,0)$. Then $P(T)=1-\exp[-\gamma\int_0^T(D-c)_+\dd t]$ is positive exactly after a strict crossing, by continuity. It cannot decrease. This assumption introduces permanence explicitly. The experiments do not establish $P$ or $c$.
+\newpage
+\topic{06\quad / \quad COMPUTATIONAL EXAMPLE}{Four histories with the same total signal}
+Choose $\alpha=1$, $\beta=2$, $T=4$ and $E=1$ in arbitrary time units. Use $c=0.5$ as an illustrative cutoff. Equation (6) gives $h_c=\log(4)/3\approx0.4621$ and $B_T(c)\approx2.2310$. The chosen exposure lies in the middle regime.
+\begin{center}
+\includegraphics[width=.89\linewidth]{histories.pdf}
+\end{center}
+\capn{\textbf{Figure 2.} All four inputs have area one. At left, moving a single block changes the endpoint while preserving the peak. At right, two histories keep the entire trajectory below the dotted cutoff. Simulations use normalized deficit, with no conversion to hearing thresholds.}
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+History & Drive on $[0,4]$ & Peak & Final deficit\\
+\midrule
+Early & Full on $[0,1]$, then zero & .6335 & .0315\\
+Late & Zero, then full on $[3,4]$ & .6335 & .6335\\
+Uniform & Constant at .25 & .3325 & .3325\\
+Lowest peak & Full to .1966, then .2112 & .2970 & .2970\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\sub{Counterexample to a single exposure threshold}
+Early and uniform histories have equal $E$. Only the early history crosses $c$. Under the proposed $P$ extension the early history therefore leaves a permanent component, while the uniform history leaves none. Yet the early history has the \emph{smaller} final reversible deficit. One endpoint can conceal an earlier peak.
+
+The same distinction holds throughout the middle interval on p.~6. A single cutoff on $E$ cannot classify all histories there, even with fixed parameters and horizon. Equation (1) alone yields recovery in every case once the input stops.
+\sub{Numerical check}
+The companion script uses the exact update $D_{\rm next}=q+(D_{\rm now}-q)e^{-k\Delta t}$, with $q=\beta u/k$ on each segment. It checks the four histories against an independent adaptive Runge--Kutta integration to absolute discrepancy below $10^{-9}$ and tests (5) and the minimum peak on randomly generated histories. The proofs cover all admissible inputs.
+\newpage
+\topic{07\quad / \quad INFERENCE}{What could the recovery curve tell us?}
+\sub{Proposition 5 \quad A rate that can be identified}
+Suppose the drive after resumption is constant at $r$, the readout remains affine, and three equally spaced \emph{uncensored} expected thresholds $Y_0>Y_1>Y_2$ are known at spacing $h$. If $0<\rho=(Y_1-Y_2)/(Y_0-Y_1)<1$, then
+\[
+ k=-\frac{\log\rho}{h},\qquad
+ Y_\infty=\frac{Y_1-\rho Y_0}{1-\rho}.
+\]
+\prf By Corollary 1, $Y_{i+1}-Y_\infty=e^{-kh}(Y_i-Y_\infty)$. Subtract successive identities to obtain $\rho=e^{-kh}$, then solve for the asymptote.\done
+
+The curve identifies $k=\alpha+\beta r$. If $r=0$ is independently known, it identifies $\alpha$. Otherwise the rate alone cannot separate repair and residual drive. In fact, for known $r>0$ any $0<\alpha<k$ with $\beta=(k-\alpha)/r$ gives that rate. A single endpoint across frequencies in Fig.~13 cannot supply this time series.
+\sub{The next comparison with the data}
+\textbf{1. Reconstruct the observations.} Obtain individual ABR thresholds by ear, frequency and day, including how absent responses at 90 dB were recorded. Check the exact resumption dates. Keep mouse identifiers so repeated measures stay together.
+
+\textbf{2. Test the shape before fitting rates.} At 8 and 16 kHz separately, estimate the day 1, 4, 7 second difference with mouse-level uncertainty. Check sensitivity to censoring and the 5 dB measurement grid. Compare a constant signal, a delayed signal and a nonlinear readout against held-out observations where sample size permits.
+
+\textbf{3. Test the proposed link to structure.} Compare predicted trajectories with independent measurements of myelin organization, conduction latency and fiber density. Analyze DPOAE separately. Improvement in ABR alone cannot establish how much myelin recovered or whether a permanent component exists.
+\sub{Primary sources}
+{\small
+[1] Manalo J. \href{https://digitalcommons.library.tmc.edu/utgsbs_dissertations/1033/}{\textit{Elevated Cochlear Adenosine Causes Hearing Loss Via Adora2B Signaling.}} PhD dissertation, MD Anderson UTHealth Graduate School of Biomedical Sciences, 2020. TMC DigitalCommons 1033. Page references use printed numbering.
+
+[2] Manalo JM et al. \href{https://doi.org/10.1096/fj.202000939R}{Adenosine A2B receptor: A pathogenic factor and a therapeutic target for sensorineural hearing loss.} \textit{FASEB J.} 2020, 34(12), 15771--15787. \href{https://pubmed.ncbi.nlm.nih.gov/33131093/}{PMID 33131093}. The quantitative comparisons above use [1].\par}
+\end{document}
