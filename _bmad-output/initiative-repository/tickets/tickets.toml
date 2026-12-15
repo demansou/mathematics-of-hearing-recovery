@@ -14,3 +14,4 @@ description = "A reviewer can reproduce the checks and detect work outside the d
 covers = ["CAP-2"]
 okrs = ["OKR-2"]
 
+after = [{epic = 1, needs = "The pinned ticket manager and work command from story 1.2"}]

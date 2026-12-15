@@ -1,0 +1,32 @@
+name: Propose research or repository work
+description: Capture a question or change for planning in the BMad ticket tree.
+title: "[Proposal] "
+body:
+  - type: dropdown
+    id: initiative
+    attributes:
+      label: Initiative
+      options:
+        - Hearing research
+        - Repository and reproducibility
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Question or intended outcome
+      description: Identify the affected hypothesis or artifact and link any existing BMad record.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources, assumptions and alternatives
+      description: Link public evidence and describe the competing explanation or current behavior.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How could a reviewer check the result?
+      description: Give an observable success criterion and what would challenge the claim.
+    validations:
+      required: true

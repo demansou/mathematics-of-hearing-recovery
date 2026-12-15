@@ -43,3 +43,16 @@ hitl = false
 risk = "high"
 refine = false
 
+[[entry]]
+id = 4
+type = "spike"
+title = "H3 · Locate an independent amplitude repeatability bound"
+description = "Screen published mouse wave I amplitude repeatability estimates against the six-month comparison at 90 dB. Record units, instrument, animal identifiers and study independence."
+verify = "Link each eligible estimate to its source and compare with the required correction across the justified calibration range. Record missing inputs if no estimate qualifies."
+covers = ["E01-REQ-03"]
+after = [3]
+risk = "high"
+refine = false
+invariants = ["INV-1", "INV-2", "INV-3"]
+okrs = ["OKR-1"]
+context = ["_bmad-output/initiative-hearing/tickets/epic-hearing/epic-hearing.md"]

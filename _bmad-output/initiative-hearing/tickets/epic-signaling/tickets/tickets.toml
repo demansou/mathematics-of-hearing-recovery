@@ -28,3 +28,16 @@ hitl = false
 risk = "high"
 refine = false
 
+[[entry]]
+id = 3
+type = "spike"
+title = "H4 · Find a within-tissue response series"
+description = "Screen published measurements for three ordered inputs in one tissue, one oriented endpoint and a common equilibrium window."
+verify = "Document inclusion decisions and intervals for every retained comparison. Apply the no-rebound test or give the specific exclusion reason."
+covers = ["E02-REQ-01"]
+after = [1]
+risk = "high"
+refine = false
+invariants = ["INV-1", "INV-2", "INV-3"]
+okrs = ["OKR-2"]
+context = ["_bmad-output/initiative-hearing/tickets/epic-signaling/epic-signaling.md"]
