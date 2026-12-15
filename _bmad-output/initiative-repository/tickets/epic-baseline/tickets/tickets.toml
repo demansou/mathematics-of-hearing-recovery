@@ -1,0 +1,30 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Catalog the published baseline"
+description = "The inventory shall identify every inherited path by digest, purpose and source revision."
+verify = "Check all 62 paths against the source tree and confirm that every historical link still resolves."
+covers = ["E01-REQ-01"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false
+
+[[entry]]
+id = 2
+type = "story"
+title = "Run BMad from a fresh checkout"
+description = "A contributor shall create a ticket, start a scoped plan and record review evidence using the pinned BMad tools."
+verify = "Exercise intake, start and review on a disposable checkout. Preserve all six research reviews."
+covers = ["E01-REQ-02"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+after = [1]
+risk = "medium"
+hitl = false
+refine = false
+

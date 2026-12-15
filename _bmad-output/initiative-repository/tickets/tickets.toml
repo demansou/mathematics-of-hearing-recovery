@@ -1,0 +1,16 @@
+[[epic]]
+id = 1
+slug = "epic-baseline"
+title = "Baseline and work intake"
+description = "A contributor can identify inherited files and plan a new change."
+covers = ["CAP-1"]
+okrs = ["OKR-1"]
+
+[[epic]]
+id = 2
+slug = "epic-verification"
+title = "Verification and delivery"
+description = "A reviewer can reproduce the checks and detect work outside the declared plan."
+covers = ["CAP-2"]
+okrs = ["OKR-2"]
+

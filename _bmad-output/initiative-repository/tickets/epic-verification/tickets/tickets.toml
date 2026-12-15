@@ -1,0 +1,30 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Check plans, evidence and proofs"
+description = "If a file changes outside an updated plan, then the change check shall fail."
+verify = "Run coverage, negative tests, the graph and workbook summary checks, the simulations and the Lean axiom audit."
+covers = ["E02-REQ-01"]
+okrs = ["OKR-2"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+after = ["1.2"]
+risk = "medium"
+hitl = false
+refine = false
+
+[[entry]]
+id = 2
+type = "story"
+title = "Route contributions through review"
+description = "The repository shall provide contributor guidance, review templates and an automated entry point for checks."
+verify = "Exercise a proposed change against the base, check workflow syntax and record hosted automation availability."
+covers = ["E02-REQ-02"]
+okrs = ["OKR-2"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+after = [1]
+risk = "medium"
+hitl = false
+refine = false
+
