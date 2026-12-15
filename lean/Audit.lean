@@ -1,6 +1,7 @@
 import Hearing
 import Hearing.Molecular
 import Hearing.Graph
+import Hearing.Transfer
 
 -- A dependency audit for the main results. Inspect with lake env lean Audit.lean.
 #print axioms Hearing.flow_deriv
@@ -33,3 +34,12 @@ import Hearing.Graph
 #print axioms Hearing.Molecular.lower_iff
 #print axioms Hearing.Molecular.fixed_support
 #print axioms Hearing.Molecular.reversal
+#print axioms Hearing.Transfer.ambiguous
+#print axioms Hearing.Transfer.decode
+#print axioms Hearing.Transfer.feasible
+#print axioms Hearing.Transfer.sensitivity
+#print axioms Hearing.Transfer.comparison
+#print axioms Hearing.Transfer.increasing_iff
+#print axioms Hearing.Transfer.turning_example
+#print axioms Hearing.Transfer.interaction
+#print axioms Hearing.Transfer.mediation

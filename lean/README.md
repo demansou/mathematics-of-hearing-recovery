@@ -22,13 +22,23 @@ lake build
 lake env lean Audit.lean
 ```
 
-The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 29 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
+The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 38 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
 
 ## Molecular interactions and nearest neighbors
 
 [Graph.lean](Hearing/Graph.lean) uses integer coordinates and finite graph certificates from [Snapshot.lean](Hearing/Snapshot.lean). It checks the nearest pair for adenosine, a common 4 Å neighborhood across four structures, cutoff sensitivity at Ser279, a shortest citation route and the leading reference-overlap score. See [methods and limits](../research/README.md) for the boundary between extracted data and proofs.
 
 [Molecular.lean](Hearing/Molecular.lean) derives agonist occupancy from a conserved receptor pool and competitive equilibrium. The theorem `coupled_flow` applies the original ODE solution to an explicit occupancy-based input. The theorems `lower_iff`, `fixed_support` and `reversal` distinguish fixed support from a simultaneous change in two pathways. These are conditional statements about the model.
+
+## What changes across studies?
+
+[Transfer.lean](Hearing/Transfer.lean) adds nine theorems to accompany the [research atlas](../atlas/README.md).
+
+- `ambiguous`, `decode`, `feasible` and `sensitivity` show when two normalized observations separate two nonnegative components and how errors grow as the two latency weights converge.
+- `comparison`, `increasing_iff` and `turning_example` couple injury and support to one ligand input using the equilibrium from Molecular.lean. They give an exact finite comparison, a necessary and sufficient condition for global strict increase on nonnegative inputs, and an example of a rise followed by a fall.
+- `interaction` and `mediation` derive different sign tests when the background is fixed and when it changes linearly with receptor activity.
+
+The graph and workbook calculations for this extension are checked separately by [verify.py](../atlas/verify.py). The proofs concern the model equations.
 
 ## Guide to the working paper
 

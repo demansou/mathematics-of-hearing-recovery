@@ -8,6 +8,15 @@ If two systems receive the same total signal, can one cross a damage threshold w
 
 ![Four simulations with equal integrated drive. Early and late blocks reach the same peak, while uniform and minimum-peak histories stay below the illustrative cutoff.](histories.png)
 
+## Explore hearing research in two directions
+
+[Four-page atlas](atlas/atlas.pdf) · [Interactive graph](atlas/atlas.html) · [Methods and sources](atlas/README.md) · [Nine additional Lean proofs](lean/Hearing/Transfer.lean)
+
+The atlas follows citations around Jeanne Manalo’s work, then searches for the same molecules in other tissues. It contains **1,178 records and 7,254 directed citations**. Download the HTML and open it locally to filter by topic, compare reference lists or change the mathematical assumptions.
+
+- **Hearing and myelin.** Why can two groups have similar hearing thresholds but different nerve responses? A linked mouse dataset illustrates the question. The model gives the exact conditions under which amplitude and delay separate two contributions.
+- **A₂B across tissues.** When can one signal drive both injury and protection? A two-pathway model gives a precise condition for an increasing deficit. Studies of TGF-β1 in lung and kidney motivate a second model that distinguishes a fixed background from a mediator that responds to receptor activity.
+
 ## What the model says
 
 Let $D$ represent a hypothetical deficit in myelin integrity, $u$ the normalized damaging signal, and $\alpha$ and $\beta$ positive rates. The model is
