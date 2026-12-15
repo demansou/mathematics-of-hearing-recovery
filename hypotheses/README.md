@@ -10,8 +10,8 @@
 |---|---|---|---|
 | 1 | [H1](#h1) · Age and erythrocyte A₂B | Positive age contrasts in four sample means, sensitive to omissions | Seek independent, animal-level replication |
 | 2 | [H2](#h2) · Shared calibration | Seven means allow only a limited weight range | Test an independently chosen weight and scale |
-| 3 | [H3](#h3) · Delay without amplitude loss | The simple decomposition fails on the six-month means | Bound measurement error before adding a mechanism |
-| 4 | [H4](#h4) · Opposing signaling pathways | Mathematical reversal possible, within-tissue evidence missing | Require a matched response series |
+| 3 | [H3](#h3) · Delay without amplitude loss | [Mouse retests](h3.md) report reliability without an absolute error cap | Seek independent tone-burst agreement limits |
+| 4 | [H4](#h4) · Opposing signaling pathways | [Five endothelial means](h4.md) fall in order | Require steady-state evidence and simultaneous intervals |
 | 5 | [H5](#h5) · TGF-β1 as modifier or mediator | Different studies motivate different roles | Look for both quantities in one context |
 | 6 | [H6](#h6) · Recovery at a constant rate | Three readings can identify a model, a fourth can challenge it | Find an independent recovery trajectory |
 
