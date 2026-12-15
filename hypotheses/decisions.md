@@ -27,7 +27,7 @@ $$
 
 The 8 kHz requirement dominates the 24 and 32 kHz requirements for every positive c. It determines the bound up to $c=19.695$. Above that point 16 kHz determines it. At the crossover both are equal. For example, the arbitrary choice $c=1$ requires at least 0.195662 amplitude units.
 
-**Decision.** An independent repeatability bound below the required correction across all plausible calibrations would challenge the bounded-correction explanation. A larger bound would only show compatibility. We have no independent calibration or repeatability bound in this comparison. Do not transfer a scale from the 80 dB CMT1A study.
+**Decision.** An independent repeatability bound below the required correction across all plausible calibrations would challenge the bounded-correction explanation. A larger bound would only show compatibility. We have no independent calibration or repeatability bound in this comparison. Do not transfer a scale from the 80 dB CMT1A study. The [independent repeatability screen](h3.md) derives the feasible scale range for a future cap and explains why the mouse retest ICC cannot supply one.
 
 ## H4
 
@@ -58,7 +58,7 @@ For simultaneous intervals, let L and U denote lower and upper endpoints. A suff
 | [Kidney collecting duct cells](https://doi.org/10.1161/hypertensionaha.109.143404) | Adenosine and short-circuit current | Evidence that the transport readout measures equilibrium deficit in this model |
 | [Mouse skin](https://doi.org/10.1016/j.biopha.2024.116401) | Barrier changes with agonist and antagonist exposure | A comparable three-point equilibrium series for one input, with simultaneous uncertainty |
 
-**Decision.** The three abstracts do not resolve H4. A kidney current, airway liquid height and skin barrier measure cannot form a single series. This screen did not exhaust the literature.
+**Decision.** The three abstracts do not resolve H4. A kidney current, airway liquid height and skin barrier measure cannot form a single series. The [full-text follow-up](h4.md) checks all ten triples from one five-dose adenosine series. Its descriptive bands leave the equilibrium test open.
 
 ## H5
 

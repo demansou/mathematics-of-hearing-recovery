@@ -1,0 +1,6 @@
+source,panel,tissue,input,dose_uM,window_min,bar_x_px,mean_y_px,upper_sem_y_px,flux_pct_control,flux_lo,flux_hi,use
+PMC2213403,5-left-black,HUVEC,adenosine,0.1,5-60,86,463,397,97.0,85,110,descriptive
+PMC2213403,5-left-black,HUVEC,adenosine,1,5-60,141,427,386,90.9,83,99,descriptive
+PMC2213403,5-left-black,HUVEC,adenosine,10,5-60,196,321,262,73.0,62,84,descriptive
+PMC2213403,5-left-black,HUVEC,adenosine,100,5-60,251,109,79,37.2,31,44,descriptive
+PMC2213403,5-left-black,HUVEC,adenosine,1000,5-60,306,55,31,28.1,23,34,descriptive
