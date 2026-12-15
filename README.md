@@ -8,6 +8,12 @@ If two systems receive the same total signal, can one cross a damage threshold w
 
 ![Four simulations with equal integrated drive. Early and late blocks reach the same peak, while uniform and minimum-peak histories stay below the illustrative cutoff.](histories.png)
 
+## Which hypotheses survive comparison?
+
+[Six research hypotheses](hypotheses/README.md) · [First checks against two mouse studies](hypotheses/evidence.md) · [BMad research plan](_bmad-output/initiative-hearing/initiative-hearing.md) · [Calibration proofs](lean/Hearing/Hypotheses.lean)
+
+Two observations constrain the next round of modeling. In Qiang and Manalo’s erythrocyte study, the difference in wave I latency between genotypes grew with age in the sample means, while amplitude did not show a significant genotype difference. In a separate CMT1A study, fitting all seven frequency means with one calibration restricts the relative delay weight to at most 0.129644… under the proposed two-component model. These exploratory checks motivate independent tests of timing and measurement error.
+
 ## Explore hearing research in two directions
 
 [Four-page atlas](atlas/atlas.pdf) · [Interactive graph](atlas/atlas.html) · [Methods and sources](atlas/README.md) · [Nine additional Lean proofs](lean/Hearing/Transfer.lean)

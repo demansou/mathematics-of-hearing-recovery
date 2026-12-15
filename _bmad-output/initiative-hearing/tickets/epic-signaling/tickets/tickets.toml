@@ -1,0 +1,30 @@
+[[entry]]
+id = 1
+type = "spike"
+title = "H4 · Test a reversal within a tissue"
+description = "When a study reports matched inputs, the analysis shall compare its response ordering with the two-pathway criterion."
+verify = "Report a within-context interval test for both adjacent contrasts or identify the missing observations."
+covers = ["E02-REQ-01"]
+okrs = ["OKR-2"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["hypotheses/README.md", "hypotheses/evidence.md"]
+after = []
+hitl = false
+risk = "high"
+refine = false
+
+[[entry]]
+id = 2
+type = "spike"
+title = "H5 · Separate modification from mediation"
+description = "When a reader compares mediator assumptions, the analysis shall report both sign criteria and the evidence required to distinguish them."
+verify = "Show the fixed and responsive tests for one endpoint and flag any missing mediator measurements."
+covers = ["E02-REQ-02"]
+okrs = ["OKR-2"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["hypotheses/README.md", "hypotheses/evidence.md"]
+after = []
+hitl = false
+risk = "high"
+refine = false
+

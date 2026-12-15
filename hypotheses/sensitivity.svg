@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 488" role="img">
+<title>Two sensitivity checks on published mouse group means</title>
+<rect width="900" height="488" rx="8" fill="#f5f8f6"/>
+<g font-family="Arial,sans-serif" fill="#183947">
+<text x="28" y="35" text-anchor="start" fill="#067169" font-size="15" font-weight="700">H1    /    AGE AND LATENCY</text>
+<text x="28" y="69" text-anchor="start" fill="#183947" font-size="23" font-weight="700">Age contrast in the latency gap</text>
+<text x="28" y="96" text-anchor="start" fill="#183947" font-size="16" font-weight="400">Six months minus two months, in µs</text>
+<text x="478" y="35" text-anchor="start" fill="#067169" font-size="15" font-weight="700">H2    /    SHARED CALIBRATION</text>
+<text x="478" y="69" text-anchor="start" fill="#183947" font-size="23" font-weight="700">Largest compatible weight r</text>
+<text x="478" y="96" text-anchor="start" fill="#183947" font-size="16" font-weight="400">One frequency omitted at a time</text>
+<path d="M451 28 L451 457" stroke="#c6d7d5" stroke-width="1"/>
+<text x="91.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">-50</text>
+<path d="M91.0 147 L91.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="153.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">0</text>
+<path d="M153.0 147 L153.0 371" stroke="#183947" stroke-width="1"/>
+<text x="215.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">50</text>
+<path d="M215.0 147 L215.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="277.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">100</text>
+<path d="M277.0 147 L277.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="339.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">150</text>
+<path d="M339.0 147 L339.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="401.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">200</text>
+<path d="M401.0 147 L401.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="572.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">0</text>
+<path d="M572.0 147 L572.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="624.5" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">0.05</text>
+<path d="M624.5 147 L624.5 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="677.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">0.1</text>
+<path d="M677.0 147 L677.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="729.5" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">0.15</text>
+<path d="M729.5 147 L729.5 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="782.0" y="138" text-anchor="middle" fill="#183947" font-size="14" font-weight="400">0.2</text>
+<path d="M782.0 147 L782.0 371" stroke="#c6d7d5" stroke-width="1"/>
+<text x="834.5" y="138" text-anchor="middle" fill="#ab421d" font-size="14" font-weight="400">0.25</text>
+<path d="M834.5 147 L834.5 371" stroke="#ab421d" stroke-width="2"/>
+<text x="28" y="185" text-anchor="start" fill="#183947" font-size="16" font-weight="400">8 kHz</text>
+<path d="M159.2 180 L391.7 180" stroke="#067169" stroke-width="4"/>
+<circle cx="291.88" cy="180" r="5.5" fill="#183947" stroke="white"/>
+<text x="291.88" y="168" text-anchor="middle" fill="#183947" font-size="14" font-weight="700">+112</text>
+<text x="28" y="238" text-anchor="start" fill="#183947" font-size="16" font-weight="400">16 kHz</text>
+<path d="M103.4 233 L335.9 233" stroke="#067169" stroke-width="4"/>
+<circle cx="247.24" cy="233" r="5.5" fill="#183947" stroke="white"/>
+<text x="247.24" y="221" text-anchor="middle" fill="#183947" font-size="14" font-weight="700">+76</text>
+<text x="28" y="291" text-anchor="start" fill="#183947" font-size="16" font-weight="400">24 kHz</text>
+<path d="M125.1 286 L339.0 286" stroke="#067169" stroke-width="4"/>
+<circle cx="244.76" cy="286" r="5.5" fill="#183947" stroke="white"/>
+<text x="244.76" y="274" text-anchor="middle" fill="#183947" font-size="14" font-weight="700">+74</text>
+<text x="28" y="344" text-anchor="start" fill="#183947" font-size="16" font-weight="400">32 kHz</text>
+<path d="M131.3 339 L339.0 339" stroke="#067169" stroke-width="4"/>
+<circle cx="249.72" cy="339" r="5.5" fill="#183947" stroke="white"/>
+<text x="249.72" y="327" text-anchor="middle" fill="#183947" font-size="14" font-weight="700">+78</text>
+<text x="478" y="167" text-anchor="start" fill="#183947" font-size="15" font-weight="400">None</text>
+<path d="M572.0 162 L708.126538987688 162" stroke="#183947" stroke-width="4"/>
+<circle cx="708.126538987688" cy="162" r="5.5" fill="#183947" stroke="white"/>
+<text x="478" y="195" text-anchor="start" fill="#183947" font-size="15" font-weight="400">5.6 kHz</text>
+<path d="M572.0 190 L781.5345203488372 190" stroke="#067169" stroke-width="4"/>
+<circle cx="781.5345203488372" cy="190" r="5.5" fill="#067169" stroke="white"/>
+<text x="478" y="223" text-anchor="start" fill="#183947" font-size="15" font-weight="400">8 kHz</text>
+<path d="M572.0 218 L708.126538987688 218" stroke="#067169" stroke-width="4"/>
+<circle cx="708.126538987688" cy="218" r="5.5" fill="#067169" stroke="white"/>
+<text x="478" y="251" text-anchor="start" fill="#183947" font-size="15" font-weight="400">11.3 kHz</text>
+<path d="M572.0 246 L788.2605800318487 246" stroke="#067169" stroke-width="4"/>
+<circle cx="788.2605800318487" cy="246" r="5.5" fill="#067169" stroke="white"/>
+<text x="478" y="279" text-anchor="start" fill="#183947" font-size="15" font-weight="400">16 kHz</text>
+<path d="M572.0 274 L708.126538987688 274" stroke="#067169" stroke-width="4"/>
+<circle cx="708.126538987688" cy="274" r="5.5" fill="#067169" stroke="white"/>
+<text x="478" y="307" text-anchor="start" fill="#183947" font-size="15" font-weight="400">22.6 kHz</text>
+<path d="M572.0 302 L708.126538987688 302" stroke="#067169" stroke-width="4"/>
+<circle cx="708.126538987688" cy="302" r="5.5" fill="#067169" stroke="white"/>
+<text x="478" y="335" text-anchor="start" fill="#183947" font-size="15" font-weight="400">32 kHz</text>
+<path d="M572.0 330 L708.126538987688 330" stroke="#067169" stroke-width="4"/>
+<circle cx="708.126538987688" cy="330" r="5.5" fill="#067169" stroke="white"/>
+<text x="478" y="363" text-anchor="start" fill="#183947" font-size="15" font-weight="400">42.25 kHz</text>
+<path d="M572.0 358 L708.126538987688 358" stroke="#067169" stroke-width="4"/>
+<circle cx="708.126538987688" cy="358" r="5.5" fill="#067169" stroke="white"/>
+<text x="28" y="405" text-anchor="start" fill="#183947" font-size="16" font-weight="400">Dots show observed contrasts. Lines span</text>
+<text x="28" y="427" text-anchor="start" fill="#183947" font-size="16" font-weight="400">every omission of one value per group.</text>
+<text x="28" y="460" text-anchor="start" fill="#067169" font-size="15" font-weight="700">Qiang et al. 2021  ·  90 dB</text>
+<text x="478" y="405" text-anchor="start" fill="#183947" font-size="16" font-weight="400">Every upper bound stays below the</text>
+<text x="478" y="427" text-anchor="start" fill="#183947" font-size="16" font-weight="400">illustrative weight of 0.25 (orange).</text>
+<text x="478" y="460" text-anchor="start" fill="#067169" font-size="15" font-weight="700">Cassinotti et al. 2024  ·  80 dB SPL</text>
+</g></svg>

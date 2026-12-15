@@ -22,7 +22,7 @@ lake build
 lake env lean Audit.lean
 ```
 
-The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 38 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
+The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 45 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
 
 ## Molecular interactions and nearest neighbors
 
@@ -39,6 +39,15 @@ The cache command saves compilation time. The proofs use Lean and Mathlib alone.
 - `interaction` and `mediation` derive different sign tests when the background is fixed and when it changes linearly with receptor activity.
 
 The graph and workbook calculations for this extension are checked separately by [verify.py](../atlas/verify.py). The proofs concern the model equations.
+
+## Which hypotheses can the measurements distinguish?
+
+[Hypotheses.lean](Hearing/Hypotheses.lean) adds seven results for [H2 and H3](../hypotheses/README.md). Here A is amplitude loss, T is delay and c is a positive conversion factor. The components remain nonnegative.
+
+- `negative_loss` excludes an exact split for negative A. `row_interval` gives the allowed calibration range for positive delay.
+- `common_interval` intersects the ranges at attained extrema. `calibration_exists` eliminates the unknown scale for positive losses and delays. The code requires an index attaining each extreme.
+- `example_excluded` rules out r = 1/4 for the two rational input pairs at 5.6 and 11.3 kHz. [check.py](../hypotheses/check.py) checks the inputs separately against the workbooks.
+- `offset_bound` bounds a delay correction. `masking_iff` gives the smallest amplitude correction budget when the apparent loss is nonpositive and the scaled delay is nonnegative.
 
 ## Guide to the working paper
 

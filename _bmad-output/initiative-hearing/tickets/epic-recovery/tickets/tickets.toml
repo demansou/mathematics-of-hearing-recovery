@@ -1,0 +1,15 @@
+[[entry]]
+id = 1
+type = "spike"
+title = "H6 · Predict a fourth observation"
+description = "When three equally spaced observations identify a rate, the analysis shall predict the fourth observation before comparing it with data."
+verify = "Report a prediction with propagated uncertainty or explain which interval or time point is missing."
+covers = ["E03-REQ-01"]
+okrs = ["OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["hypotheses/README.md", "hypotheses/evidence.md"]
+after = []
+hitl = false
+risk = "high"
+refine = false
+

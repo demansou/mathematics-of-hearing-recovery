@@ -1,0 +1,45 @@
+[[entry]]
+id = 1
+type = "spike"
+title = "H1 · Check the age contrast"
+description = "When a reader compares age groups, the analysis shall display genotype differences by frequency and an omission analysis."
+verify = "Recover the four age contrasts in microseconds and identify which keep their sign under deletion of one observation per group."
+covers = ["E01-REQ-01"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["hypotheses/README.md", "hypotheses/evidence.md"]
+after = []
+hitl = false
+risk = "high"
+refine = false
+
+[[entry]]
+id = 2
+type = "spike"
+title = "H2 · Bound a shared calibration"
+description = "When all losses and delays are positive, the analysis shall report the feasible weight interval and its sensitivity to each frequency."
+verify = "Reproduce the exact upper bound and the failed quarter-weight example. Check each of seven omissions."
+covers = ["E01-REQ-02"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["hypotheses/README.md", "hypotheses/evidence.md"]
+after = []
+hitl = false
+risk = "high"
+refine = false
+
+[[entry]]
+id = 3
+type = "spike"
+title = "H3 · Distinguish two explanations for delay"
+description = "If loss is negative and delay is nonnegative, then the model shall flag incompatibility and report the minimum masking correction."
+verify = "Compare the required correction with an independent bound or record that the bound is missing."
+covers = ["E01-REQ-03"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-2", "INV-3"]
+context = ["hypotheses/README.md", "hypotheses/evidence.md"]
+after = [2]
+hitl = false
+risk = "high"
+refine = false
+
