@@ -2,7 +2,7 @@
 
 **Research register v1 · Exploratory · Independent, AI-assisted work**
 
-[First results and calculations](evidence.md) · [BMad initiative](../_bmad-output/initiative-hearing/initiative-hearing.md) · [Lean proofs](../lean/Hearing/Hypotheses.lean) · [Evidence atlas](../atlas/README.md)
+[First results and calculations](evidence.md) · [Decision rules and missing evidence](decisions.md) · [BMad initiative](../_bmad-output/initiative-hearing/initiative-hearing.md) · [Lean proofs](../lean/Hearing/Hypotheses.lean) · [Evidence atlas](../atlas/README.md)
 
 **Start with timing.** Jeanne M. Manalo and colleagues reported hearing loss, demyelination and benefit from A₂B antagonism in [ADA-deficient mice](https://doi.org/10.1096/fj.202000939R). In [Qiang, Manalo et al.](https://doi.org/10.1371/journal.pbio.3001239), losing A₂B in red blood cells was associated with longer auditory nerve response latency at six months. Different compartments, exposures and outcomes make both results possible. The immediate question is how much we can infer from latency when amplitude behaves differently.
 

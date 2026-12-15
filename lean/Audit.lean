@@ -3,6 +3,7 @@ import Hearing.Molecular
 import Hearing.Graph
 import Hearing.Transfer
 import Hearing.Hypotheses
+import Hearing.Decisions
 
 -- A dependency audit for the main results. Inspect with lake env lean Audit.lean.
 #print axioms Hearing.flow_deriv
@@ -51,3 +52,9 @@ import Hearing.Hypotheses
 #print axioms Hearing.Hypotheses.example_excluded
 #print axioms Hearing.Hypotheses.offset_bound
 #print axioms Hearing.Hypotheses.masking_iff
+#print axioms Hearing.Decisions.common_budget
+#print axioms Hearing.Decisions.six_month_budget
+#print axioms Hearing.Decisions.switch_scale
+#print axioms Hearing.Decisions.no_rebound
+#print axioms Hearing.Decisions.discordance
+#print axioms Hearing.Decisions.fourth

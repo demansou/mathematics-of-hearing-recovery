@@ -22,7 +22,7 @@ lake build
 lake env lean Audit.lean
 ```
 
-The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 45 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
+The cache command saves compilation time. The proofs use Lean and Mathlib alone. [Audit.lean](Audit.lean) prints the axiom dependencies of 51 results. Each used at most the standard foundations `propext`, `Classical.choice` and `Quot.sound`. There are no admitted proofs or project-specific axioms.
 
 ## Molecular interactions and nearest neighbors
 
@@ -48,6 +48,15 @@ The graph and workbook calculations for this extension are checked separately by
 - `common_interval` intersects the ranges at attained extrema. `calibration_exists` eliminates the unknown scale for positive losses and delays. The code requires an index attaining each extreme.
 - `example_excluded` rules out r = 1/4 for the two rational input pairs at 5.6 and 11.3 kHz. [check.py](../hypotheses/check.py) checks the inputs separately against the workbooks.
 - `offset_bound` bounds a delay correction. `masking_iff` gives the smallest amplitude correction budget when the apparent loss is nonpositive and the scaled delay is nonnegative.
+
+## How can a new observation challenge a hypothesis?
+
+[Decisions.lean](Hearing/Decisions.lean) adds six results for the [follow-up analysis](../hypotheses/decisions.md).
+
+- H3 uses `common_budget`, `six_month_budget` and `switch_scale` to bound frequency-specific corrections under one common cap. The four pairs of numbers are supplied as inputs.
+- H4 uses `no_rebound` to exclude a non-rise followed by a strict rise at three ordered inputs in one fixed model.
+- H5 uses `discordance` to characterize a nondecreasing fixed-background response coupled with a falling responsive-mediator prediction.
+- H6 uses `fourth` to derive a fourth observation from the first three under a shared recurrence.
 
 ## Guide to the working paper
 

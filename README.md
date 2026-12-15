@@ -10,7 +10,7 @@ If two systems receive the same total signal, can one cross a damage threshold w
 
 ## Which hypotheses survive comparison?
 
-[Six research hypotheses](hypotheses/README.md) · [First checks against two mouse studies](hypotheses/evidence.md) · [BMad research plan](_bmad-output/initiative-hearing/initiative-hearing.md) · [Calibration proofs](lean/Hearing/Hypotheses.lean)
+[Six research hypotheses](hypotheses/README.md) · [First checks against two mouse studies](hypotheses/evidence.md) · [What would rule out a model?](hypotheses/decisions.md) · [BMad research plan](_bmad-output/initiative-hearing/initiative-hearing.md) · [Calibration proofs](lean/Hearing/Hypotheses.lean)
 
 Two observations constrain the next round of modeling. In Qiang and Manalo’s erythrocyte study, the difference in wave I latency between genotypes grew with age in the sample means, while amplitude did not show a significant genotype difference. In a separate CMT1A study, fitting all seven frequency means with one calibration restricts the relative delay weight to at most 0.129644… under the proposed two-component model. These exploratory checks motivate independent tests of timing and measurement error.
 

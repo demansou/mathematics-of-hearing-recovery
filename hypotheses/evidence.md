@@ -76,7 +76,7 @@ python hypotheses/check.py --workbooks /path/to/jci.insight.180315.sdval.xlsx /p
 
 The initial question was whether amplitude and latency identify contributions across contexts. A check against both workbooks moved calibration and measurement error ahead of mechanistic attribution. The next review should prioritize an independent test of H1 and external bounds for H2 and H3. Keep the two molecular directions as competing proposals until the missing measurements are available.
 
-The initiative uses the [official BMad Method ticket conventions](https://github.com/bmad-code-org/BMAD-METHOD/tree/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmad-agent-po/assets). The six research spikes remain planned for scientific review. To check the specifications against the same revision, point BMAD_SRC at that checkout and run the following from this repository with Python and PyYAML.
+The initiative uses the [official BMad Method ticket conventions](https://github.com/bmad-code-org/BMAD-METHOD/tree/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmad-agent-po/assets). The six research spikes are [in review](../_bmad-output/initiative-hearing/initiative-hearing.md#review-queue). [Follow-up calculations](decisions.md) cover H3–H6. To check the specifications against the same revision, point BMAD_SRC at that checkout and run the following from this repository with Python and PyYAML.
 
 ```sh
 scripts="$BMAD_SRC/skills/method/bmod-method/scripts"
