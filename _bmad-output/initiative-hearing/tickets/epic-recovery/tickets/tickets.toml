@@ -13,3 +13,16 @@ hitl = false
 risk = "high"
 refine = false
 
+[[entry]]
+id = 2
+type = "spike"
+title = "Check the unit of observation in recovery figures"
+description = "Reconstruct public dissertation figures and distinguish tests on plotted points from inference across animals."
+verify = "Check the source digest, reproduce two NF200 comparisons with NoFake, verify the exact rank bound independently and explain what remains unresolved."
+covers = ["E03-REQ-02"]
+after = []
+risk = "high"
+refine = false
+invariants = ["INV-1", "INV-2", "INV-3"]
+okrs = ["OKR-3"]
+context = ["_bmad-output/initiative-hearing/tickets/epic-recovery/epic-recovery.md"]
