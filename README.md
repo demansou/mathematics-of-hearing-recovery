@@ -13,6 +13,7 @@ Can two exposures with the same total signal lead to different recovery outcomes
 | Question | Read | Inspect or reproduce |
 |---|---|---|
 | How does timing change the peak deficit? | [Working paper, v1.0](recovery.pdf) | [Model explorer](explorer.html) · [LaTeX](recovery.tex) · [Trajectories](trajectories.csv) |
+| How many independent observations support the recovery comparisons? | [Dissertation figure review](docs/recovery-figures.md) | [Reproduce with NoFake](docs/recovery-figures.md#reproduce-the-calculations) · [Python](tools/recovery_figures.py) |
 | How do red blood cells and the cochlea differ? | [Evidence map](context.pdf) | [A₂B receptor viewer](context.html) |
 | Which structures and papers are closest? | [Molecular study](research/molecular.pdf) | [Binding pocket viewer](research/molecular.html) · [Methods](research/README.md) |
 | Where else do these molecules appear? | [Four-page atlas](atlas/atlas.pdf) | [Interactive graph](atlas/atlas.html) · [Sampling](atlas/README.md) |
