@@ -28,3 +28,16 @@ risk = "medium"
 hitl = false
 refine = false
 
+[[entry]]
+id = 3
+type = "story"
+title = "Trace claims to verification commands"
+description = "Lead README with engineering intent, acceptance criteria and evidence boundaries."
+verify = "Run make verify and inspect evidence links."
+covers = ["E02-REQ-02"]
+after = []
+risk = "low"
+refine = false
+invariants = ["INV-1", "INV-2", "INV-3"]
+okrs = ["OKR-2"]
+context = ["_bmad-output/initiative-repository/tickets/epic-verification/epic-verification.md"]

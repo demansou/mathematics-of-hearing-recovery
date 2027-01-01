@@ -1,5 +1,32 @@
 # Mathematics of Hearing Recovery
 
+[![Verification](https://github.com/demansou/mathematics-of-hearing-recovery/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/demansou/mathematics-of-hearing-recovery/actions/workflows/verify.yml) · [Workflow](.github/workflows/verify.yml) · [Research guide](#research-guide)
+
+**Can equal total exposure produce different peak deficits during recovery?**
+
+I’m Daniel, a software engineer seeking independent validation of my analysis. I use AI assistance to turn published claims into explicit assumptions, executable tests and Lean proofs. I welcome checks of the assumptions and counterexamples from people familiar with the experiments.
+
+## Reproduce the checks
+
+Use Python 3.12, Node.js 22+, Git, Make and Elan with the [pinned Lean version](lean/lean-toolchain). Install dependencies in a virtual environment with `python -m pip install -r requirements-dev.txt`. Use the [Lean cache instructions](lean/README.md#check-locally) for the first build. Offline checks use frozen summaries. [Source workbook checks](hypotheses/evidence.md#reproduce-the-checks) require separate inputs.
+
+```sh
+make verify
+```
+
+A zero exit code means the enabled tests and proof checks passed. A failure means a check needs investigation. Skipped checks and missing observations remain unverified. CI does not rerun NoFake or establish a biological mechanism.
+
+## Acceptance criteria
+
+| Stage | What to check | Evidence |
+| --- | --- | --- |
+| Specification | Keep the dissertation figures separate from the journal abstract. | [Study and sampling units](docs/recovery-figures.md) |
+| Formal verification | Under the stated repair rates, equal totals can fall on opposite sides of a cutoff. | [Lean counterexample](lean/Hearing.lean#L297) · [Assumptions](lean/README.md) |
+| Validation | Check the figure calculations against [regression tests](tests/test_recovery_figures.py). | [Pinned NoFake procedure](docs/recovery-figures.md#reproduce-the-calculations) requires the original dissertation separately. |
+| Unverified | Which markers share a mouse? | [Figure audit](docs/recovery-figures.md) cannot establish animal-level independence. |
+
+## Research guide
+
 **Independent mathematical research · Lean 4 · Exploratory biological hypotheses**
 
 Can two exposures with the same total signal lead to different recovery outcomes? How can A₂B signaling contribute to injury in one setting and protection in another? This project connects a repair model, research graphs and published mouse measurements to test those questions.

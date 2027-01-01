@@ -31,6 +31,7 @@ OKR-2 in the [repository initiative](../../initiative-repository.md) governs thi
 |---|---|---|
 | 2.1 | Check plans, evidence and proofs | E02-REQ-01 |
 | 2.2 | Route contributions through review | E02-REQ-02 |
+| 2.3 | Trace claims to verification commands | E02-REQ-02 |
 
 ## Done when
 
